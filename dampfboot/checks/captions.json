@@ -1,0 +1,42 @@
+{
+  "Schritte": {
+    "columns": 3, "picture": [800, 560], "step": [800, 782], "pad": 22, "edge": 0, "title": 44, "text": 34,
+    "steps": [
+      {"de": ["Rohr einklicken", "Die zwei Silikonhülsen von oben in die Rillen drücken. Die Spule zeigt nach vorne."],
+       "en": ["Click in the tube", "Press the two silicone sleeves into the slots from above. The coil points to the bow."]},
+      {"de": ["Filz ankleben", "Folie abziehen. Den Filzgleiter genau in die Mitte unter das Teelicht kleben."],
+       "en": ["Stick on the felt", "Peel off the film. Stick the felt pad exactly in the middle under the tea light."]},
+      {"de": ["Teelicht einsetzen", "Schräg unter der Spule hineinschieben. Der Filz passt in den Ring am Boden."],
+       "en": ["Put in the tea light", "Tilt it and slide it in under the coil. The felt fits into the ring on the floor."]},
+      {"de": ["Rohr füllen", "Boot ins Wasser setzen. Mit der Spritze Wasser durchdrücken, bis keine Blasen mehr kommen."],
+       "en": ["Fill the tube", "Set the boat on the water. Push water through with the syringe until no more bubbles come."]},
+      {"de": ["Anzünden", "Nur ein Erwachsener, mit einem langen Feuerzeug. Erst jetzt, auf dem Wasser und im Schatten."],
+       "en": ["Light it", "Adults only, with a long lighter. Only now, on the water and in the shade."]},
+      {"de": ["Los geht's", "Nach ein bis zwei Minuten tuckert das Boot. Hört es auf, das Teelicht spätestens nach zwei Minuten auspusten."],
+       "en": ["Off it goes", "After one or two minutes the boat putters. When it stops, blow the light out within two minutes."]}
+    ]
+  },
+  "Biegehilfe - Schritte": {
+    "columns": 2, "left": 1, "picture": [998, 620], "step": [1000, 826], "pad": 20, "edge": 1, "title": 34, "text": 28, "label": 30,
+    "labels": [
+      {"box": [839, 85, 920, 126], "de": "Rille", "en": "groove"},
+      {"box": [823, 195, 976, 236], "de": "Anschlag", "en": "stop"},
+      {"box": [1177, 65, 1253, 106], "de": "Stift", "en": "pin"},
+      {"box": [1317, 90, 1422, 131], "de": "Leiste", "en": "rail"}
+    ],
+    "steps": [
+      {"de": ["Haken biegen", "Rohrende an den Anschlag legen. Das lange Ende von dir weg drücken, bis es in der Rille liegt. Dicht am Ring drücken, beim roten Pfeil. Rohr flach auf dem Tisch herumdrehen und am anderen Ende genauso. Es sieht jetzt aus wie ein Z."],
+       "en": ["Bend the hook", "Lay the end of the tube against the stop. Push the long end away from you until it lies in the groove. Push close to the ring, at the red arrow. Turn the tube round, flat on the table, and do the same at the other end. It now looks like a Z."]},
+      {"de": ["Bogen biegen", "Haken um den rechten Ring legen. Das lange Ende zu dir drücken, über die Leiste heben und zwischen Leiste und Stift nach unten drücken. Herausnehmen, herumdrehen und am anderen Ende genauso. Dieses Mal bleibt das Rohr drin."],
+       "en": ["Bend the curve", "Lay the hook round the right ring. Push the long end towards you, lift it over the rail and press it down between rail and pin. Take it out, turn it round and do the same at the other end. This time the tube stays in."]},
+      {"de": ["Spule wickeln", "In Pfeilrichtung eng um den Stift wickeln, Windung auf Windung. Wieder dicht am Stift drücken. In der ersten Runde das freie Ende etwas anheben. Kommt der Schenkel hoch, mit einem Finger festhalten."],
+       "en": ["Wind the coil", "Wind it tightly round the pin in the direction of the arrow, turn on top of turn. Push close to the pin again. In the first round lift the free end a little. If the straight leg comes up, hold it down with a finger."]},
+      {"de": ["Bis zur Marke", "Nach 3,5 Windungen liegt das freie Ende über der dünnen Linie bei der Schrift ROHR. Von dort weiter bis zur Marke: weiches Messing bis WEICH, hartes bis HART, halbhartes bis in die Mitte, weiches Kupfer nur ein Drittel bis WEICH. Dann loslassen, das Rohr federt zurück."],
+       "en": ["Up to the mark", "After 3.5 turns the free end lies over the thin line beside the word ROHR. Go on from there to the mark: soft brass to WEICH, hard brass to HART, half-hard brass to the middle, soft copper only a third of the way to WEICH. Let go, the tube springs back."]},
+      {"de": ["Prüfen", "Beide Rohrenden liegen jetzt fast übereinander. Wenn nicht, von Hand nachbiegen. Dann das Rohr gerade nach oben herausheben."],
+       "en": ["Check", "Both ends of the tube now lie almost on top of each other. If not, bend them by hand. Then lift the tube straight up and out."]},
+      {"de": ["Hülsen aufschieben", "Zwei Stücke Silikonschlauch abschneiden, je 12 mm. Rohr nass machen. Auf jedes Rohrende eine Hülse schieben, über die Bögen bis auf das gerade Stück."],
+       "en": ["Push on the sleeves", "Cut two pieces of silicone hose, 12 mm each. Wet the tube. Push one sleeve onto each end, over the bends and onto the straight part."]}
+    ]
+  }
+}

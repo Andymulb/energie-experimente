@@ -1,0 +1,334 @@
+{
+  "id": "screw-pump",
+  "duration": 90.0,
+  "languages": [
+    "en",
+    "de"
+  ],
+  "title": {
+    "en": "The Archimedes Screw",
+    "de": "Die archimedische Schraube"
+  },
+  "subtitle": {
+    "en": "How water climbs",
+    "de": "So steigt Wasser"
+  },
+  "title_time": [
+    0.0,
+    4.35
+  ],
+  "voice_note": {
+    "en": "Voice: AI-generated",
+    "de": "Stimme: KI-generiert"
+  },
+  "credits_subtitle": {
+    "en": "Energiestammtisch Tacherting, CC BY 4.0\nenergie-tacherting.de",
+    "de": "Energiestammtisch Tacherting, CC BY 4.0\nenergie-tacherting.de"
+  },
+  "credits_hold": 5.0,
+  "credits_time": [
+    86.6,
+    90.0
+  ],
+  "captions": [
+    {
+      "id": "c01",
+      "start": 4.4,
+      "end": 9.5,
+      "en": "Water flows downhill.\nSo how does it climb up here?",
+      "de": "Wasser fließt bergab.\nWie kommt es hier nach oben?"
+    },
+    {
+      "id": "c02",
+      "start": 9.7,
+      "end": 13.8,
+      "en": "The black dot only goes in circles.",
+      "de": "Der schwarze Punkt läuft nur im Kreis."
+    },
+    {
+      "id": "c03",
+      "start": 14.0,
+      "end": 18.4,
+      "en": "The ball on the water travels up.",
+      "de": "Der Ball auf dem Wasser wandert nach oben."
+    },
+    {
+      "id": "c04",
+      "start": 18.7,
+      "end": 24.0,
+      "en": "Cut it open: the water\nlies in separate pockets.",
+      "de": "Aufgeschnitten: Das Wasser\nliegt in einzelnen Taschen."
+    },
+    {
+      "id": "c05",
+      "start": 24.2,
+      "end": 29.1,
+      "en": "Each pocket rests at the lowest point\nof its turn.",
+      "de": "Jede Tasche liegt am tiefsten Punkt\nihrer Windung."
+    },
+    {
+      "id": "c06",
+      "start": 29.5,
+      "end": 35.2,
+      "en": "Turn it and the lowest point moves up.\nThe water follows.",
+      "de": "Beim Drehen wandert dieser Punkt\nnach oben. Das Wasser folgt."
+    },
+    {
+      "id": "c07",
+      "start": 35.4,
+      "end": 41.5,
+      "en": "The wall lifts the water.\nIt slides back to the lowest point.",
+      "de": "Die Wand hebt das Wasser an.\nEs rutscht zum tiefsten Punkt zurück."
+    },
+    {
+      "id": "c08",
+      "start": 41.65,
+      "end": 46.5,
+      "en": "It slides down the turning wall\nand still climbs.",
+      "de": "Es rutscht an der Wand hinab\nund steigt trotzdem."
+    },
+    {
+      "id": "c09",
+      "start": 46.8,
+      "end": 50.6,
+      "en": "At the top, each pocket pours out.",
+      "de": "Oben läuft jede Tasche aus."
+    },
+    {
+      "id": "c10",
+      "start": 51.4,
+      "end": 57.4,
+      "en": "Too steep: the pockets shrink\nand water runs back down.",
+      "de": "Zu steil: Die Taschen werden kleiner\nund Wasser läuft zurück."
+    },
+    {
+      "id": "c11",
+      "start": 58.0,
+      "end": 64.25,
+      "en": "Turning faster lifts more water.\nBut more of it splashes back.",
+      "de": "Schneller drehen hebt mehr Wasser.\nAber es spritzt auch mehr zurück.",
+      "source": "archimedische-schraube/checks/results.txt, water simulation: 81 % reaches the brook at 1 turn/s, 65 % at 2 turns/s"
+    },
+    {
+      "id": "c12",
+      "start": 64.4,
+      "end": 70.5,
+      "en": "The energy comes from your hand:\nwork = weight × height.",
+      "de": "Die Energie kommt aus deiner Hand:\nArbeit = Gewichtskraft × Höhe."
+    },
+    {
+      "id": "c13",
+      "start": 70.6,
+      "end": 75.92,
+      "en": "People have watered fields this way\nfor over 2000 years.",
+      "de": "So bewässern Menschen seit über\n2000 Jahren ihre Felder.",
+      "source": "Diodorus Siculus 1.34.2 (1st century BC), https://math.nyu.edu/Archimedes/Screw/SourcesScrew.html"
+    },
+    {
+      "id": "c14",
+      "start": 75.95,
+      "end": 80.85,
+      "en": "Or water turns the screw:\nthat makes electricity.",
+      "de": "Oder Wasser dreht die Schraube:\nSo entsteht Strom.",
+      "source": "https://www.mdpi.com/2071-1050/12/18/7352/htm"
+    },
+    {
+      "id": "c15",
+      "start": 80.9,
+      "end": 86.4,
+      "en": "Your turn: wind a hose around a pipe.\nTilt it and turn.",
+      "de": "Jetzt du: Schlauch um ein Rohr wickeln,\nkippen und drehen."
+    }
+  ],
+  "labels": [
+    {
+      "id": "l01",
+      "anchor": "pocket_mid_lowest",
+      "start": 24.4,
+      "end": 29.1,
+      "en": "lowest point",
+      "de": "tiefster Punkt",
+      "pos": [
+        1092,
+        688
+      ],
+      "follow": false
+    },
+    {
+      "id": "l02",
+      "anchor": "lift_mark",
+      "start": 30.9,
+      "end": 35.2,
+      "en": "one turn: 2.1 cm up\n(calculated)",
+      "de": "eine Umdrehung: 2,1 cm höher\n(berechnet)",
+      "source": "36 mm lead x sin 35 deg = 20.6 mm, archimedische-schraube/build.py",
+      "pos": [
+        1515,
+        610
+      ],
+      "follow": false
+    },
+    {
+      "id": "l03",
+      "anchor": "pour_point",
+      "start": 47.0,
+      "end": 50.7,
+      "en": "up to 6.7 ml per turn\n(calculated)",
+      "de": "bis 6,7 ml pro Umdrehung\n(berechnet)",
+      "source": "archimedische-schraube/checks/results.txt, water per turn, mean 6.67 ml",
+      "pos": [
+        1500,
+        398
+      ],
+      "follow": false
+    },
+    {
+      "id": "l04",
+      "anchor": "tilt_angle",
+      "start": 51.4,
+      "end": 53.3,
+      "en": "35°: 6.7 ml",
+      "de": "35°: 6,7 ml",
+      "source": "archimedische-schraube/checks/results.txt, water per turn",
+      "pos": [
+        1520,
+        400
+      ],
+      "follow": false
+    },
+    {
+      "id": "l05",
+      "anchor": "tilt_angle",
+      "start": 53.8,
+      "end": 55.7,
+      "en": "45°: 3 ml",
+      "de": "45°: 3 ml",
+      "source": "checks/pump.py --theta 45: 2.75 to 2.98 ml, code in storyboard.md: 2.86 ml",
+      "pos": [
+        1520,
+        400
+      ],
+      "follow": false
+    },
+    {
+      "id": "l06",
+      "anchor": "tilt_angle",
+      "start": 56.1,
+      "end": 58.0,
+      "en": "55°: 0.5 ml",
+      "de": "55°: 0,5 ml",
+      "source": "checks/pump.py --theta 55: 0.57 to 0.61 ml, code in storyboard.md: 0.50 ml",
+      "pos": [
+        1520,
+        400
+      ],
+      "follow": false
+    },
+    {
+      "id": "l07",
+      "anchor": "hud_top_right",
+      "start": 51.4,
+      "end": 58.0,
+      "en": "calculated, per pocket",
+      "de": "berechnet, pro Tasche"
+    },
+    {
+      "id": "l08",
+      "anchor": "weight_arrow",
+      "start": 64.8,
+      "end": 70.4,
+      "en": "weight",
+      "de": "Gewichtskraft",
+      "pos": [
+        900,
+        800
+      ],
+      "follow": false
+    },
+    {
+      "id": "l09",
+      "anchor": "height_mark",
+      "start": 64.8,
+      "end": 70.4,
+      "en": "height",
+      "de": "Höhe",
+      "pos": [
+        1445,
+        600
+      ],
+      "follow": false
+    },
+    {
+      "id": "l10",
+      "anchor": "hand_arrow",
+      "start": 64.8,
+      "end": 70.4,
+      "en": "your push",
+      "de": "deine Kraft",
+      "pos": [
+        1700,
+        150
+      ],
+      "follow": false
+    },
+    {
+      "id": "l11",
+      "anchor": "big_screw_top",
+      "start": 71.0,
+      "end": 75.7,
+      "en": "modern pump",
+      "de": "moderne Pumpe",
+      "pos": [
+        1130,
+        215
+      ],
+      "follow": false
+    },
+    {
+      "id": "l12",
+      "anchor": "big_screw_top",
+      "start": 76.6,
+      "end": 80.7,
+      "en": "power plant",
+      "de": "Kraftwerk",
+      "pos": [
+        1130,
+        215
+      ],
+      "follow": false
+    },
+    {
+      "id": "l13",
+      "anchor": "hose_top",
+      "start": 81.8,
+      "end": 86.2,
+      "en": "clear hose",
+      "de": "durchsichtiger Schlauch",
+      "pos": [
+        640,
+        270
+      ],
+      "follow": false
+    },
+    {
+      "id": "l14",
+      "anchor": "hose_mouth",
+      "start": 82.8,
+      "end": 86.2,
+      "en": "scoops water here",
+      "de": "schöpft hier Wasser",
+      "pos": [
+        230,
+        530
+      ],
+      "follow": false
+    }
+  ],
+  "poster": {
+    "t": 19.5
+  },
+  "credits": {
+    "en": "Open teaching material",
+    "de": "Freies Lehrmaterial"
+  }
+}

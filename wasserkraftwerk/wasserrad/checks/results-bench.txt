@@ -1,0 +1,24 @@
+PASS | thrust pads of the bench | expected x +-45.5, side play 1.0 mm each side | measured x 45.50 and -45.50, side play 1.00 and 1.00 mm
+PASS | turning wheel with full side play to Ablassstutzen 6 mm | expected at least 2 mm from its path | measured 110.12 mm (x 110.0, y 7.8, z 22.5)
+PASS | turning wheel with full side play to Ablassstutzen 8 mm | expected at least 2 mm from its path | measured 133.57 mm (x -13.5, y 44.5, z 291.5)
+PASS | turning wheel with full side play to Becken | expected at least 2 mm from its path | measured 6.27 mm (x 38.4, y 51.6, z 81.4)
+PASS | turning wheel with full side play to Dichtprobe | expected at least 2 mm from its path | measured 72.00 mm (x -96.8, y 84.0, z 30.0)
+PASS | turning wheel with full side play to Füllstutzen | expected at least 2 mm from its path | measured 248.92 mm (x -0.0, y -2.9, z 340.6)
+PASS | turning wheel with full side play to Generatorlager 130 | expected at least 2 mm from its path | measured 54.16 mm (x 115.7, y 78.7, z 48.1)
+PASS | turning wheel with full side play to Generatorlager Original | expected at least 2 mm from its path | measured 61.87 mm (x 108.4, y 113.8, z 47.8)
+PASS | turning wheel with full side play to Generatorlager RF-300 | expected not in its path | measured 22.65 mm (x 51.7, y 106.7, z 102.0)
+PASS | turning wheel with full side play to Klarsichtfolie (Extra) | expected at least 2 mm from its path | measured 28.00 mm (x -48.3, y 56.0, z 102.0)
+PASS | turning wheel with full side play to Motor RF-300 | expected not in its path | measured 5.87 mm (x 39.4, y 122.0, z 102.0)
+PASS | turning wheel with full side play to Passprobe | expected at least 2 mm from its path | measured 113.70 mm (x -129.0, y 12.0, z 14.0)
+PASS | turning wheel with full side play to Pfosten | expected at least 2 mm from its path | measured 127.23 mm (x 12.5, y -80.8, z 13.1)
+PASS | turning wheel with full side play to Pumpe (Beispiel) | expected at least 2 mm from its path | measured 53.80 mm (x -12.3, y -2.2, z 27.7)
+PASS | turning wheel with full side play to Rohr hinten links | expected at least 2 mm from its path | measured 28.01 mm (x -38.3, y 48.0, z 101.9)
+PASS | turning wheel with full side play to Rohr hinten rechts | expected at least 2 mm from its path | measured 3.88 mm (x 37.7, y 48.0, z 101.9)
+PASS | turning wheel with full side play to Rohr vorn links | expected at least 2 mm from its path | measured 104.01 mm (x -38.3, y -28.0, z 101.9)
+PASS | turning wheel with full side play to Rohr vorn rechts | expected at least 2 mm from its path | measured 79.88 mm (x 37.7, y -28.0, z 101.9)
+PASS | turning wheel with full side play to Schlauch | expected at least 2 mm from its path | measured 85.50 mm (x 0.1, y -6.5, z 101.6)
+PASS | turning wheel with full side play to Speicherbecken | expected at least 2 mm from its path | measured 121.29 mm (x -14.2, y 49.6, z 280.0)
+PASS | turning wheel with full side play to Stopfen | expected at least 2 mm from its path | measured 177.85 mm (x -0.0, y 39.7, z 279.4)
+PASS | big gear leaning on the pad: gap to motor and mount | expected 0.90 mm | measured Motor RF-300 0.90 mm, Generatorlager RF-300 0.90 mm
+PASS | big gear leaning on the pad: gap to the inner wall of the basin | expected at least 2 mm | measured 2.90 mm
+PASS | wheel lifted straight out by 80 mm, shifted sideways up to 0.95 mm | expected touches nothing on its way: at least 0.2 mm (axle in its slots) | measured 0.25 mm to Becken at 5.0 mm of lift; in the first millimetre 0.09 mm

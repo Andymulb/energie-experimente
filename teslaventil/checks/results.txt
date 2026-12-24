@@ -1,0 +1,191 @@
+All values are measured on the CAD model, read from the sliced file or calculated.
+
+pass  expected: 240 x 46 x 31 mm, fits the 254 mm of the bed
+      measured: 240.0 x 45.6 x 30.6 mm
+pass  expected: each part one closed body
+      measured: 2 of 2
+pass  expected: none, no bridge over 9 mm, no cantilever over 0.8 mm
+      measured: islands 0, bridges 39 (longest 4.35), cantilevers 3 (reach 0.15) / islands 0, bridges 11 (longest 2.8), cantilevers 0 (reach 0)
+pass  expected: ten loops in the channel
+      measured: 10 loops
+pass  expected: LEICHT reads the right way round from the window (L on the left)
+      measured: left letter: upright stroke at its left edge (100 % of the height), right letter: only the bar of the T (17 %)
+pass  expected: about 20 ml to the line, both cups
+      measured: 19.8 ml and 20.0 ml
+pass  expected: 4 to 5 s
+      measured: 4.0 to 4.5 s
+pass  expected: about 8 s
+      measured: 7.5 to 7.9 s
+pass  expected: 1.7 to 1.9
+      measured: 1.74 to 1.88
+pass  expected: 1.5 s or more from the brim to the line
+      measured: 1.7 to 1.9 s the easy way
+pass  expected: Fensterprobe about 1 h, Teslaventil about 4 h
+      measured: 1.13 h and 4.10 h
+pass  expected: 15 g and 60 g
+      measured: 15 g and 60 g
+pass  expected: no way out for water with the lines as sliced
+      measured: none
+pass  expected: still none with lines 0.02 mm narrower (5 % less flow)
+      measured: tight up to 0.04 mm and 0.04 mm narrower
+pass  expected: strands under the channel roof free over 5 mm at most, half of them 1.1 mm or less
+      measured: longest 4.85 mm, median 1.05 mm
+pass  expected: strands under the ridge of the cups free over 3 mm
+      measured: longest 2.8 mm
+pass  expected: no move over the open channel without retraction
+      measured: 0 mm without, 1011 mm with retraction; 0 mm without, 2390 mm with retraction
+pass  expected: no outer line in the first three layers free over 0.8 mm or more (edge of the brims)
+      measured: none
+pass  expected: lines of neighbouring window layers in the valve offset by 0.1 mm or more, no slit through two layers with lines 0.06 mm narrower
+      measured: offset 0.13 to 0.20 mm, 0.000 % open through two layers
+pass  expected: 300 ml in the jug are enough for 7 runs, poured at 12 ml/s or faster
+      measured: 335 ml at 8 ml/s, 246 ml at 12 ml/s, 205 ml at 20 ml/s
+pass  expected: no puddle left with LEICHT on top
+      measured: 0.00 ml with LEICHT on top, 0.20 ml with SCHWER on top
+pass  expected: all ranges rebuild
+      measured: all rebuilt and printable
+
+22 of 22 checks pass
+
+
+==================== printcheck.py
+OK   Teslaventil.stl: size [45.6, 240.0, 30.6], 47.49 cm3, watertight True, bodies 1, bed contact 8346 mm2 | islands 0, bridges 39 (longest 4.35), cantilevers 3 (reach 0.15)
+OK   Fensterprobe.stl: size [31.2, 76.34, 20.6], 11.47 cm3, watertight True, bodies 1, bed contact 2275 mm2 | islands 0, bridges 11 (longest 2.8), cantilevers 0 (reach 0)
+
+
+==================== valve.py
+cup LEICHT: begins at y 76.9, to the line (y 109) 19.8 ml, to the brim 28.4 ml, section of the full cup 775 mm2
+cup SCHWER: begins at y 76.9, to the line (y 109) 20.0 ml, to the brim 28.6 ml, section of the full cup 778 mm2
+as drawn                  9.2 mm2, loss set A: easy  4.0 s, hard  7.5 s, ratio 1.88; brim to line 1.7 s easy, 3.1 s hard; Re 1771 and 954, flow 5.1 and 2.8 ml/s
+as drawn                  9.2 mm2, loss set B: easy  4.5 s, hard  7.9 s, ratio 1.74; brim to line 1.9 s easy, 3.2 s hard; Re 1562 and 906, flow 4.5 and 2.6 ml/s
+roof sags 0.3 mm          8.3 mm2, loss set A: easy  4.4 s, hard  8.3 s, ratio 1.88; brim to line 1.8 s easy, 3.4 s hard; Re 1677 and 904, flow 4.6 and 2.5 ml/s
+roof sags 0.3 mm          8.3 mm2, loss set B: easy  5.0 s, hard  8.7 s, ratio 1.74; brim to line 2.1 s easy, 3.6 s hard; Re 1479 and 860, flow 4.1 and 2.4 ml/s
+roof sags 0.6 mm          7.4 mm2, loss set A: easy  5.0 s, hard  9.4 s, ratio 1.88; brim to line 2.1 s easy, 3.9 s hard; Re 1572 and 849, flow 4.1 and 2.2 ml/s
+roof sags 0.6 mm          7.4 mm2, loss set B: easy  5.7 s, hard  9.8 s, ratio 1.74; brim to line 2.4 s easy, 4.1 s hard; Re 1387 and 809, flow 3.6 and 2.1 ml/s
+channel 0.2 mm narrower   8.7 mm2, loss set A: easy  4.2 s, hard  7.9 s, ratio 1.88; brim to line 1.8 s easy, 3.3 s hard; Re 1714 and 923, flow 4.9 and 2.6 ml/s
+channel 0.2 mm narrower   8.7 mm2, loss set B: easy  4.8 s, hard  8.3 s, ratio 1.74; brim to line 2.0 s easy, 3.4 s hard; Re 1512 and 878, flow 4.3 and 2.5 ml/s
+both, 0.3 and 0.2 mm      7.9 mm2, loss set A: easy  4.7 s, hard  8.8 s, ratio 1.88; brim to line 2.0 s easy, 3.6 s hard; Re 1628 and 878, flow 4.4 and 2.4 ml/s
+both, 0.3 and 0.2 mm      7.9 mm2, loss set B: easy  5.3 s, hard  9.2 s, ratio 1.74; brim to line 2.2 s easy, 3.8 s hard; Re 1436 and 836, flow 3.9 and 2.2 ml/s
+poured at  8 ml/s: 57 ml for a run with LEICHT on top, 35 ml with SCHWER on top, 335 ml for the series of 7 runs
+poured at 12 ml/s: 39 ml for a run with LEICHT on top, 30 ml with SCHWER on top, 246 ml for the series of 7 runs
+poured at 20 ml/s: 31 ml for a run with LEICHT on top, 27 ml with SCHWER on top, 205 ml for the series of 7 runs
+
+
+==================== slicing Teslaventil.3mf with Bambu Studio
+== g
+  plate_1:  1.13 h    14.8 g  layers 103  height 20.60  support 0%  Sparse infill 61%, Inner wall 25%, Outer wall 13%, Internal solid infill 0%, Overhang wall 0%
+  plate_2:  4.10 h    60.4 g  layers 153  height 30.60  support 0%  Sparse infill 57%, Inner wall 28%, Outer wall 14%, Internal solid infill 0%, Overhang wall 0%
+  TOTAL 5.22 h, 75 g
+
+
+==================== use.py
+strands of the window over the channel, layers 1 to 5: distance of each strand from the nearest one of the layer below (0 = slits on top of each other, half the spacing = best)
+ Fensterprobe
+   y -30 to -25: spacing 0.409 mm, layers 1-2, 2-3, 3-4, 4-5: 0.02, 0.07, 0.04, 0.05 mm
+   y -25 to -20: spacing 0.409 mm, layers 1-2, 2-3, 3-4, 4-5: 0.02, 0.05, 0.06, 0.06 mm
+   y -20 to -15: spacing 0.409 mm, layers 1-2, 2-3, 3-4, 4-5: 0.03, 0.04, 0.08, 0.07 mm
+   y -15 to  -5: spacing 0.409 mm, layers 1-2, 2-3, 3-4, 4-5: 0.04, 0.01, 0.11, 0.08 mm
+   y  -5 to   5: spacing 0.409 mm, layers 1-2, 2-3, 3-4, 4-5: 0.05, 0.02, 0.15, 0.10 mm
+   y   5 to  15: spacing 0.409 mm, layers 1-2, 2-3, 3-4, 4-5: 0.06, 0.06, 0.19, 0.11 mm
+   lines 0.06 mm narrower, open straight through 1, 2, 3, 4, 5 layers: 4.722, 0.502, 0.000, 0.000, 0.000 % of the area
+ Teslaventil
+   y -70 to -35: spacing 0.408 mm, layers 1-2, 2-3, 3-4, 4-5: 0.15, 0.18, 0.16, 0.16 mm
+   y -35 to   0: spacing 0.408 mm, layers 1-2, 2-3, 3-4, 4-5: 0.19, 0.20, 0.19, 0.19 mm
+   y   0 to  35: spacing 0.408 mm, layers 1-2, 2-3, 3-4, 4-5: 0.18, 0.19, 0.19, 0.19 mm
+   y  35 to  70: spacing 0.408 mm, layers 1-2, 2-3, 3-4, 4-5: 0.13, 0.18, 0.16, 0.16 mm
+   lines 0.06 mm narrower, open straight through 1, 2, 3, 4, 5 layers: 4.250, 0.000, 0.000, 0.000, 0.000 % of the area
+
+drying: hollow of 58.4 ml in cells of 0.3 mm
+   LEICHT on top: 0.00 ml stay as puddles, in 0 places
+   SCHWER on top: 0.20 ml stay as puddles, in 10 places
+
+
+==================== tight.py
+test of the method, covered share between two lines that overlap by 0.03 mm and that leave a slit of 0.05 mm: 100% 100% 100% 100% and 0% 0% 0% 0%
+
+== Fensterprobe: 103 layers, 35827 lines
+   middle of the outer lines x -14.94 to 15.85, y -37.49 to 38.44; part x -15.15 to 16.05, y -37.68 to 38.65
+   lines 0.00 mm narrower than sliced: no way out
+   lines 0.02 mm narrower than sliced: no way out
+   lines 0.04 mm narrower than sliced: no way out
+   lines 0.06 mm narrower than sliced: WATER FINDS A WAY OUT, first spots z 0.4 x -13.5 y -35.8 (0.71 mm2), z 0.6 x -12.4 y -37.3 (0.00 mm2), z 0.6 x 13.0 y -37.3 (0.01 mm2), z 0.6 x -12.5 y -37.3 (0.00 mm2)
+   window, layers 1 to 5  not covered: 0.179 % of a layer at most, largest spot 1.743 mm2, widest 0.22 mm (largest at z 0.2, x 15.7, y -34.7); plastic laid / drawn 1.002 to 1.088
+   beside the channel     not covered: 0.156 % of a layer at most, largest spot 1.759 mm2, widest 0.29 mm (largest at z 1.2, x -13.9, y 37.0); plastic laid / drawn 1.006 to 1.019
+   roof of the channel    not covered: 0.029 % of a layer at most, largest spot 0.131 mm2, widest 0.20 mm (largest at z 5.4, x -0.2, y 13.2); plastic laid / drawn 1.006 to 1.007
+   cups and rails         not covered: 0.129 % of a layer at most, largest spot 0.085 mm2, widest 0.20 mm (largest at z 18.2, x -0.4, y 19.2); plastic laid / drawn 0.961 to 1.035
+   free strands of 0.3 mm or more: layer top, kind, number, median, 95 %, longest; where the longest begins; speed
+     z  0.6 Sparse infill             76   0.70  3.50  3.50 mm   x    7.0 y   27.4, 40 mm/s
+     z  4.6 Overhang wall              6   0.85  0.85  0.85 mm   x   12.4 y   37.8, 50 mm/s
+     z  4.6 Sparse infill            347   1.05  1.75  4.45 mm   x   -1.7 y   -6.2, 40 mm/s
+     z 19.2 Overhang wall              3   2.60  2.60  2.60 mm   x   -1.0 y   37.9, 50 mm/s
+     z 19.2 Sparse infill             39   2.80  2.80  2.80 mm   x   -1.0 y   36.7, 40 mm/s
+   nozzle moving across the open channel or cup up to z 4.6 (possible hairs): 0 mm without retraction, 1011 mm with retraction
+
+== Teslaventil: 153 layers, 243550 lines
+   middle of the outer lines x -22.58 to 22.62, y -119.73 to 119.85; part x -22.78 to 22.82, y -119.94 to 120.06
+   lines 0.00 mm narrower than sliced: no way out
+   lines 0.02 mm narrower than sliced: no way out
+   lines 0.04 mm narrower than sliced: no way out
+   lines 0.06 mm narrower than sliced: WATER FINDS A WAY OUT, first spots z 0.6 x -14.6 y -62.3 (0.00 mm2), z 0.6 x -14.6 y -62.2 (0.00 mm2), z 0.6 x -14.5 y -62.1 (0.00 mm2), z 0.6 x -14.5 y -62.0 (0.00 mm2)
+   window, layers 1 to 5  not covered: 0.160 % of a layer at most, largest spot 2.947 mm2, widest 0.35 mm (largest at z 0.2, x 14.7, y -58.9); plastic laid / drawn 1.005 to 1.091
+   beside the channel     not covered: 0.175 % of a layer at most, largest spot 4.331 mm2, widest 0.29 mm (largest at z 1.2, x -21.6, y -118.5); plastic laid / drawn 1.007 to 1.015
+   roof of the channel    not covered: 0.037 % of a layer at most, largest spot 0.094 mm2, widest 0.21 mm (largest at z 5.2, x 20.9, y -83.5); plastic laid / drawn 1.003 to 1.020
+   cups and rails         not covered: 0.988 % of a layer at most, largest spot 1.181 mm2, widest 0.30 mm (largest at z 7.8, x 14.6, y -25.6); plastic laid / drawn 0.972 to 1.040
+   free strands of 0.3 mm or more: layer top, kind, number, median, 95 %, longest; where the longest begins; speed
+     z  0.6 Sparse infill            339   1.15  4.25  5.05 mm   x    2.5 y   92.6, 40 mm/s
+     z  3.4 Outer wall                14   2.00  2.00  2.00 mm   x   14.8 y   23.1, 10 mm/s
+     z  3.6 Outer wall                 1   0.85  0.85  0.85 mm   x  -14.8 y  -42.9, 40 mm/s
+     z  4.6 Outer wall                 1   1.05  1.05  1.05 mm   x   14.8 y   -4.3, 10 mm/s
+     z  4.6 Overhang wall              6   0.80  0.84  0.85 mm   x    4.1 y   77.3, 50 mm/s
+     z  4.6 Sparse infill            714   1.05  2.30  4.85 mm   x    0.5 y   28.6, 40 mm/s
+     z  5.6 Outer wall                 2   1.45  1.45  1.45 mm   x  -14.8 y   -1.8, 10 mm/s
+     z  5.8 Outer wall                 7   2.00  2.00  2.00 mm   x   14.8 y    5.9, 10 mm/s
+     z  7.8 Outer wall                 1   0.90  0.90  0.90 mm   x   14.8 y  -10.3, 40 mm/s
+     z  8.0 Outer wall                24   0.85  2.79  2.85 mm   x   14.8 y   16.1, 10 mm/s
+     z 29.2 Overhang wall              6   2.60  2.60  2.60 mm   x    1.3 y  119.4, 50 mm/s
+     z 29.2 Sparse infill            145   2.80  2.80  2.80 mm   x    1.4 y -118.1, 40 mm/s
+   nozzle moving across the open channel or cup up to z 4.6 (possible hairs): 0 mm without retraction, 2390 mm with retraction
+
+
+==================== params.py
+ok   as delivered: Teslaventil 45.6 x 240.0 x 30.6, 47.5 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   valve_l = 236: Teslaventil 45.6 x 236.0 x 30.6, 46.7 cm3, bridge 4.7; to the line 18.2 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   valve_l = 246: Teslaventil 45.6 x 246.0 x 30.6, 48.7 cm3, bridge 4.7; to the line 22.1 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   cup_hw = 19: Teslaventil 41.6 x 240.0 x 28.6, 45.5 cm3, bridge 4.7; to the line 17.3 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   cup_hw = 22: Teslaventil 47.6 x 240.0 x 31.6, 48.5 cm3, bridge 4.7; to the line 21.0 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   waist = 29: Teslaventil 45.6 x 240.0 x 30.6, 46.7 cm3, bridge 4.7; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   waist = 36: Teslaventil 45.6 x 240.0 x 30.6, 52.1 cm3, bridge 4.7; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   win_t = 0.8: Teslaventil 45.6 x 240.0 x 30.6, 46.7 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.1 cm3, bridge 2.8
+ok   win_t = 1.2: Teslaventil 45.6 x 240.0 x 30.6, 48.3 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.8 cm3, bridge 2.8
+ok   fill_y = 9: Teslaventil 45.6 x 240.0 x 30.6, 47.5 cm3, bridge 4.3; to the line 21.3 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   fill_y = 14: Teslaventil 45.6 x 240.0 x 30.6, 47.5 cm3, bridge 4.3; to the line 17.4 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   rail_h = 8: Teslaventil 45.6 x 240.0 x 30.6, 45.0 cm3, bridge 4.7; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   rail_h = 14: Teslaventil 45.6 x 240.0 x 30.6, 52.8 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   ch_side = 2.2: Teslaventil 45.6 x 240.0 x 30.6, 46.9 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.2 cm3, bridge 2.8
+ok   ch_side = 2.8: Teslaventil 45.6 x 240.0 x 30.6, 48.6 cm3, bridge 4.7; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 12.0 cm3, bridge 2.8
+ok   roof_t = 1: Teslaventil 45.6 x 240.0 x 30.6, 46.7 cm3, bridge 4.7; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.1 cm3, bridge 2.8
+ok   roof_t = 1.6: Teslaventil 45.6 x 240.0 x 30.6, 49.0 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 12.2 cm3, bridge 2.8
+ok   wall = 1.7: Teslaventil 45.4 x 240.0 x 30.6, 46.8 cm3, bridge 4.5; to the line 19.8 ml; Fensterprobe 31.0 x 76.3 x 20.6, 11.3 cm3, bridge 2.8
+ok   wall = 2: Teslaventil 46.0 x 240.0 x 30.6, 48.9 cm3, bridge 4.5; to the line 19.8 ml; Fensterprobe 31.6 x 76.3 x 20.6, 11.8 cm3, bridge 2.8
+ok   cup_side = 6: Teslaventil 45.6 x 240.0 x 28.6, 46.9 cm3, bridge 4.3; to the line 18.0 ml; Fensterprobe 31.2 x 76.3 x 18.6, 11.3 cm3, bridge 2.8
+ok   cup_side = 10: Teslaventil 45.6 x 240.0 x 32.6, 48.1 cm3, bridge 4.3; to the line 21.5 ml; Fensterprobe 31.2 x 76.3 x 22.6, 11.7 cm3, bridge 5.4
+ok   cup_ridge = 2: Teslaventil 45.6 x 240.0 x 31.0, 47.5 cm3, bridge 4.7; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 21.0, 11.5 cm3, bridge 4.8
+ok   cup_ridge = 4.8: Teslaventil 45.6 x 240.0 x 29.6, 47.4 cm3, bridge 4.7; to the line 19.7 ml; Fensterprobe 31.2 x 76.3 x 19.6, 11.4 cm3, bridge 5.8
+ok   cup_roof = 1.4: Teslaventil 45.6 x 240.0 x 30.4, 47.4 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.4, 11.4 cm3, bridge 2.8
+ok   cup_roof = 2: Teslaventil 45.6 x 240.0 x 31.0, 47.6 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 21.0, 11.5 cm3, bridge 2.8
+ok   strip_hw = 10: Teslaventil 45.6 x 240.0 x 30.6, 47.5 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 29.2 x 76.3 x 19.6, 10.7 cm3, bridge 2.8
+ok   strip_hw = 13: Teslaventil 45.6 x 240.0 x 30.6, 47.5 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 35.2 x 76.3 x 22.6, 13.1 cm3, bridge 2.8
+ok   strip_cup = 20: Teslaventil 45.6 x 240.0 x 30.6, 47.5 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 31.2 x 70.3 x 20.6, 10.6 cm3, bridge 2.8
+ok   strip_cup = 35: Teslaventil 45.6 x 240.0 x 30.6, 47.5 cm3, bridge 4.3; to the line 19.8 ml; Fensterprobe 31.2 x 85.3 x 20.6, 12.8 cm3, bridge 2.8
+ok   fall_z = 20: Teslaventil 45.6 x 240.0 x 30.6, 47.7 cm3, bridge 4.7; to the line 20.6 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   fall_z = 35: Teslaventil 45.6 x 240.0 x 30.6, 47.0 cm3, bridge 4.7; to the line 17.9 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.4 cm3, bridge 2.8
+ok   fall_x = 15: Teslaventil 45.6 x 240.0 x 30.6, 47.3 cm3, bridge 4.7; to the line 20.3 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   fall_x = 30: Teslaventil 45.6 x 240.0 x 30.6, 48.0 cm3, bridge 4.7; to the line 18.5 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   ch 2.8, ch_side 2.5: Teslaventil 45.6 x 240.0 x 30.6, 47.9 cm3, bridge 4.3; to the line 23.7 ml; Fensterprobe 31.0 x 73.8 x 20.6, 11.1 cm3, bridge 6.7
+     Fensterprobe.stl: bridge of 66.0 mm at z 4.1, x [12.7, 12.8], y [-27.3, 38.7] on the grid, with exact outlines 0.0000 mm2 unsupported: rounding of the grid, not counted
+ok   ch 3.2, ch_side 2.3: Teslaventil 45.6 x 240.0 x 30.6, 47.1 cm3, bridge 4.7; to the line 15.8 ml; Fensterprobe 31.4 x 78.9 x 20.6, 11.8 cm3, bridge 2.8
+ok   ridge 0.8, ch_side 2.5: Teslaventil 45.6 x 240.0 x 30.6, 48.1 cm3, bridge 4.7; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.8 cm3, bridge 2.8
+ok   ridge 1.4: Teslaventil 45.6 x 240.0 x 30.6, 46.8 cm3, bridge 4.7; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.2 cm3, bridge 5.3
+ok   bigger cups: cup_hw 22, valve_l 246, fill_y 9: Teslaventil 47.6 x 246.0 x 31.6, 49.8 cm3, bridge 4.7; to the line 25.2 ml; Fensterprobe 31.2 x 76.3 x 20.6, 11.5 cm3, bridge 2.8
+ok   thicker window everywhere: win_t 1.2, cup_win 1.6: Teslaventil 45.6 x 240.0 x 30.8, 49.0 cm3, bridge 4.7; to the line 19.8 ml; Fensterprobe 31.2 x 76.3 x 20.8, 11.9 cm3, bridge 2.8
+all rebuilt and printable

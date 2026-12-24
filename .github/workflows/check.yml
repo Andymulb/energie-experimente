@@ -1,0 +1,34 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install uv
+        run: pipx install uv==0.11.28
+      - name: Nothing private, no cache in the designs, no film or print project in git
+        run: python3 tools/check_public.py
+      - name: Local links
+        if: ${{ !cancelled() }}
+        run: python3 tools/check_links.py
+      - name: Texts of the films
+        if: ${{ !cancelled() }}
+        run: python3 animations/lib/check_strings.py animations/*/strings.json
+      - name: STL files are closed
+        if: ${{ !cancelled() }}
+        run: uv run tools/check_stl.py

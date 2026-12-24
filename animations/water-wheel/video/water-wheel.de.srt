@@ -1,0 +1,54 @@
+1
+00:00:07,400 --> 00:00:13,100
+Die Pumpe hebt das Wasser hoch.
+Oben hat es mehr Energie.
+
+2
+00:00:13,900 --> 00:00:19,300
+Das Wasser fällt aus der Düse
+und wird immer schneller.
+
+3
+00:00:20,000 --> 00:00:28,100
+Der Strahl drückt die Schaufeln nach unten.
+Das Gewicht des Wassers hilft nur wenig.
+
+4
+00:00:28,800 --> 00:00:36,400
+50 Zähne treiben 12 Zähne an. Das kleine Zahnrad
+dreht sich etwa viermal so schnell.
+
+5
+00:00:37,100 --> 00:00:44,500
+Ein Motor, andersherum benutzt: Man dreht ihn
+und er erzeugt elektrische Spannung.
+
+6
+00:00:45,000 --> 00:00:53,400
+Zwischen Magneten drehen sich Spulen. In ihnen
+ändert sich das Magnetfeld. Das macht Spannung.
+
+7
+00:00:54,000 --> 00:00:59,100
+Bei jedem Schritt wird ein Teil
+der Energie zu Wärme.
+
+8
+00:00:59,200 --> 00:01:05,400
+Von 1000 Energiekugeln kommen höchstens
+etwa 2 zurück (berechnet).
+
+9
+00:01:05,500 --> 00:01:11,100
+Nein. Auch das beste Rad kann
+seine Pumpe nicht antreiben.
+
+10
+00:01:11,500 --> 00:01:18,900
+In der Natur ist die Sonne die Pumpe:
+Wasser verdunstet und regnet über Bergen ab.
+
+11
+00:01:19,200 --> 00:01:27,200
+Probier es aus: Dreh einen kleinen Motor
+hin und zurück und miss dabei die Spannung.

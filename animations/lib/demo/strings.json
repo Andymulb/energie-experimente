@@ -1,0 +1,63 @@
+{
+  "id": "demo",
+  "duration": 5.0,
+  "languages": [
+    "en",
+    "de"
+  ],
+  "title": {
+    "en": "Steam boat",
+    "de": "Dampfboot"
+  },
+  "title_time": [
+    0,
+    2.0
+  ],
+  "captions": [
+    {
+      "start": 2.1,
+      "end": 5.0,
+      "en": "Steam pushes the boat.",
+      "de": "Dampf schiebt das Boot."
+    }
+  ],
+  "labels": [
+    {
+      "anchor": "hud_top_right",
+      "start": 0.4,
+      "end": 5.0,
+      "en": "library demo",
+      "de": "Demo der Werkzeuge"
+    },
+    {
+      "anchor": "coil",
+      "start": 2.2,
+      "end": 5.0,
+      "en": "Brass tube",
+      "de": "Messingrohr"
+    },
+    {
+      "anchor": "flame",
+      "start": 2.2,
+      "end": 5.0,
+      "en": "Heat",
+      "de": "Wärme",
+      "chip": "heat"
+    },
+    {
+      "anchor": "thrust_tip",
+      "start": 2.9,
+      "end": 5.0,
+      "en": "Thrust",
+      "de": "Schub",
+      "chip": "force"
+    }
+  ],
+  "poster": {
+    "t": 3.6,
+    "subtitle": {
+      "en": "How does it move?",
+      "de": "Was treibt es an?"
+    }
+  }
+}

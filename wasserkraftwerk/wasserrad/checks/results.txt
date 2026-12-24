@@ -1,0 +1,63 @@
+PASS | features without error or warning, sketches fully defined | expected 0 and 0 | measured 0 and 0 of 55 features, 20 sketches
+PASS | every body is one closed solid | expected 7 of 7 | measured 7 of 7
+PASS | overlaps of the assembled bodies | expected none except the press fit rod/shaft | measured 0 unintended, press fit 0.28 mm3
+PASS | drive shaft: place along x | expected -26 to 44.5 | measured -26.000 to 44.500
+PASS | nut: place along x | expected -44.5 to -13.7 | measured -44.500 to -13.700
+PASS | pinion: place along x | expected 36.5 to 45.5 | measured 36.500 to 45.500
+PASS | hub: place along x | expected -13.6 to 13.725 | measured -13.600 to 13.725
+PASS | rod: place along x | expected -56 to 56 | measured -56.000 to 56.000
+PASS | axes: wheel y 84 z 102, generator y 123 z 102 | expected 0.00 off | measured 0.000 and 0.000 mm off
+PASS | flange: flat clamping ring at x 13.7 | expected dia 16.4 to 24.0 | measured dia 16.40 to 24.00
+PASS | nut: flat clamping ring at x -13.7 | expected dia 16.4 to 24.0 | measured dia 16.40 to 24.00
+PASS | hub: distance of the CD seats | expected 25.00 mm (flat shoulder x -12.5, cone dia 15.00 at x +12.5) | measured shoulder present True, cone dia 14.999
+PASS | hub: bore on the mandrel dia 10 | expected 10.5 mm = 0.25 play per side | measured 10.500 mm
+PASS | side play to the thrust pads at 45.5 | expected 1.0 mm each side | measured 1.00 and 1.00 mm
+PASS | side play left in total with CDs of 1.1 to 1.5 mm, also with 0.3 mm of glue under each CD | expected at least 0.5 mm | measured 1.1 mm: 2.2 (1.6 with glue), 1.2 mm: 2.0 (1.4 with glue), 1.5 mm: 1.4 (0.8 with glue) mm
+PASS | three crush ribs in the gear hold the rod | expected dia 3.95 over 6 mm, wall at least 4.75 mm | measured dia 3.945 to 3.947, wall 4.75 mm
+PASS | three guide ribs below the thread centre the rod | expected dia 4.10 over 2 mm, wall at least 2.7 mm | measured dia 4.094 to 4.097, wall 2.74 mm
+PASS | no rib in the thin threaded end | expected free bore dia 4.5 (wall 1.6) | measured dia 4.489, wall 1.51 mm
+PASS | big gear: tip radius, tooth thickness at r 31.25 | expected 32.127 and 1.433 mm (gap 0.40, shift -0.418) | measured 32.127 and 1.431 mm
+PASS | pinion: tip radius, tooth thickness at r 7.5 | expected 9.125 and 2.086 mm | measured 9.125 and 2.086 mm
+PASS | tooth form against the exact rack-generated involute | expected under 0.01 mm off | measured big gear 0.0031, pinion 0.0017 mm
+PASS | contact ratio at centre distance 39.0 | expected at least 1.3 | measured 1.32 (39.2: 1.17)
+PASS | mesh simulation, every surface +0.07 mm, axes 39.0 mm apart | expected no jam, play 0.15 to 0.5 mm, error under 0.05 deg | measured play 0.30 to 0.31 mm, error 0.004 deg
+PASS | mesh simulation, every surface +0.00 mm, axes 39.0 mm apart | expected no jam, play 0.5 to 0.7 mm, error under 0.05 deg | measured play 0.60 to 0.61 mm, error 0.004 deg
+PASS | mesh simulation, every surface +0.07 mm, axes 38.8 mm apart | expected no jam, play 0.05 to 0.5 mm, error under 0.05 deg | measured play 0.15 to 0.16 mm, error 0.004 deg
+PASS | mesh simulation, every surface +0.00 mm, axes 39.3 mm apart | expected no jam, play 0.15 to 1.0 mm, error under 0.05 deg | measured play 0.84 to 0.84 mm, error 0.003 deg
+PASS | two full turns with run-out 0.10 / 0.05 mm and every surface 0.07 mm fat | expected no jam in 400 positions from 38.85 mm on | measured 38.8: 1 jams, play 0.00 to 0.26, 38.85: 0 jams, play 0.08 to 0.29, 38.9: 0 jams, play 0.12 to 0.33, 39.0: 0 jams, play 0.20 to 0.41, 39.2: 0 jams, play 0.35 to 0.58 mm
+PASS | the same with exact surfaces | expected no jam, play at most 0.9 mm | measured 38.8: 0 jams, play 0.35 to 0.55, 39.0: 0 jams, play 0.50 to 0.71, 39.2: 0 jams, play 0.65 to 0.88 mm
+PASS | wheel dropped in from above finds into mesh, axle 0.25 mm off to either side in its slot | expected 0 of 12 gear positions stuck (also with +0.07 mm) | measured [0, 0, 0] and [0, 0, 0] of 12
+PASS | nut clamps CDs of 1.1 mm | expected thread free of overlap | measured 0.000 mm3
+PASS | nut clamps CDs of 1.2 mm | expected thread free of overlap | measured 0.000 mm3
+PASS | nut clamps CDs of 1.5 mm | expected thread free of overlap | measured 0.000 mm3
+PASS | nut clamps CDs of 0.7 mm | expected thread free of overlap | measured 0.000 mm3
+PASS | nut clamps CDs of 2.2 mm | expected thread free of overlap | measured 0.000 mm3
+PASS | right-hand thread (turning about +x moves the nut to +x) | expected the opposite sense collides | measured 32.6 mm3 overlap
+PASS | turns from first grip to tight | expected about 1 | measured nut is free after 6.75 mm = 1.12 turns
+PASS | play in the thread | expected 0.28 mm radial = +-17 deg | measured free from -16 to 16 deg = 0.27 mm axial each way
+PASS | turning wheel, with side play, to posts dia 20 | expected about 3.9 mm, at least 2 | measured 3.87 mm
+PASS | turning wheel, with side play, to post sockets dia 23.7 up to z 90 | expected about 4.0 mm, at least 2 | measured 4.07 mm
+PASS | big gear leaning on the pad: gap to the motor front at 46.4 | expected 0.90 mm (46.4 - 45.5) | measured 0.90 mm
+PASS | the same with the axle as crooked as its 4.5 mm slots allow | expected at least 0.7 mm | measured 0.75 mm (axle turned by 0.31 deg)
+PASS | turning wheel to the side walls at 48.4 | expected at least 2.9 mm with full side play | measured 2.90 mm
+PASS | lowest point of the wheel above the basin floor | expected z 42 against 1.2 | measured z 42.0
+PASS | gears overlap sideways at every side play | expected 7 mm of 7 | measured 7.0 mm
+PASS | 0.3 Nm hand torque: clamping force, stress in the mandrel core across the layers | expected at least 40 N, at most 10 MPa | measured 52 N, 3.9 MPa (13 MPa at 1 Nm; PLA holds about 38)
+PASS | 0.3 Nm hand torque: shear in the thread | expected at most 5 MPa | measured 0.5 MPa
+PASS | 0.3 Nm hand torque: bending of the CD on the cone end of the hub | expected at most 10 MPa (polycarbonate yields at about 60) | measured 4 MPa, free rim moves 0.4 mm; with the ring from dia 18: 9 MPa, 0.9 mm
+PASS | clamped wheel transmits | expected at least 20 times the 5 mNm of the jet | measured 273 mNm
+PASS | friction of the rod in the slots against a child wheel (2.2 to 3.7 mNm standing still) | expected at most 0.7 mNm (old journals dia 10: 1.6) | measured 112 g turning, 0.33 mNm wet (mu 0.15) to 0.66 mNm dry (mu 0.30); dia 10: 1.65
+PASS | run-out of a CD | expected at most 0.5 mm | measured 0.42 mm (hub on mandrel 0.25, CD on hub 0.125, rod in its guide ribs 0.05)
+PASS | slicing Antriebswelle, 8 wall loops | expected no support | measured 1.07 h, 19.4 g, support 0%
+PASS | slicing Spannmutter, 4 wall loops | expected no support | measured 0.38 h, 6.8 g, support 0%
+PASS | slicing Zahnrad Generator, 8 wall loops | expected no support | measured 0.25 h, 2.1 g, support 0%
+PASS | slicing one hub, outer brim 3 mm, brim gap 0 | expected no support | measured 0.30 h, 3.3 g, support 0%
+PASS | 20 hubs on one plate, outer brim 3 mm, brim gap 0 | expected at most 8 min and 5 g each | measured 2.10 h, 60.4 g = 6.3 min and 3.0 g each, support 0%
+PASS | first layer of the 20 hubs | expected 20 feet, brim and hub joined, each at least 200 mm2, brim inside the 22 mm flange | measured 20 feet of 209 to 209 mm2 (hub alone 56 mm2), brim up to dia 19.7 mm
+PASS | second layer of the hubs lies on the edge of the brim | expected at least 0.2 mm all around (0.13 mm with the standard brim gap) | measured 0.22 mm
+PASS | bench set (shaft, nut, pinion) on one plate, all with 8 wall loops | expected at most 1.5 h | measured 1.44 h, 30 g, support 0%
+PASS | mesh simulation with the printed lines of the slicer | expected no jam, play 0.30 to 0.75 mm, error under 0.1 deg | measured play 0.63 to 0.66 mm, error 0.050 deg
+PASS | bore of the shaft as the slicer lays it, before shrinkage | expected crush ribs 3.95, free 4.5, guide ribs 4.1, free 4.5, each +-0.1 | measured 3.90, 4.44, 4.05, 4.44
+PASS | shaft: solid ring of lines around the three crush ribs, layers 2.2 to 5.2 | expected at least 3 mm (1.65 with 4 wall loops) | measured 3.25, 3.25, 3.25, 3.25 mm
+PASS | shaft: tube above the gear | expected solid, at most 2 % open | measured 0.0 %, 0.0 %, 0.0 %
+PASS | small gear: body below the teeth | expected solid, at most 2 % open (about 30 % with 4 wall loops) | measured 0.3 %, 0.3 %, 0.3 %

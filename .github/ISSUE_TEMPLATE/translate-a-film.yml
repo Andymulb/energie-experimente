@@ -1,0 +1,55 @@
+name: Translate a film
+description: Send the texts of a film in a new language. / Texte eines Films in einer neuen Sprache schicken.
+title: "Translation: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You need no 3D program. The tables are in [animations/translate](https://github.com/Andymulb/energie-experimente/tree/main/animations/translate). Fill in the empty column and keep to the length in the last column.
+        You can also open this form first and say that you are working on it, so that nobody does the same work twice.
+  - type: dropdown
+    id: film
+    attributes:
+      label: Film
+      multiple: true
+      options:
+        - Screw pump
+        - Water wheel
+        - Steam boat
+        - Tesla valve
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: French
+    validations:
+      required: true
+  - type: textarea
+    id: table
+    attributes:
+      label: The filled table
+      description: Drag the CSV or XLSX file into this field. Leave it empty if you are still working on it.
+  - type: dropdown
+    id: level
+    attributes:
+      label: How well do you know the language?
+      options:
+        - It is my first language
+        - I speak it well
+        - I used a translation program and checked the result
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name for the credits
+      description: Only if you want to be named. This name becomes public.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Please confirm
+      options:
+        - label: I made this translation and it may be used under CC BY 4.0.
+          required: true

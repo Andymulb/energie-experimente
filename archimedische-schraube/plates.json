@@ -1,0 +1,120 @@
+{
+ "title": "Archimedische Schraube",
+ "parts": {
+  "becken": {
+   "design": "Archimedische Schraube.sc",
+   "body": "Becken",
+   "stl": "stl/Becken.stl",
+   "name": "Becken",
+   "color": "#23616b",
+   "settings": {
+    "wall_loops": "4",
+    "bottom_shell_layers": "6"
+   }
+  },
+  "schraube": {
+   "design": "Archimedische Schraube.sc",
+   "body": "Schraube",
+   "stl": "stl/Schraube.stl",
+   "name": "Schraube",
+   "color": "#e39a33",
+   "pad": 9,
+   "settings": {
+    "wall_loops": "4",
+    "bottom_shell_layers": "6",
+    "wall_generator": "arachne",
+    "sparse_infill_pattern": "lightning",
+    "seam_position": "random"
+   }
+  }
+ },
+ "plates": [
+  {
+   "name": "1 Probe - ein Bausatz",
+   "at": [
+    [
+     "becken",
+     0,
+     110,
+     90
+    ],
+    [
+     "schraube",
+     0,
+     128,
+     185
+    ]
+   ]
+  },
+  {
+   "name": "2 Vier Becken",
+   "at": [
+    [
+     "becken",
+     90,
+     41,
+     135
+    ],
+    [
+     "becken",
+     0,
+     167,
+     54
+    ],
+    [
+     "becken",
+     0,
+     167,
+     131.5
+    ],
+    [
+     "becken",
+     0,
+     167,
+     209
+    ]
+   ]
+  },
+  {
+   "name": "3 Sechs Schrauben",
+   "at": [
+    [
+     "schraube",
+     0,
+     63,
+     100
+    ],
+    [
+     "schraube",
+     0,
+     128,
+     100
+    ],
+    [
+     "schraube",
+     0,
+     193,
+     100
+    ],
+    [
+     "schraube",
+     0,
+     63,
+     165
+    ],
+    [
+     "schraube",
+     0,
+     128,
+     165
+    ],
+    [
+     "schraube",
+     0,
+     193,
+     165
+    ]
+   ]
+  }
+ ]
+}

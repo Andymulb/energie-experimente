@@ -1,0 +1,21 @@
+{
+  "id": "tesla-valve",
+  "lines": [
+    {"id": "n01", "start": 3.4, "end": 8.7, "en": "Two Tesla valves, exactly the same. But the right one stands upside down.", "de": "Zwei gleiche Teslaventile. Aber das rechte steht auf dem Kopf."},
+    {"id": "n02", "start": 9.7, "end": 13.6, "en": "The left one is empty, the right one is not. Why?", "de": "Links ist schon leer. Rechts läuft es noch. Warum?"},
+    {"id": "n03", "start": 15.8, "end": 21.1, "en": "Inside there is no flap and no ball. Only the water moves.", "de": "Innen ist keine Klappe und keine Kugel. Nur das Wasser bewegt sich."},
+    {"id": "n04", "start": 21.6, "end": 28.7, "en": "The easy way: the fast, dark blue water runs almost straight past the loops.", "de": "Die leichte Richtung: Das schnelle, dunkle Wasser läuft fast gerade an den Schleifen vorbei."},
+    {"id": "n05", "start": 29.1, "end": 31.6, "en": "Turned round: the hard way.", "de": "Umgedreht: die schwere Richtung."},
+    {"id": "n06", "start": 32.1, "end": 38.0, "en": "Fast water keeps going straight. So at the fork, most of it shoots into the loop.", "de": "Schnelles Wasser läuft geradeaus weiter. Das meiste schießt in die Schleife."},
+    {"id": "n07", "start": 38.6, "end": 44.4, "en": "The loop turns it round and throws it sideways, in the way of the rest.", "de": "Die Schleife lenkt es um und wirft es dem übrigen Wasser quer in den Weg."},
+    {"id": "n08", "start": 45.2, "end": 50.2, "en": "Here the streams collide. Look at the swirls: they cost energy.", "de": "Hier prallen die Ströme aufeinander. Die Wirbel kosten Energie."},
+    {"id": "n09", "start": 52.3, "end": 55.3, "en": "All ten loops slow the water like this.", "de": "So bremst jede der zehn Schleifen."},
+    {"id": "n10", "start": 55.8, "end": 59.5, "en": "Now the water only creeps. This is time lapse.", "de": "Jetzt kriecht das Wasser, hier im Zeitraffer."},
+    {"id": "n11", "start": 60.0, "end": 63.0, "en": "Even turned round, the lines are the same.", "de": "Auch umgedreht sind die Linien gleich."},
+    {"id": "n12", "start": 63.5, "end": 68.5, "en": "The trick needs speed. Only fast water shoots straight into the loop.", "de": "Der Trick braucht Tempo. Nur schnelles Wasser schießt geradeaus."},
+    {"id": "n13", "start": 69.2, "end": 72.9, "en": "The valve never closes. It only slows the water.", "de": "Das Ventil macht nie ganz zu. Es bremst nur."},
+    {"id": "n14", "start": 73.9, "end": 79.2, "en": "Try it. Time the water from the line until the cup is empty.", "de": "Probier es aus. Miss die Zeit ab der Linie, bis der Becher leer ist."},
+    {"id": "n15", "start": 80.1, "end": 84.3, "en": "By our calculation, the hard way takes much longer.", "de": "Laut Rechnung dauert die schwere Richtung viel länger."},
+    {"id": "n16", "start": 85.2, "end": 87.1, "en": "And what do you measure?", "de": "Und was misst du?"}
+  ]
+}

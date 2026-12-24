@@ -1,0 +1,7 @@
+PASS | crush ribs in the gear, bore as drawn / 0.1 / 0.2 / 0.3 mm smaller: tension in the wall | expected at most 35 MPa (PLA+ holds 46 to 59) | measured rib force 163 / 373 / 442 / 504 N, tension 10 / 22 / 26 / 30 MPa, across the layers 3 / 7 / 8 / 9 MPa
+PASS | the three crush ribs hold the rod alone | expected at least 100 N | measured 147 / 335 / 398 / 453 N along the axis, 0.29 / 0.67 / 0.80 / 0.91 Nm against turning
+PASS | guide ribs below the thread: tension in the wall | expected no more than a touch (10 N) until the bore is 0.1 mm smaller, then at most 25 MPa | measured rib force 0 / 5 / 94 / 134 N, tension 0 / 1 / 16 / 22 MPa, across the layers 0 / 0 / 8 / 11 MPa
+     | for comparison, ribs in the thin threaded end instead: rib force 107 / 294 / 395 / 454 N, tension 18 / 49 / 66 / 76 MPa
+PASS | rod in the gear, drawn solid: bore 0.1 / 0.2 / 0.3 mm smaller | expected at most 35 MPa | measured tension around the bore 20 / 24 / 28 MPa, rib force 352 / 427 / 488 N, the ribs hold 317 / 384 / 439 N
+     | rod in the gear, 4 wall loops: bore 0.1 / 0.2 / 0.3 mm smaller | expected for comparison | measured tension around the bore 36 / 48 / 55 MPa, rib force 300 / 400 / 460 N, the ribs hold 270 / 360 / 414 N
+PASS | rod in the gear, 8 wall loops: bore 0.1 / 0.2 / 0.3 mm smaller | expected at most 35 MPa | measured tension around the bore 22 / 27 / 31 MPa, rib force 346 / 424 / 485 N, the ribs hold 311 / 382 / 437 N

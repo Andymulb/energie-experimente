@@ -1,0 +1,352 @@
+{
+ "title": "Wasserkraftwerk",
+ "color": "#1F572F",
+ "parts": {
+  "passprobe": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Passprobe",
+   "stl": "pruefstand/stl/Passprobe.stl",
+   "chord": 0.012,
+   "name": "Passprobe",
+   "color": "#e39a33",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "3"
+   }
+  },
+  "dichtprobe": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Dichtprobe",
+   "stl": "pruefstand/stl/Dichtprobe.stl",
+   "chord": 0.012,
+   "name": "Dichtprobe",
+   "color": "#2f6a94",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "3"
+   }
+  },
+  "ritzel": {
+   "design": "wasserrad/Wasserkraftwerk - Wasserrad.sc",
+   "body": "Zahnrad Generator",
+   "stl": "wasserrad/stl/Zahnrad Generator.stl",
+   "name": "Zahnrad Generator",
+   "color": "#e39a33",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "8",
+    "wall_generator": "arachne"
+   }
+  },
+  "becken": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Becken",
+   "stl": "pruefstand/stl/Becken.stl",
+   "chord": 0.018,
+   "name": "Becken",
+   "color": "#2f6a94",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "3"
+   }
+  },
+  "duese8": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Ablassstutzen 8 mm",
+   "stl": "pruefstand/stl/Ablassstutzen 8 mm.stl",
+   "chord": 0.012,
+   "name": "Ablassstutzen 8 mm",
+   "color": "#e39a33",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "3"
+   }
+  },
+  "duese6": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Ablassstutzen 6 mm",
+   "stl": "pruefstand/stl/Ablassstutzen 6 mm.stl",
+   "chord": 0.012,
+   "name": "Ablassstutzen 6 mm",
+   "color": "#e39a33",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "3"
+   }
+  },
+  "stopfen": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Stopfen",
+   "stl": "pruefstand/stl/Stopfen.stl",
+   "chord": 0.012,
+   "name": "Stopfen",
+   "color": "#c8452f",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "4",
+    "brim_type": "outer_only",
+    "brim_width": "5",
+    "brim_object_gap": "0"
+   }
+  },
+  "fuellstutzen": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Füllstutzen",
+   "stl": "pruefstand/stl/Füllstutzen.stl",
+   "chord": 0.012,
+   "name": "Füllstutzen",
+   "color": "#e39a33",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "3"
+   }
+  },
+  "lager_original": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Generatorlager Original",
+   "stl": "pruefstand/stl/Generatorlager Original.stl",
+   "chord": 0.012,
+   "name": "Generatorlager Original",
+   "color": "#e39a33",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "3"
+   }
+  },
+  "lager_rf300": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Generatorlager RF-300",
+   "stl": "pruefstand/stl/Generatorlager RF-300.stl",
+   "chord": 0.012,
+   "name": "Generatorlager RF-300",
+   "color": "#e39a33",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "3"
+   }
+  },
+  "speicher": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Speicherbecken",
+   "stl": "pruefstand/stl/Speicherbecken.stl",
+   "chord": 0.012,
+   "name": "Speicherbecken",
+   "color": "#2f6a94",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "4",
+    "wall_generator": "arachne"
+   }
+  },
+  "welle": {
+   "design": "wasserrad/Wasserkraftwerk - Wasserrad.sc",
+   "body": "Antriebswelle",
+   "stl": "wasserrad/stl/Antriebswelle.stl",
+   "name": "Antriebswelle",
+   "color": "#2f7f7c",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "8",
+    "wall_generator": "arachne"
+   }
+  },
+  "mutter": {
+   "design": "wasserrad/Wasserkraftwerk - Wasserrad.sc",
+   "body": "Spannmutter",
+   "stl": "wasserrad/stl/Spannmutter.stl",
+   "name": "Spannmutter",
+   "color": "#e39a33",
+   "settings": {
+    "bottom_shell_layers": "8",
+    "inner_wall_speed": "200",
+    "internal_solid_infill_speed": "200",
+    "wall_loops": "4",
+    "wall_generator": "arachne"
+   }
+  },
+  "nabe": {
+   "design": "wasserrad/Wasserkraftwerk - Wasserrad.sc",
+   "body": "Nabe",
+   "stl": "wasserrad/stl/Nabe.stl",
+   "name": "Nabe",
+   "color": "#d9b13b",
+   "pad": 4,
+   "settings": {
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "brim_object_gap": "0"
+   }
+  },
+  "pfosten": {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Pfosten",
+   "stl": "pruefstand/stl/Pfosten.stl",
+   "chord": 0.012,
+   "name": "Pfosten",
+   "color": "#b9bdc0"
+  }
+ },
+ "plates": [
+  {
+   "name": "1 Zuerst - Passprobe, Dichtprobe, Zahnrad",
+   "spacing": 14,
+   "items": [
+    [
+     "passprobe",
+     1,
+     0
+    ],
+    [
+     "dichtprobe",
+     1,
+     0
+    ],
+    [
+     "ritzel",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "2 Becken und Kleinteile",
+   "at": [
+    [
+     "becken",
+     90,
+     128,
+     179
+    ],
+    [
+     "lager_original",
+     0,
+     38,
+     45
+    ],
+    [
+     "lager_rf300",
+     0,
+     38,
+     82
+    ],
+    [
+     "duese8",
+     0,
+     94,
+     60
+    ],
+    [
+     "duese6",
+     0,
+     146,
+     60
+    ],
+    [
+     "fuellstutzen",
+     0,
+     190,
+     60
+    ],
+    [
+     "stopfen",
+     0,
+     229,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "3 Speicherbecken, Welle, Mutter",
+   "spacing": 12,
+   "items": [
+    [
+     "speicher",
+     1,
+     0
+    ],
+    [
+     "welle",
+     1,
+     0
+    ],
+    [
+     "mutter",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "4 Zwanzig Naben",
+   "items": [
+    [
+     "nabe",
+     20,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "5 Pfosten, nur ohne Rohr",
+   "at": [
+    [
+     "pfosten",
+     0,
+     128,
+     95
+    ],
+    [
+     "pfosten",
+     0,
+     128,
+     120
+    ],
+    [
+     "pfosten",
+     0,
+     128,
+     145
+    ],
+    [
+     "pfosten",
+     0,
+     128,
+     170
+    ]
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "design": "pruefstand/Wasserkraftwerk - Prüfstand.sc",
+   "body": "Generatorlager 130",
+   "stl": "pruefstand/stl/Generatorlager 130.stl",
+   "chord": 0.012,
+   "name": "Generatorlager 130"
+  }
+ ]
+}

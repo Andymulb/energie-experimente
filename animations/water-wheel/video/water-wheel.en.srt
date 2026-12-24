@@ -1,0 +1,53 @@
+1
+00:00:07,400 --> 00:00:13,100
+The pump lifts the water.
+High up it holds more energy.
+
+2
+00:00:13,900 --> 00:00:19,300
+The water leaves the nozzle
+and falls faster and faster.
+
+3
+00:00:20,000 --> 00:00:28,100
+The jet pushes the blades down.
+The weight of the water helps only a little.
+
+4
+00:00:28,800 --> 00:00:36,400
+50 teeth drive 12 teeth. The small gear
+turns about four times as fast.
+
+5
+00:00:37,100 --> 00:00:44,500
+A motor, used the other way round:
+turn it and it produces a voltage.
+
+6
+00:00:45,000 --> 00:00:53,400
+Coils turn between magnets. The magnetic field
+in them keeps changing. This creates a voltage.
+
+7
+00:00:54,000 --> 00:00:59,100
+At every step, some energy turns into heat.
+
+8
+00:00:59,200 --> 00:01:05,400
+Of 1000 beads of energy, at best
+about 2 come back (calculated).
+
+9
+00:01:05,500 --> 00:01:11,100
+No. Even the best wheel
+cannot run its own pump.
+
+10
+00:01:11,500 --> 00:01:18,900
+In nature, the sun is the pump: water
+evaporates and falls as rain on the hills.
+
+11
+00:01:19,200 --> 00:01:27,200
+Try it: turn a small motor one way,
+then the other, and measure the voltage.

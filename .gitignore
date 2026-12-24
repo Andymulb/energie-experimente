@@ -1,0 +1,40 @@
+# belongs into a release, not into git
+*.3mf
+*.mp4
+*.webm
+*.mp3
+*.wav
+*.zip
+
+# made by the tools
+*.bak
+*.part
+*.gcode
+*.blend
+*.blend1
+__pycache__/
+*.pyc
+.venv/
+**/checks/tmp*/
+**/checks/last-run.txt
+animations/*/build/
+animations/*/voice/
+animations/*/data/
+/build/
+/release/
+/*.csv
+/animations/lib/*.csv
+
+# computers and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# never public
+.env
+.env.*
+*.key
+*.pem
+original/
+archiv/

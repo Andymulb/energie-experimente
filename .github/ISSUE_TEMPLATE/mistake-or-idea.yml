@@ -1,0 +1,40 @@
+name: Mistake or idea
+description: Something is wrong, unclear, dangerous or could be better. / Fehler, Unklarheit, Gefahr oder Idee.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or German. Du kannst auf Deutsch schreiben.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      description: Worum geht es?
+      options:
+        - Safety (Sicherheit)
+        - A printed part (Druckteil)
+        - A film (Film)
+        - A text or a number (Text oder Zahl)
+        - A script (Skript)
+        - Something else (Sonstiges)
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where?
+      description: Page, part or time in the film. / Seite, Teil oder Stelle im Film.
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you notice, or what is your idea?
+      description: For facts, please add a source. You can attach a changed STEP file as a zip. / Was ist dir aufgefallen oder was ist deine Idee?
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Please confirm
+      options:
+        - label: What I send may be used under the licences of this project (CC BY 4.0, and MIT for scripts).
+          required: true

@@ -1,0 +1,325 @@
+Archimedische Schraube. Record of the checks on the files in this folder (run_all.py --strength --slice, plus the longer tests at the end).
+Everything here is calculated, simulated or sliced.
+
+=== printability of the STL files
+OK   Becken.stl: size [171.41, 74.2, 101.71], 59.15 cm3, watertight True, bodies 1, bed contact 11821 mm2 | islands 0, bridges 2 (longest 2.7), cantilevers 2 (reach 0.3)
+OK   Schraube.stl: size [46.87, 47.0, 196.13], 77.31 cm3, watertight True, bodies 1, bed contact 336 mm2 | islands 0, bridges 0 (longest 0), cantilevers 0 (reach 0)
+
+=== clearances, brook, tipping, spring arms
+parameters {'lead': 36.0, 'turns': 3.5, 'trough_t': 1.26, 'trough_end': 126.0, 'tower_x': 120.213, 'tower_h': 81.502, 'front_h': 68.412, 'back_h': 57.456, 'chan_a': 41.521, 'chan_b': 44.663, 'chan_c': 47.163, 'bearing_s': 129.0, 'crank_s': 147.5}
+body Becken closed True volume 59.15 cm3, shells 1
+body Schraube closed True volume 77.34 cm3, shells 1
+PASS 2 turning trough to floor | expected >= 2.0 mm (planned 2.6) | measured 2.64 mm at [22.8 -0.2  0. ]
+PASS 2 turning trough to floor cove | expected >= 2.0 mm (planned 2.0) | measured 3.46 mm at [ 6.5 -0.3  2. ]
+PASS 2 turning trough to walls | expected >= 2.0 mm (planned 3.7) | measured 4.01 mm at [120.2   0.8  68.2]
+PASS 2 turning trough to bowl and brook | expected >= 2.0 mm (planned 2.3) | measured 2.52 mm at [105.3  -9.6  59.5]
+PASS 2 turning trough to bearing block | expected >= 2.0 mm (planned 2.3) | measured 3.00 mm at [110.3   1.5  82. ]
+PASS 2 turning trough to socket | expected >= 2.0 mm (planned 2.0) | measured 3.14 mm at [ 6.2 -2.   2.5]
+PASS 2b turning crank to the tower wall | expected >= 9 mm, a 12 mm finger fits (finger.py) | measured 9.98 mm at [120.8   0.   84.3]
+     crank to the bearing block (bearing, for information): 8.60 mm at [112.3  -6.6  96.4]
+PASS 4 brook slope | expected >= 7 % | measured 10.0 %
+PASS 4 brook at 15 ml/s: freeboard | expected >= 2 mm | measured 4.2 mm (depth 6.3 of 10.5 mm, 0.46 m/s)
+PASS 4 bowl channel at 15 ml/s: depth | expected <= 10.5 mm (lip of the corner) | measured 6.3 mm
+PASS 4 end of the brook above MAX | expected >= 4 mm | measured 34.0 mm, MAX 28
+     brook at one turn per second (6.5 ml/s): 4.4 mm deep
+     masses 70 + 43 + 220 g, level 27.0 mm, foot x -24.2..146.4 y -34.2..39.2, handle 134 mm high
+     force that tips it, 220 ml, middle of the handle: sideways 0.89 N, away (+x) 2.18 N, towards the basin (-x) 1.97 N, down 24.76 N, up 1.45 N
+     force that tips it, 220 ml, end of the handle: sideways 0.86 N, away (+x) 2.11 N, towards the basin (-x) 1.90 N, down 15.58 N, up 1.40 N
+     force that tips it, empty, end of the handle: sideways 0.29 N, away (+x) 0.66 N, towards the basin (-x) 0.70 N, down 4.85 N, up 0.52 N
+PASS 6 sideways force at the handle that tips it, 220 ml | expected >= 0.8 N | measured 0.89 N
+PASS 6b hand resting on the end of the handle, 220 ml | expected >= 12 N straight down (a child's arm) | measured 15.6 N
+PASS 10 strain in the spring arms | expected <= 0.8 % as drawn, <= 1.3 % with 0.1 mm print growth | measured 0.64 % / 0.88 %
+PASS 10b clip holds the crank in the open position | expected >= 2.0 N at the handle | measured 3.3 N (4.8 N with 0.1 mm growth); push in 9.1 to 12.5 N
+failed: []
+
+=== lock of the crank, print growth 0 mm per face
+growth 0.00 mm: journal rests 0.35 mm below the axis of the seat
+seated journal over a full turn: largest overlap with seat and lips 0.000 mm2
+angle of the crank (0 = down, 180 = up), free lift: 0 OUT  1 OUT  2 OUT  3 OUT  4 OUT  5 OUT  6 OUT  7 OUT  8 OUT  9 OUT  10 OUT  12 3.8  20 1.7  30 1.7  40 1.5  50 1.0  60 0.8  70 0.8  80 0.8  90 0.8  100 0.8  110 0.8  120 0.8  130 1.0  140 1.5  150 1.7  160 1.7  170 OUT  172 OUT  173 OUT  174 OUT  175 OUT  176 OUT  177 OUT  178 OUT  179 OUT  180 OUT  181 OUT  182 OUT  183 OUT  184 OUT  185 OUT  186 OUT  187 OUT  188 OUT  190 OUT  200 1.7  210 1.7  220 1.5  230 1.0  240 0.8  250 0.8  260 0.8  270 0.8  280 0.8  290 0.8  300 0.8  310 1.0  320 1.5  330 1.7  340 1.7  350 OUT
+comes out only at [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 170, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 190, 350] | play when locked: up to 2.02 mm
+spring noses touch after 0.80 mm of lift; free of the noses at rest: True
+PASS lock: turns freely, blocked at every angle except crank straight up or down
+
+=== lock of the crank, print growth 0.1 mm per face
+growth 0.10 mm: journal rests 0.20 mm below the axis of the seat
+seated journal over a full turn: largest overlap with seat and lips 0.000 mm2
+angle of the crank (0 = down, 180 = up), free lift: 0 OUT  1 OUT  2 OUT  3 OUT  4 OUT  5 OUT  6 OUT  7 3.7  8 3.4  9 2.8  10 2.8  12 1.2  20 1.1  30 0.9  40 0.9  50 0.6  60 0.4  70 0.4  80 0.4  90 0.4  100 0.4  110 0.4  120 0.4  130 0.6  140 0.9  150 0.9  160 1.1  170 2.8  172 3.4  173 3.7  174 OUT  175 OUT  176 OUT  177 OUT  178 OUT  179 OUT  180 OUT  181 OUT  182 OUT  183 OUT  184 OUT  185 OUT  186 OUT  187 3.7  188 3.4  190 2.8  200 1.1  210 0.9  220 0.9  230 0.6  240 0.4  250 0.4  260 0.4  270 0.4  280 0.4  290 0.4  300 0.4  310 0.7  320 0.9  330 0.9  340 1.1  350 2.8
+comes out only at [0, 1, 2, 3, 4, 5, 6, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186] | play when locked: up to 1.32 mm
+spring noses touch after 0.20 mm of lift; free of the noses at rest: True
+PASS lock: turns freely, blocked at every angle except crank straight up or down
+
+=== lock of the crank, print growth 0.15 mm per face
+growth 0.15 mm: journal rests 0.10 mm below the axis of the seat
+seated journal over a full turn: largest overlap with seat and lips 0.000 mm2
+angle of the crank (0 = down, 180 = up), free lift: 0 OUT  1 OUT  2 OUT  3 OUT  4 OUT  5 3.0  6 3.0  7 2.2  8 2.3  9 2.0  10 0.9  12 0.9  20 0.7  30 0.5  40 0.5  50 0.5  60 0.2  70 0.2  80 0.2  90 0.2  100 0.2  110 0.2  120 0.2  130 0.5  140 0.5  150 0.5  160 0.7  170 0.9  172 2.3  173 2.2  174 3.0  175 3.0  176 OUT  177 OUT  178 OUT  179 OUT  180 OUT  181 OUT  182 OUT  183 OUT  184 OUT  185 3.0  186 3.0  187 2.2  188 2.3  190 0.9  200 0.7  210 0.5  220 0.5  230 0.5  240 0.2  250 0.2  260 0.2  270 0.2  280 0.2  290 0.2  300 0.2  310 0.5  320 0.5  330 0.5  340 0.7  350 1.0
+comes out only at [0, 1, 2, 3, 4, 176, 177, 178, 179, 180, 181, 182, 183, 184] | play when locked: up to 0.82 mm
+spring noses touch after 0.05 mm of lift; free of the noses at rest: False
+PASS lock: turns freely, blocked at every angle except crank straight up or down
+
+=== room for a finger between crank and tower
+places tried 8804; least room for a finger of 12 mm: 0.40 mm, lying at x 120.9 y -4.2 z 84.3
+   on the edge of the tower: 0.40 mm
+   smallest distance of the turning crank to the tower wall and badge: 9.96 mm at [120.8   0.   84.3]
+PASS a finger of 12 mm is never squeezed
+
+=== insertion of the screw (all rigid but the spring arms)
+grids [[304, 148, 208], [167, 227, 227], [213, 240, 229]]
+points 346456
+seated at rest, all turning angles: smallest distance -0.15 mm (accuracy of the grid 0.15 mm; exact sections: lockfit.py)
+crank straight down  goes in; tightest place on the way 0.20 mm
+crank straight up    goes in; tightest place on the way 0.22 mm
+crank at 4 deg       goes in; tightest place on the way 0.17 mm
+crank at 176 deg     goes in; tightest place on the way 0.17 mm
+crank at 8 deg       goes in; tightest place on the way -0.05 mm
+crank at 172 deg     goes in; tightest place on the way -0.04 mm
+crank at 15 deg      stays out: rests on the lips at a tilt of 4.00 deg = 9.5 mm above the seat
+crank at 30 deg      stays out: rests on the lips at a tilt of 4.00 deg = 9.5 mm above the seat
+crank at 60 deg      stays out: rests on the lips at a tilt of 4.25 deg = 10.1 mm above the seat
+crank at 90 deg      stays out: rests on the lips at a tilt of 4.25 deg = 10.1 mm above the seat
+crank at 135 deg     stays out: rests on the lips at a tilt of 4.00 deg = 9.5 mm above the seat
+crank at 165 deg     stays out: rests on the lips at a tilt of 4.00 deg = 9.5 mm above the seat
+crank at 195 deg     stays out: rests on the lips at a tilt of 4.00 deg = 9.5 mm above the seat
+crank at 270 deg     stays out: rests on the lips at a tilt of 4.25 deg = 10.1 mm above the seat
+crank at 345 deg     stays out: rests on the lips at a tilt of 4.00 deg = 9.5 mm above the seat
+PASS insertion: free way in with the crank straight up or down, blocked at every other angle (values below 0.1 mm are contact within the accuracy of the grid)
+
+=== full turn on the exact bodies (SolidCraft)
+{
+  "budget_s": 900.0,
+  "clear": true,
+  "collisions": [],
+  "pairs": 1,
+  "samples": 61,
+  "steps": 60,
+  "stopped_at": null,
+  "stopped_by_loop": null,
+  "study": "Pumping, one turn",
+  "truncated": false
+}
+
+=== water per turn, scoop, pour points (static model on the real meshes)
+water per turn, buckets in the middle: mean 6.67 ml, min 6.62, max 6.73 (37 values, voxel 0.35 mm)
+scoop: water level above the floor -> bucket [(9.4, 0.419), (11.8, 0.985), (14.5, 1.905), (17.4, 3.126), (19.9, 4.22), (22.4, 5.289), (24.4, 6.127), (25.9, 6.579), (26.9, 6.693), (27.7, 6.692)]
+level for 80 / 95 % of a full bucket: 22.5 / 25.1 mm
+last bucket (volume left, pour point, height of the bowl below, smallest bowl height within 5 mm around)
+  turn 240 deg  6.68 ml  x 110.6 y -4.1 z 72.4  bowl at 53.7 (fall 18.7)  around 48.7  wall 9.6 mm behind  ok
+  turn 255 deg  5.92 ml  x 113.3 y +6.6 z 72.2  bowl at 49.9 (fall 22.3)  around 45.3  wall 6.9 mm behind  ok
+  turn 270 deg  4.70 ml  x 114.0 y +7.7 z 71.3  bowl at 49.1 (fall 22.2)  around 45.8  wall 6.2 mm behind  ok
+  turn 285 deg  3.21 ml  x 114.9 y +6.4 z 69.9  bowl at 48.3 (fall 21.6)  around 45.4  wall 5.3 mm behind  ok
+  turn 300 deg  2.17 ml  x 115.5 y +1.7 z 69.1  bowl at 48.2 (fall 20.9)  around 45.8  wall 4.7 mm behind  ok
+  turn 315 deg  1.68 ml  x 115.5 y -1.7 z 69.2  bowl at 48.5 (fall 20.7)  around 46.2  wall 4.7 mm behind  ok
+  turn 330 deg  1.21 ml  x 115.5 y -0.4 z 69.1  bowl at 48.4 (fall 20.7)  around 46.1  wall 4.7 mm behind  ok
+  turn 345 deg  0.83 ml  x 115.5 y +0.4 z 69.1  bowl at 48.3 (fall 20.8)  around 46.0  wall 4.7 mm behind  ok
+  turn   0 deg  0.60 ml  x 115.4 y -3.2 z 69.3  bowl at 48.8 (fall 20.5)  around 46.2  wall 4.8 mm behind  ok
+  turn  15 deg  0.28 ml  x 115.5 y +0.7 z 69.1  bowl at 48.3 (fall 20.8)  around 45.9  wall 4.7 mm behind  ok
+  turn  30 deg  0.10 ml  x 115.5 y -0.4 z 69.1  bowl at 48.4 (fall 20.7)  around 46.1  wall 4.7 mm behind  ok
+PASS water per turn >= 5.5 ml; PASS all pour points land in the bowl, at least 5 mm from its free edges
+
+=== water in the basin
+level 20 mm: 165 ml
+level 22 mm: 181 ml  MIN
+level 25 mm: 205 ml
+level 28 mm: 229 ml  MAX
+level 30 mm: 244 ml
+level 40 mm: 322 ml
+while pumping from MAX: level 24.2 mm
+5 turns with a sponge in the brook: buckets [6.1, 5.7, 5.4, 5.2, 4.9] ml = 27 ml lifted; 20 to 26 g in the sponge if 75 to 95 % reach the brook (80 % in the water simulation)
+
+=== clinging water at slow turning
+turn 240: starts at x 113.5 z 71.3, falls off at x 112.0 y +4.0 z 63.8 (own s 119.9, r 24.2) -> bowl 12 mm below; still in the bucket 6.6 ml
+turn 246: starts at x 113.8 z 70.8, falls off at x 112.1 y +3.9 z 64.2 (own s 120.3, r 24.0) -> bowl 13 mm below; still in the bucket 6.3 ml
+turn 252: starts at x 114.2 z 70.4, falls off at x 113.0 y +5.3 z 64.9 (own s 121.4, r 24.2) -> bowl 15 mm below; still in the bucket 6.1 ml
+turn 258: starts at x 114.5 z 69.9, falls off at x 113.4 y +5.8 z 65.5 (own s 122.1, r 24.1) -> bowl 16 mm below; still in the bucket 5.7 ml
+turn 264: starts at x 114.8 z 69.4, falls off at x 113.9 y +4.7 z 65.5 (own s 122.5, r 24.1) -> bowl 16 mm below; still in the bucket 5.2 ml
+turn 270: starts at x 115.2 z 68.9, falls off at x 114.3 y +3.9 z 65.6 (own s 122.9, r 24.1) -> bowl 16 mm below; still in the bucket 4.7 ml
+turn 276: starts at x 115.5 z 68.5, falls off at x 114.8 y +4.2 z 66.0 (own s 123.6, r 24.1) -> bowl 17 mm below; still in the bucket 4.1 ml
+turn 282: starts at x 115.8 z 68.1, falls off at x 115.2 y +3.1 z 66.1 (own s 123.9, r 24.1) -> bowl 18 mm below; still in the bucket 3.5 ml
+turn 288: starts at x 116.0 z 67.7, falls off at x 115.7 y +2.7 z 66.3 (own s 124.5, r 24.2) -> bowl 18 mm below; still in the bucket 3.0 ml
+turn 294: starts at x 116.1 z 67.6, falls off at x 115.8 y +0.2 z 66.2 (own s 124.4, r 24.2) -> bowl 18 mm below; still in the bucket 2.6 ml
+turn 300: starts at x 116.1 z 67.5, falls off at x 115.8 y +1.2 z 66.8 (own s 124.8, r 23.7) -> bowl 19 mm below; still in the bucket 2.2 ml
+turn 306: starts at x 116.1 z 67.5, falls off at x 115.8 y -1.2 z 66.8 (own s 124.8, r 23.7) -> bowl 19 mm below; still in the bucket 2.0 ml
+turn 312: starts at x 116.1 z 67.6, falls off at x 116.0 y -0.2 z 67.4 (own s 125.3, r 23.3) -> bowl 19 mm below; still in the bucket 1.8 ml
+turn 318: starts at x 116.1 z 67.7, falls off at x 107.9 y -0.3 z 62.0 (own s 115.6, r 23.0) -> bowl 6 mm below; still in the bucket 1.6 ml
+turn 324: starts at x 116.1 z 67.7, falls off at x 108.5 y -0.1 z 62.4 (own s 116.3, r 23.1) -> bowl 7 mm below; still in the bucket 1.4 ml
+turn 330: starts at x 116.0 z 67.7, falls off at x 109.3 y +1.2 z 63.0 (own s 117.3, r 23.1) -> bowl 9 mm below; still in the bucket 1.2 ml
+turn 336: starts at x 116.1 z 67.7, falls off at x 109.3 y -0.5 z 63.0 (own s 117.3, r 23.0) -> bowl 8 mm below; still in the bucket 1.1 ml
+turn 342: starts at x 116.1 z 67.7, falls off at x 110.0 y -0.1 z 63.4 (own s 118.1, r 23.1) -> bowl 9 mm below; still in the bucket 0.9 ml
+turn 348: starts at x 116.0 z 67.7, falls off at x 110.5 y -0.1 z 63.8 (own s 118.7, r 23.1) -> bowl 10 mm below; still in the bucket 0.8 ml
+turn 354: starts at x 116.0 z 67.7, falls off at x 111.1 y +0.6 z 64.2 (own s 119.5, r 23.1) -> bowl 12 mm below; still in the bucket 0.7 ml
+turn 360: starts at x 116.0 z 67.7, falls off at x 111.3 y -1.3 z 64.4 (own s 119.7, r 23.1) -> bowl 12 mm below; still in the bucket 0.6 ml
+turn 366: starts at x 116.0 z 67.7, falls off at x 112.1 y +0.5 z 64.9 (own s 120.7, r 23.1) -> bowl 13 mm below; still in the bucket 0.5 ml
+turn 372: starts at x 116.0 z 67.7, falls off at x 112.4 y -0.3 z 65.2 (own s 121.1, r 23.0) -> bowl 14 mm below; still in the bucket 0.4 ml
+turn 378: starts at x 116.0 z 67.7, falls off at x 112.8 y -0.3 z 65.5 (own s 121.6, r 23.0) -> bowl 14 mm below; still in the bucket 0.3 ml
+turn 384: starts at x 116.0 z 67.7, falls off at x 113.3 y -0.1 z 65.9 (own s 122.3, r 23.0) -> bowl 15 mm below; still in the bucket 0.2 ml
+turn 390: starts at x 116.0 z 67.7, falls off at x 113.8 y -0.2 z 66.2 (own s 122.8, r 23.0) -> bowl 16 mm below; still in the bucket 0.1 ml
+PASS clinging water drips into the bowl at every turning angle
+
+=== strength of the tower, solid
+away from the basin (+x)    seat moves 0.48 mm | tension exceeded by 2 mm3   8.8 MPa at [120.2  21.4  76.3], by 0.3 mm3   9.6 at [119.8 -18.3  81.3], peak 13.2 | across the layers 3.8 at [117.4  26.   71.3]
+away and front              seat moves 0.33 mm | tension exceeded by 2 mm3   8.2 MPa at [119.1 -19.6  80. ], by 0.3 mm3   8.8 at [119.7 -18.7  78.3], peak 9.5 | across the layers 3.7 at [119.9  18.3  72.4]
+away and back               seat moves 0.39 mm | tension exceeded by 2 mm3   9.3 MPa at [121.   20.1  74.5], by 0.3 mm3  10.7 at [118.3 -18.4  74.1], peak 11.9 | across the layers 4.7 at [119.2 -17.6  72.5]
+sideways to the back (+y)   seat moves 0.19 mm | tension exceeded by 2 mm3   7.9 MPa at [118.7 -18.5  73.3], by 0.3 mm3   9.8 at [118.3 -18.4  75.2], peak 13.0 | across the layers 4.6 at [118.5 -19.1  73.2]
+sideways to the front (-y)  seat moves 0.19 mm | tension exceeded by 2 mm3   8.4 MPa at [120.   20.1  72. ], by 0.3 mm3  11.8 at [119.6  20.1  73. ], peak 11.9 | across the layers 4.6 at [119.8  20.7  71.8]
+down                        seat moves 0.12 mm | tension exceeded by 2 mm3   2.8 MPa at [120.4  21.4  73.9], by 0.3 mm3   3.1 at [120.8  20.7  74. ], peak 3.5 | across the layers 1.1 at [116.5  27.3  69.9]
+towards the basin (-x)      seat moves 0.10 mm | tension exceeded by 2 mm3   2.6 MPa at [119.8  20.8  73.8], by 0.3 mm3   3.8 at [119.6  19.9  72.7], peak 3.9 | across the layers 1.5 at [106.   -8.1  91.6]
+towards and front           seat moves 0.17 mm | tension exceeded by 2 mm3   7.2 MPa at [119.8  20.8  73.8], by 0.3 mm3  11.1 at [119.6  19.9  72.7], peak 11.1 | across the layers 4.2 at [119.8  20.7  71.8]
+up                          seat moves 0.17 mm | tension exceeded by 2 mm3   4.4 MPa at [120.5   6.5  71.5], by 0.3 mm3   5.4 at [119.1 -16.7  73.1], peak 6.6 | across the layers 4.0 at [120.5   6.1  71.3]
+pulled along the axis       seat moves 0.48 mm | tension exceeded by 2 mm3   8.9 MPa at [120.1 -17.7  79.7], by 0.3 mm3   9.9 at [120.7 -14.   81.3], peak 14.5 | across the layers 4.6 at [120.5   5.7  71.4]
+down and front              seat moves 0.14 mm | tension exceeded by 2 mm3   5.5 MPa at [119.3 -19.2  75.7], by 0.3 mm3   6.2 at [119.6 -18.9  74.5], peak 6.2 | across the layers 2.5 at [119.2 -19.4  74.8]
+down and back               seat moves 0.18 mm | tension exceeded by 2 mm3   6.0 MPa at [120.4  21.4  73.9], by 0.3 mm3   7.0 at [120.9  20.4  73.7], peak 8.2 | across the layers 3.0 at [118.5 -19.1  73.2]
+WORST 9.3 MPa (tension exceeded by 2 mm3), away and back, 20 N at the handle | 77 s
+
+=== strength of the tower as printed (1.6 mm skins, infill inside)
+away from the basin (+x)    seat moves 0.51 mm | tension exceeded by 2 mm3   8.9 MPa at [120.5 -14.3  81.3], by 0.3 mm3   9.8 at [119.3 -19.1  81.2], peak 13.4 | across the layers 3.9 at [120.8 -13.5  81.1]
+away and front              seat moves 0.35 mm | tension exceeded by 2 mm3   8.2 MPa at [119.1 -19.7  80.3], by 0.3 mm3   8.7 at [119.7 -18.7  78.3], peak 9.7 | across the layers 3.7 at [120.4  11.4  71.3]
+away and back               seat moves 0.41 mm | tension exceeded by 2 mm3   9.2 MPa at [121.   20.1  74.5], by 0.3 mm3  11.0 at [120.3  22.5  75.3], peak 12.1 | across the layers 4.6 at [119.2 -17.6  72.5]
+sideways to the back (+y)   seat moves 0.19 mm | tension exceeded by 2 mm3   8.4 MPa at [118.3 -18.4  76.9], by 0.3 mm3  11.1 at [116.6   1.7  81.2], peak 12.8 | across the layers 4.7 at [118.4 -17.9  73.8]
+sideways to the front (-y)  seat moves 0.20 mm | tension exceeded by 2 mm3   8.5 MPa at [119.4  19.9  73.3], by 0.3 mm3  11.7 at [119.6  20.1  73. ], peak 11.8 | across the layers 4.9 at [120.   19.8  71.8]
+down                        seat moves 0.12 mm | tension exceeded by 2 mm3   2.8 MPa at [120.4  21.5  74.9], by 0.3 mm3   3.1 at [120.9  20.4  73.7], peak 3.6 | across the layers 1.1 at [116.5  27.3  69.9]
+towards the basin (-x)      seat moves 0.10 mm | tension exceeded by 2 mm3   2.6 MPa at [106.6   8.1  92.1], by 0.3 mm3   3.8 at [119.6  19.9  72.7], peak 3.8 | across the layers 1.5 at [106.   -8.1  91.6]
+towards and front           seat moves 0.18 mm | tension exceeded by 2 mm3   7.8 MPa at [115.   -1.8  80.2], by 0.3 mm3  11.0 at [119.6  19.9  72.7], peak 11.0 | across the layers 4.6 at [120.   19.8  71.8]
+up                          seat moves 0.18 mm | tension exceeded by 2 mm3   4.6 MPa at [121.1 -13.4  80.9], by 0.3 mm3   5.5 at [119.1 -16.7  73.1], peak 6.8 | across the layers 3.9 at [120.5   6.1  71.3]
+pulled along the axis       seat moves 0.51 mm | tension exceeded by 2 mm3   9.3 MPa at [120.2 -17.5  81. ], by 0.3 mm3  10.5 at [121.1 -14.   79.8], peak 14.8 | across the layers 4.7 at [120.4  10.   71.1]
+down and front              seat moves 0.14 mm | tension exceeded by 2 mm3   5.4 MPa at [119.3 -19.2  75.7], by 0.3 mm3   6.2 at [119.6 -18.9  74.5], peak 6.2 | across the layers 2.5 at [119.2 -19.4  74.8]
+down and back               seat moves 0.18 mm | tension exceeded by 2 mm3   6.0 MPa at [121.   19.9  74.1], by 0.3 mm3   7.1 at [120.9  20.4  73.7], peak 8.1 | across the layers 2.9 at [118.5 -19.1  73.2]
+WORST 9.3 MPa (tension exceeded by 2 mm3), pulled along the axis, 20 N at the handle | 59 s
+
+=== spring arms
+stiffness at the nose 13.71 N/mm; tip moves 1.38 times as far as the nose; tension in the arm 2.78 MPa per N (0.3 mm3), peak 2.89, at h -8.7
+  print growth 0.00 mm per face: pull out 3.2 / 4.2 / 5.2 N at the journal (friction .2/.3/.4) = 3.3 N at the handle with the weight of the screw, push in 9.1 N, tension 15.2 MPa = strain 0.64 %
+  print growth 0.05 mm per face: pull out 4.0 / 5.1 / 6.4 N at the journal (friction .2/.3/.4) = 4.1 N at the handle with the weight of the screw, push in 10.8 N, tension 18.1 MPa = strain 0.75 %
+  print growth 0.10 mm per face: pull out 4.8 / 6.1 / 7.6 N at the journal (friction .2/.3/.4) = 4.8 N at the handle with the weight of the screw, push in 12.5 N, tension 21.0 MPa = strain 0.87 %
+  print growth 0.15 mm per face: pull out 5.6 / 7.2 / 8.8 N at the journal (friction .2/.3/.4) = 5.6 N at the handle with the weight of the screw, push in 14.2 N, tension 23.8 MPa = strain 0.99 %
+
+=== slicing Becken
+  plate_1:  1.65 h    70.0 g  layers 508  height 101.80  support 0%  Inner wall 40%, Outer wall 31%, Internal solid infill 19%, Top surface 4%, Bottom surface 4%
+
+=== slicing Schraube
+  plate_1:  1.63 h    42.9 g  layers 981  height 196.20  support 0%  Inner wall 59%, Outer wall 34%, Floating vertical shell 4%, Internal solid infill 1%, Brim 1%
+
+=== slicing Becken x3
+  plate_1:  4.58 h   209.4 g  layers 508  height 101.80  support 0%  Inner wall 40%, Outer wall 31%, Internal solid infill 19%, Top surface 4%, Bottom surface 4%
+
+=== slicing Becken x4
+  plate_1:  6.08 h   279.1 g  layers 508  height 101.80  support 0%  Inner wall 40%, Outer wall 31%, Internal solid infill 19%, Top surface 4%, Bottom surface 4%
+
+=== slicing Schraube x6
+  plate_1:  7.67 h   256.0 g  layers 981  height 196.20  support 0%  Inner wall 59%, Outer wall 34%, Floating vertical shell 4%, Internal solid infill 1%, Brim 1%
+
+=== seams of the water wall in the G-code
+Becken object 15 layers 155 | unbroken lines at the weakest place: {0: 0, 1: 0, 2: 155, 3: 0, 4: 0} | smallest distance between inner and outer seams: min 0.4 median 10.9 mm
+    z  1.3-10.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 10.0-20.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 20.0-32.2 inner seam at x -32 y 32, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+Beckenx3 object 66 layers 155 | unbroken lines at the weakest place: {0: 0, 1: 0, 2: 155, 3: 0, 4: 0} | smallest distance between inner and outer seams: min 0.4 median 10.9 mm
+    z  1.3-10.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 10.0-20.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 20.0-32.2 inner seam at x -32 y 32, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+Beckenx3 object 77 layers 155 | unbroken lines at the weakest place: {0: 0, 1: 0, 2: 155, 3: 0, 4: 0} | smallest distance between inner and outer seams: min 0.4 median 10.9 mm
+    z  1.3-10.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 10.0-20.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 20.0-32.2 inner seam at x -32 y 32, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+Beckenx3 object 88 layers 155 | unbroken lines at the weakest place: {0: 0, 1: 0, 2: 155, 3: 0, 4: 0} | smallest distance between inner and outer seams: min 0.4 median 10.9 mm
+    z  1.3-10.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 10.0-20.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 20.0-32.2 inner seam at x -32 y 32, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+Beckenx4 object 83 layers 155 | unbroken lines at the weakest place: {0: 0, 1: 0, 2: 155, 3: 0, 4: 0} | smallest distance between inner and outer seams: min 0.4 median 10.9 mm
+    z  1.3-10.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 10.0-20.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 20.0-32.2 inner seam at x -32 y 32, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+Beckenx4 object 94 layers 155 | unbroken lines at the weakest place: {0: 0, 1: 0, 2: 155, 3: 0, 4: 0} | smallest distance between inner and outer seams: min 0.4 median 10.9 mm
+    z  1.3-10.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 10.0-20.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 20.0-32.2 inner seam at x -32 y 32, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+Beckenx4 object 105 layers 155 | unbroken lines at the weakest place: {0: 0, 1: 0, 2: 155, 3: 0, 4: 0} | smallest distance between inner and outer seams: min 0.4 median 10.9 mm
+    z  1.3-10.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 10.0-20.0 inner seam at x -70 y -6, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+    z 20.0-32.2 inner seam at x -32 y 32, outer at x -71 y 5  (part centre 0,0; box 143 x 68)
+Beckenx4 object 116 layers 155 | unbroken lines at the weakest place: {0: 0, 1: 0, 2: 155, 3: 0, 4: 0} | smallest distance between inner and outer seams: min 0.4 median 11.3 mm
+    z  1.3-10.0 inner seam at x -6 y 70, outer at x 5 y 71  (part centre 0,0; box 68 x 143)
+    z 10.0-20.0 inner seam at x -6 y 70, outer at x 5 y 71  (part centre 0,0; box 68 x 143)
+    z 20.0-32.2 inner seam at x 5 y 70, outer at x 5 y 71  (part centre 0,0; box 68 x 143)
+
+=== cavities and floor in the G-code
+fit of the outline 0.63 mm 1h 38m 50s 70.02 g
+  floor corner, z < 3.4            unfilled 14.0 mm3, widest 0.58 mm
+  walls below the water level      unfilled 26.8 mm3, widest 0.57 mm
+  duct along brook and bowl        unfilled 14.3 mm3, widest 0.56 mm
+  floor inside the walls: solid layers in a row from the bed -> {5: '0 mm2'} | at least 6 layers on 100.0 %
+
+=== skin of the screw in the G-code
+fit of the outline 2.51 mm 1h 38m 2s 42.93 g
+  screw: 6 solid layers at the lower end = 1.2 mm, wall of the hollow core 1.64 mm (thinnest place 1.63)
+
+=== one kit on one plate, settings per object
+plate_1: 3.09 h, 112.6 g. Printed separately: 1.65 + 1.63 = 3.28 h, 112.9 g
+The same plate with a height range 140 to 196 mm at 100 % Rectilinear on the screw (solid crank): 3.13 h, 117.7 g
+automatic brim of the screw: radius 10.4 to 24.1 mm; the first loop ends inside the 11.0 mm journal
+
+=== smaller fingers (finger.py DIR 8 and 10)
+8 mm: 2.02 mm room, 10 mm: 1.01 mm room, 12 mm: 0.40 mm room, 13 mm: none
+
+=== STEP files read back in a second CAD kernel (Open Cascade)
+Becken 1 solid, 59.12 cm3; Schraube 1 solid, 77.25 cm3
+
+=== water simulation (checks/water, particles of 0.5 mm, no surface tension)
+water thrown over the front corner of the tower, ml per turn: 0.001 at 1 turn/s, 0.001 at 2, 0.008 at 3, 0.302 at 4 (the last one with a slightly different bowl)
+poured water that reaches the brook (every particle followed): 81 % at 1 turn/s, 65 % at 2, 64 % at 3
+water that passes the front end of the bowl at 2 turns/s: 0.30 ml in 2.4 turns. The rest had been in the bowl already; it shoots up the 45 deg sheet, over its inner edge, and falls back into the basin.
+rocking pump, not repeated on the final shape: 0.035 ml in 4 s with MAX at 28 mm, 0.49 ml with 31 mm
+
+=== parameter variants with all geometry, lock, finger and print checks (params.py, rebuilt from the delivered design)
+default      clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.3, 1)]  interference 0  geometry, lock and finger checks all pass
+lead28       clean  [('Becken', True, 49.7, 1), ('Schraube', True, 66.0, 1)]  interference 0  geometry, lock and finger checks all pass
+lead32       clean  [('Becken', True, 54.4, 1), ('Schraube', True, 71.7, 1)]  interference 0  geometry, lock and finger checks all pass
+turns3       clean  [('Becken', True, 53.0, 1), ('Schraube', True, 67.6, 1)]  interference 0  geometry, lock and finger checks all pass
+turns45      clean  [('Becken', True, 73.8, 1), ('Schraube', True, 96.8, 1)]  interference 0  geometry, lock and finger checks all pass
+lead32x4     clean  [('Becken', True, 59.9, 1), ('Schraube', True, 80.7, 1)]  interference 0  geometry, lock and finger checks all pass
+wall084      clean  [('Becken', True, 59.2, 1), ('Schraube', True, 71.9, 1)]  interference 0  geometry, lock and finger checks all pass
+clear-       clean  [('Becken', True, 59.1, 1), ('Schraube', True, 77.3, 1)]  interference 0  geometry, lock and finger checks all pass
+clear+       clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.3, 1)]  interference 0  geometry, lock and finger checks all pass
+low045       clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.3, 1)]  interference 0  geometry, lock and finger checks all pass
+low048       clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.3, 1)]  interference 0  geometry, lock and finger checks all pass
+lock116      clean  [('Becken', True, 59.1, 1), ('Schraube', True, 77.3, 1)]  interference 0  geometry, lock and finger checks all pass
+lock122      clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.4, 1)]  interference 0  geometry, lock and finger checks all pass
+neck12       clean  [('Becken', True, 59.7, 1), ('Schraube', True, 77.9, 1)]  interference 0  geometry, lock and finger checks all pass
+plate20      clean  [('Becken', True, 58.9, 1), ('Schraube', True, 77.3, 1)]  interference 0  geometry, lock and finger checks all pass
+plate30      clean  [('Becken', True, 60.1, 1), ('Schraube', True, 77.3, 1)]  interference 0  geometry, lock and finger checks all pass
+front28      clean  [('Becken', True, 58.3, 1), ('Schraube', True, 77.3, 1)]  interference 0  geometry, lock and finger checks all pass
+front36      clean  [('Becken', True, 61.6, 1), ('Schraube', True, 77.3, 1)]  interference 0  geometry, lock and finger checks all pass
+crank15      clean  [('Becken', True, 59.2, 1), ('Schraube', True, 76.8, 1)]  interference 0  geometry, lock and finger checks all pass
+crank20      clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.7, 1)]  interference 0  geometry, lock and finger checks all pass
+
+=== parameter variants, rebuild and health only (one closed solid per part, no warning, no interference)
+levels       clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.3, 1)]  interference 0
+brookz38     clean  [('Becken', True, 59.7, 1), ('Schraube', True, 77.3, 1)]  interference 0
+brookz33     clean  [('Becken', True, 59.0, 1), ('Schraube', True, 77.3, 1)]  interference 0
+slope7       clean  [('Becken', True, 59.0, 1), ('Schraube', True, 77.3, 1)]  interference 0
+slope12      clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.3, 1)]  interference 0
+rim38        clean  [('Becken', True, 58.7, 1), ('Schraube', True, 77.3, 1)]  interference 0
+rim45        clean  [('Becken', True, 60.4, 1), ('Schraube', True, 77.3, 1)]  interference 0
+handle9      clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.6, 1)]  interference 0
+handle12     clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.6, 1)]  interference 0
+bend12       clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.7, 1)]  interference 0
+bend75       clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.3, 1)]  interference 0
+foot2        clean  [('Becken', True, 58.6, 1), ('Schraube', True, 77.3, 1)]  interference 0
+foot6        clean  [('Becken', True, 60.8, 1), ('Schraube', True, 77.3, 1)]  interference 0
+floor16      clean  [('Becken', True, 63.9, 1), ('Schraube', True, 77.3, 1)]  interference 0
+wallh9       clean  [('Becken', True, 59.2, 1), ('Schraube', True, 76.4, 1)]  interference 0
+wallh12      clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.8, 1)]  interference 0
+lip4         clean  [('Becken', True, 59.2, 1), ('Schraube', True, 76.8, 1)]  interference 0
+lip6         clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.8, 1)]  interference 0
+root3        clean  [('Becken', True, 59.2, 1), ('Schraube', True, 79.0, 1)]  interference 0
+root15       clean  [('Becken', True, 59.2, 1), ('Schraube', True, 76.8, 1)]  interference 0
+rimr04       clean  [('Becken', True, 59.2, 1), ('Schraube', True, 77.3, 1)]  interference 0
+rimr075      clean  [('Becken', True, 59.1, 1), ('Schraube', True, 77.3, 1)]  interference 0
+brookw8      clean  [('Becken', True, 59.0, 1), ('Schraube', True, 77.3, 1)]  interference 0
+brookx15     clean  [('Becken', True, 59.6, 1), ('Schraube', True, 77.3, 1)]  interference 0
+brookx45     clean  [('Becken', True, 58.3, 1), ('Schraube', True, 77.3, 1)]  interference 0
+all clean
+
+=== water that lands in the bowl, by trough length (caught.py, static)
+default trough length 126 mm: bucket 6.67 ml, lands in the bowl 6.69 ml, beside it 0.00 ml, rest 0.03 ml
+lead28 trough length 98 mm: bucket 6.61 ml, lands in the bowl 5.63 ml, beside it 0.95 ml, rest 0.03 ml
+turns3 trough length 108 mm: bucket 6.71 ml, lands in the bowl 6.63 ml, beside it 0.06 ml, rest 0.03 ml
+lead32 trough length 112 mm: bucket 6.59 ml, lands in the bowl 6.56 ml, beside it 0.00 ml, rest 0.03 ml

@@ -1,0 +1,6 @@
+Hub with outer brim 3 mm, radii in mm. The first layer is squeezed out by about 0.15 mm, so a gap up to that size closes in the print.
+standard (gap 0.1, foot compensation 0.15) | hub ring r 5.50 to 6.92 (56 mm2) | brim r 7.14 to 9.94 (149 mm2), gap +0.22 mm, all lines 205 mm2 | layer at 0.4: out to 7.27 = +0.13 over the brim | layer at 0.6: out to 7.37 | layer at 0.8: out to 7.37
+brim gap 0 | hub ring r 5.50 to 6.92 (56 mm2) | brim r 7.04 to 9.84 (148 mm2), gap +0.12 mm, all lines 203 mm2 | layer at 0.4: out to 7.27 = +0.23 over the brim | layer at 0.6: out to 7.37 | layer at 0.8: out to 7.37
+brim gap 0, foot compensation 0 | hub ring r 5.35 to 7.07 (67 mm2) | brim r 7.04 to 9.84 (148 mm2), gap -0.03 mm, all lines 214 mm2 | layer at 0.4: out to 7.27 = +0.23 over the brim | layer at 0.6: out to 7.37 | layer at 0.8: out to 7.37
+foot compensation 0 | hub ring r 5.35 to 7.07 (67 mm2) | brim r 7.14 to 9.94 (149 mm2), gap +0.07 mm, all lines 217 mm2 | layer at 0.4: out to 7.27 = +0.13 over the brim | layer at 0.6: out to 7.37 | layer at 0.8: out to 7.37
+no brim | hub ring r 5.50 to 6.92 (56 mm2) | layer at 0.4: out to 7.27 | layer at 0.6: out to 7.37 | layer at 0.8: out to 7.37

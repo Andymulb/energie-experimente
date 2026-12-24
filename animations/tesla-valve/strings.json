@@ -1,0 +1,287 @@
+{
+  "id": "tesla-valve",
+  "duration": 90.0,
+  "languages": [
+    "en",
+    "de"
+  ],
+  "title": {
+    "en": "The Tesla valve",
+    "de": "Das Teslaventil"
+  },
+  "subtitle": {
+    "en": "Easy one way, hard back",
+    "de": "Hin leicht, zurück schwer"
+  },
+  "title_time": [
+    0.0,
+    4.2
+  ],
+  "captions": [
+    {
+      "id": "c01",
+      "start": 4.4,
+      "end": 10.9,
+      "en": "The same part twice, the same amount of water.\nOne stands upside down.",
+      "de": "Zweimal das gleiche Teil, gleich viel Wasser.\nEines steht auf dem Kopf."
+    },
+    {
+      "id": "c02",
+      "start": 11.1,
+      "end": 14.8,
+      "en": "Why is one so much slower?",
+      "de": "Warum ist eines so viel langsamer?"
+    },
+    {
+      "id": "c03",
+      "start": 15.1,
+      "end": 21.6,
+      "en": "Inside there is no flap and no ball.\nOnly the water moves.",
+      "de": "Innen gibt es keine Klappe und keine Kugel.\nNur das Wasser bewegt sich."
+    },
+    {
+      "id": "c04",
+      "start": 21.9,
+      "end": 28.8,
+      "en": "The easy way: the water runs\nalmost straight past the loops.",
+      "de": "Die leichte Richtung: Das Wasser läuft\nfast gerade an den Schleifen vorbei."
+    },
+    {
+      "id": "c05",
+      "start": 29.9,
+      "end": 37.8,
+      "en": "The hard way: the water splits. Most of it\nshoots straight into the loop.",
+      "de": "Die schwere Richtung: Das Wasser teilt sich.\nDas meiste schießt geradeaus in die Schleife."
+    },
+    {
+      "id": "c06",
+      "start": 37.9,
+      "end": 44.5,
+      "en": "The loop turns it round and throws it\nin the way of the rest.",
+      "de": "Die Schleife lenkt es um und wirft es\ndem übrigen Wasser in den Weg."
+    },
+    {
+      "id": "c07",
+      "start": 44.7,
+      "end": 51.2,
+      "en": "There the streams collide and swirl.\nThis costs energy.",
+      "de": "Dort prallen die Ströme aufeinander\nund verwirbeln. Das kostet Energie."
+    },
+    {
+      "id": "c08",
+      "start": 51.4,
+      "end": 55.4,
+      "en": "This slows the water at all ten loops.",
+      "de": "Das bremst an allen zehn Schleifen."
+    },
+    {
+      "id": "c09",
+      "start": 55.7,
+      "end": 62.8,
+      "en": "The trick needs speed. For creeping water,\nboth directions are the same.",
+      "de": "Der Trick braucht Tempo. Für kriechendes Wasser\nsind beide Richtungen gleich."
+    },
+    {
+      "id": "c10",
+      "start": 63.0,
+      "end": 68.2,
+      "en": "Only fast water shoots straight into the loop.",
+      "de": "Nur schnelles Wasser schießt\ngeradeaus in die Schleife."
+    },
+    {
+      "id": "c11",
+      "start": 68.6,
+      "end": 73.3,
+      "en": "The valve never closes.\nIt only slows the water.",
+      "de": "Das Ventil macht nie ganz zu.\nEs bremst nur."
+    },
+    {
+      "id": "c12",
+      "start": 73.7,
+      "end": 78.8,
+      "en": "Try it: the same amount of water,\ntwo stopwatches.",
+      "de": "Probier es aus: gleich viel Wasser,\nzwei Stoppuhren."
+    },
+    {
+      "id": "c13",
+      "start": 79.0,
+      "end": 86.7,
+      "en": "Calculated: the hard way takes 1.7 to 1.9\ntimes as long. What do you measure?",
+      "de": "Berechnet: In der schweren Richtung dauert es\n1,7- bis 1,9-mal so lange. Was misst du?",
+      "source": "1.74 to 1.88, teslaventil/checks/results.txt"
+    }
+  ],
+  "labels": [
+    {
+      "id": "l01",
+      "anchor": "loop_first",
+      "pos": [
+        1255,
+        290
+      ],
+      "start": 18.4,
+      "end": 21.6,
+      "en": "loop",
+      "de": "Schleife",
+      "chip": "water"
+    },
+    {
+      "id": "l02",
+      "anchor": "hud_top_right",
+      "start": 18.8,
+      "end": 28.6,
+      "en": "slow motion, 40 times slower\ncalculated flow",
+      "de": "Zeitlupe, 40-mal langsamer\nberechnete Strömung",
+      "source": "chosen film clock, storyboard.md"
+    },
+    {
+      "id": "l03",
+      "anchor": "hud_top_right",
+      "start": 31.0,
+      "end": 55.2,
+      "en": "slow motion, 40 times slower\ncalculated flow",
+      "de": "Zeitlupe, 40-mal langsamer\nberechnete Strömung",
+      "source": "chosen film clock, storyboard.md"
+    },
+    {
+      "id": "l04",
+      "anchor": "fork_mid",
+      "pos": [
+        1250,
+        415
+      ],
+      "start": 32.2,
+      "end": 37.8,
+      "en": "fork",
+      "de": "Abzweigung"
+    },
+    {
+      "id": "l05",
+      "anchor": "loop_mid",
+      "pos": [
+        1330,
+        640
+      ],
+      "start": 38.6,
+      "end": 44.5,
+      "en": "loop",
+      "de": "Schleife",
+      "chip": "water"
+    },
+    {
+      "id": "l06",
+      "anchor": "meet_mid",
+      "pos": [
+        1080,
+        600
+      ],
+      "start": 45.8,
+      "end": 51.0,
+      "en": "swirls",
+      "de": "Wirbel",
+      "chip": "water"
+    },
+    {
+      "id": "l07",
+      "anchor": "hud_top_right",
+      "start": 56.0,
+      "end": 62.6,
+      "en": "creeping water,\ntime lapse",
+      "de": "kriechendes Wasser,\nZeitraffer"
+    },
+    {
+      "id": "l08",
+      "anchor": "pair_left_top",
+      "pos": [
+        530,
+        140
+      ],
+      "start": 56.6,
+      "end": 62.6,
+      "en": "easy way",
+      "de": "leichte Richtung"
+    },
+    {
+      "id": "l09",
+      "anchor": "pair_right_top",
+      "pos": [
+        1310,
+        140
+      ],
+      "start": 56.6,
+      "end": 62.6,
+      "en": "hard way",
+      "de": "schwere Richtung"
+    },
+    {
+      "id": "l10",
+      "anchor": "pair_left_top",
+      "pos": [
+        530,
+        126
+      ],
+      "start": 63.6,
+      "end": 68.2,
+      "en": "fast water\nslow motion",
+      "de": "schnelles Wasser\nZeitlupe"
+    },
+    {
+      "id": "l11",
+      "anchor": "pair_right_top",
+      "pos": [
+        1390,
+        126
+      ],
+      "start": 63.6,
+      "end": 68.2,
+      "en": "creeping water\ntime lapse",
+      "de": "kriechendes Wasser\nZeitraffer"
+    },
+    {
+      "id": "l12",
+      "anchor": "watch_easy",
+      "pos": [
+        418,
+        556
+      ],
+      "start": 80.0,
+      "end": 86.7,
+      "en": "about 4.2 s (calculated)",
+      "de": "etwa 4,2 s (berechnet)",
+      "source": "mean of loss sets A and B, teslaventil/checks/valve.py: 4.24 s"
+    },
+    {
+      "id": "l13",
+      "anchor": "watch_hard",
+      "pos": [
+        1502,
+        556
+      ],
+      "start": 83.5,
+      "end": 86.7,
+      "en": "about 7.7 s (calculated)",
+      "de": "etwa 7,7 s (berechnet)",
+      "source": "mean of loss sets A and B, teslaventil/checks/valve.py: 7.67 s"
+    }
+  ],
+  "credits": {
+    "en": "Open teaching material",
+    "de": "Freies Lehrmaterial"
+  },
+  "voice_note": {
+    "en": "Voice: AI-generated",
+    "de": "Stimme: KI-generiert"
+  },
+  "credits_subtitle": {
+    "en": "Energiestammtisch Tacherting, CC BY 4.0\nenergie-tacherting.de",
+    "de": "Energiestammtisch Tacherting, CC BY 4.0\nenergie-tacherting.de"
+  },
+  "credits_hold": 5.0,
+  "credits_time": [
+    86.9,
+    90.0
+  ],
+  "poster": {
+    "t": 40.0
+  }
+}

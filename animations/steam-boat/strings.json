@@ -1,0 +1,264 @@
+{
+  "title": {
+    "en": "How does the steam boat move?",
+    "de": "Wie fährt das Dampfboot?"
+  },
+  "subtitle": {
+    "en": "One tea light, no propeller",
+    "de": "Ein Teelicht, kein Propeller"
+  },
+  "captions": [
+    {
+      "id": "c02",
+      "start": 7.7,
+      "end": 14.0,
+      "en": "It pushes water out at the back.\nThen the same amount flows back in.",
+      "de": "Hinten stößt es Wasser aus.\nDann strömt gleich viel wieder hinein."
+    },
+    {
+      "id": "c03",
+      "start": 14.2,
+      "end": 17.8,
+      "en": "So why does it move forward?",
+      "de": "Warum fährt es trotzdem vorwärts?"
+    },
+    {
+      "id": "c04",
+      "start": 18.0,
+      "end": 23.3,
+      "en": "The flame heats the coil.\nThe water in it boils.",
+      "de": "Die Flamme heizt die Rohrspule.\nDas Wasser darin kocht."
+    },
+    {
+      "id": "c05",
+      "start": 23.5,
+      "end": 29.8,
+      "en": "Steam needs much more room than water.\nIt pushes the water out.",
+      "de": "Dampf braucht viel mehr Platz als Wasser.\nEr drückt es aus dem Rohr."
+    },
+    {
+      "id": "c06",
+      "start": 29.9,
+      "end": 35.7,
+      "en": "The steam cools and becomes water again.\nThe pressure drops.",
+      "de": "Der Dampf kühlt ab und wird wieder zu Wasser.\nDer Druck sinkt."
+    },
+    {
+      "id": "c07",
+      "start": 35.8,
+      "end": 40.6,
+      "en": "The pressure outside pushes\nwater back in.",
+      "de": "Der Druck von außen schiebt\nWasser wieder hinein."
+    },
+    {
+      "id": "c08",
+      "start": 40.8,
+      "end": 47.2,
+      "en": "Out: the boat pushes water away.\nThe water pushes the boat forward.",
+      "de": "Raus: Das Boot stößt Wasser weg.\nDas Wasser stößt das Boot nach vorn."
+    },
+    {
+      "id": "c09",
+      "start": 47.4,
+      "end": 53.6,
+      "en": "In: water comes from all sides.\nAt first it holds the boat back.",
+      "de": "Rein: Wasser kommt von allen Seiten.\nZuerst bremst es das Boot."
+    },
+    {
+      "id": "c10",
+      "start": 53.8,
+      "end": 60.2,
+      "en": "Then the water stops in the tube\nand pushes forward just as hard.",
+      "de": "Dann stoppt das Wasser im Rohr\nund schiebt genauso stark nach vorn."
+    },
+    {
+      "id": "c11",
+      "start": 60.4,
+      "end": 65.9,
+      "en": "Only the jet leaves the boat.\nIts push is what remains.",
+      "de": "Nur der Strahl verlässt das Boot.\nSein Schub bleibt übrig."
+    },
+    {
+      "id": "c12",
+      "start": 66.1,
+      "end": 73.4,
+      "en": "Soon drag is as strong as the push.\nSpeed: about 12 cm per second (calculated).",
+      "de": "Bald ist der Widerstand so groß wie der Schub.\nTempo: etwa 12 cm/s (berechnet).",
+      "source": "calculated: dampfboot/checks/results.txt, thrust 2.5 mN"
+    },
+    {
+      "id": "c13",
+      "start": 73.6,
+      "end": 79.7,
+      "en": "Blow through a straw at a strip of paper.\nThen suck. What happens?",
+      "de": "Puste durch einen Strohhalm auf Papier.\nDann sauge. Was passiert?"
+    },
+    {
+      "id": "c14",
+      "start": 79.9,
+      "end": 86.0,
+      "en": "Only adults light it,\nonly on the water, only in the shade.",
+      "de": "Nur Erwachsene zünden es an,\nnur auf dem Wasser, nur im Schatten."
+    }
+  ],
+  "labels": [
+    {
+      "id": "l01",
+      "anchor": "hud_top_right",
+      "start": 7.9,
+      "end": 17.8,
+      "en": "slow motion",
+      "de": "Zeitlupe"
+    },
+    {
+      "id": "l02",
+      "anchor": "coil_top",
+      "start": 18.6,
+      "end": 23.3,
+      "en": "coil of brass tube",
+      "de": "Spule aus Messingrohr",
+      "pos": [
+        770,
+        120
+      ]
+    },
+    {
+      "id": "l03",
+      "anchor": "steam_mid",
+      "start": 24.4,
+      "end": 29.7,
+      "en": "steam",
+      "de": "Dampf",
+      "pos": [
+        1775,
+        203
+      ]
+    },
+    {
+      "id": "l04",
+      "anchor": "water_leg",
+      "start": 24.4,
+      "end": 29.7,
+      "en": "water",
+      "de": "Wasser",
+      "pos": [
+        840,
+        365
+      ]
+    },
+    {
+      "id": "l05",
+      "anchor": "leg_cool",
+      "start": 30.5,
+      "end": 35.6,
+      "en": "cooler tube",
+      "de": "kühleres Rohr",
+      "pos": [
+        853,
+        310
+      ]
+    },
+    {
+      "id": "l06",
+      "anchor": "hud_top_right",
+      "start": 23.5,
+      "end": 65.9,
+      "en": "slow motion",
+      "de": "Zeitlupe"
+    },
+    {
+      "id": "l07",
+      "anchor": "arrow_boat_tip",
+      "start": 42.4,
+      "end": 46.2,
+      "en": "push on the boat",
+      "de": "Schub auf das Boot",
+      "pos": [
+        1370,
+        88
+      ]
+    },
+    {
+      "id": "l12",
+      "anchor": "hud_top_right_2",
+      "start": 47.5,
+      "end": 60.2,
+      "en": "arrows drawn shorter",
+      "de": "Pfeile kürzer gezeichnet"
+    },
+    {
+      "id": "l08",
+      "anchor": "arrow_tug_tip",
+      "start": 48.4,
+      "end": 52.5,
+      "en": "tug backward",
+      "de": "Zug nach hinten",
+      "pos": [
+        1068,
+        88
+      ]
+    },
+    {
+      "id": "l09",
+      "anchor": "arrow_return_tip",
+      "start": 55.0,
+      "end": 59.3,
+      "en": "push forward",
+      "de": "Schub nach vorn",
+      "pos": [
+        1245,
+        88
+      ]
+    },
+    {
+      "id": "l10",
+      "anchor": "arrow_thrust_tip",
+      "start": 66.9,
+      "end": 73.4,
+      "en": "push",
+      "de": "Schub",
+      "pos": [
+        463,
+        440
+      ]
+    },
+    {
+      "id": "l11",
+      "anchor": "arrow_drag_tip",
+      "start": 66.9,
+      "end": 73.4,
+      "en": "water drag",
+      "de": "Wasserwiderstand",
+      "pos": [
+        1560,
+        440
+      ]
+    }
+  ],
+  "credits": {
+    "en": "Open teaching material",
+    "de": "Freies Lehrmaterial"
+  },
+  "id": "steam-boat",
+  "duration": 90.0,
+  "title_time": [
+    0.4,
+    7.2
+  ],
+  "voice_note": {
+    "en": "Voice: AI-generated",
+    "de": "Stimme: KI-generiert"
+  },
+  "credits_subtitle": {
+    "en": "Energiestammtisch Tacherting, CC BY 4.0\nenergie-tacherting.de",
+    "de": "Energiestammtisch Tacherting, CC BY 4.0\nenergie-tacherting.de"
+  },
+  "credits_hold": 5.0,
+  "credits_time": [
+    86.3,
+    89.7
+  ],
+  "poster": {
+    "t": 82.0
+  }
+}

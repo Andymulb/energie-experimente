@@ -1,0 +1,12 @@
+PASS | file on its own in an empty folder | expected opens without a feature error, no open sketch, no link to another file, below 60 MB | measured 0 errors or warnings in 306 features, 0 open sketches of 128, 0 links, 49.1 MB
+PASS | bodies | expected 27, each one closed | measured 27, closed 27
+PASS | overlaps as assembled | expected only the six press fits | measured 6 declared ones, 0 others, 0 not checked
+PASS | joints | expected wheel and small gear turn, everything else stands, ratio -50/12 = -4.1667 | measured 2 parts with 1 degree of freedom, 8 with 0, conflicts 0, loose chains 0, ratio -4.1667
+PASS | shape and place of every part against the two single designs | expected 21 parts, no difference above 0.001 | measured 21 parts, largest difference 0.000000 (Zahnrad Generator)
+PASS | wheel driven by 14.4, 100 and 360 degrees | expected small gear turns -60, -416.67 and -1500 degrees about its own axis | measured wheel 14.40, small gear -60.00, wheel 100.00, small gear -56.67, wheel -0.00, small gear -60.00 (within one turn), largest error 1.4e-14
+PASS | gears over three teeth, exact shapes | expected no collision at any of 73 positions | measured clear True, 73 positions, collisions 0, stopped early False
+PASS | smallest gap between the teeth over three teeth | expected about 0.3 mm on each side (half of the play of 0.6), never 0 | measured 0.28 to 0.29 mm at 74 positions, contact None
+PASS | whole turn of wheel and small gear against the bench | expected no collision at any of 121 positions | measured clear True, 121 positions, collisions [], stopped early False
+PASS | changed: axle_d=5 mm | expected rebuilds clean, ratio -4.1667, no overlap, gears free | measured 0 errors, 0 open sketches, ratio -4.1667, conflicts 0, overlaps none, gears clear True at 25 positions
+PASS | changed: gear_module=1.5 mm, wheel_w=30 mm | expected rebuilds clean, ratio -3.2500, no overlap, gears free | measured 0 errors, 0 open sketches, ratio -3.2500, conflicts 0, overlaps none, gears clear True at 25 positions
+PASS | changed: pinion_teeth=15, guard_t=1.6 mm, over_h=50 mm, riser_h=62 mm, tank_h=72 mm | expected rebuilds clean, ratio -3.1333, no overlap, gears free | measured 0 errors, 0 open sketches, ratio -3.1333, conflicts 0, overlaps none, gears clear True at 25 positions

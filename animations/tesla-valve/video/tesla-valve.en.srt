@@ -1,0 +1,61 @@
+1
+00:00:04,400 --> 00:00:10,900
+The same part twice, the same amount of water.
+One stands upside down.
+
+2
+00:00:11,100 --> 00:00:14,800
+Why is one so much slower?
+
+3
+00:00:15,100 --> 00:00:21,600
+Inside there is no flap and no ball.
+Only the water moves.
+
+4
+00:00:21,900 --> 00:00:28,800
+The easy way: the water runs
+almost straight past the loops.
+
+5
+00:00:29,900 --> 00:00:37,800
+The hard way: the water splits. Most of it
+shoots straight into the loop.
+
+6
+00:00:37,900 --> 00:00:44,500
+The loop turns it round and throws it
+in the way of the rest.
+
+7
+00:00:44,700 --> 00:00:51,200
+There the streams collide and swirl.
+This costs energy.
+
+8
+00:00:51,400 --> 00:00:55,400
+This slows the water at all ten loops.
+
+9
+00:00:55,700 --> 00:01:02,800
+The trick needs speed. For creeping water,
+both directions are the same.
+
+10
+00:01:03,000 --> 00:01:08,200
+Only fast water shoots straight into the loop.
+
+11
+00:01:08,600 --> 00:01:13,300
+The valve never closes.
+It only slows the water.
+
+12
+00:01:13,700 --> 00:01:18,800
+Try it: the same amount of water,
+two stopwatches.
+
+13
+00:01:19,000 --> 00:01:26,700
+Calculated: the hard way takes 1.7 to 1.9
+times as long. What do you measure?

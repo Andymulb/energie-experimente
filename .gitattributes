@@ -1,0 +1,19 @@
+# text files get the same line ends on every system
+* text=auto eol=lf
+
+# files that git must not change or compare line by line
+*.stl binary
+*.sc binary
+*.3mf binary
+*.npz binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.pdf binary
+*.ttf binary
+*.woff2 binary
+*.mp4 binary
+*.step -text -diff linguist-generated
+animations/*/anchors.json -diff linguist-generated
+**/checks/results*.txt linguist-generated
+**/build.py linguist-language=Python

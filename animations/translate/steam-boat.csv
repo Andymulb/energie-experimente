@@ -1,0 +1,30 @@
+﻿id,kind,English,German,xx,max length
+title,title,How does the steam boat move?,Wie fährt das Dampfboot?,,37
+subtitle,title,"One tea light, no propeller","Ein Teelicht, kein Propeller",,36
+c02,caption,It pushes water out at the back. | Then the same amount flows back in.,Hinten stößt es Wasser aus. | Dann strömt gleich viel wieder hinein.,,68
+c03,caption,So why does it move forward?,Warum fährt es trotzdem vorwärts?,,33
+c04,caption,The flame heats the coil. | The water in it boils.,Die Flamme heizt die Rohrspule. | Das Wasser darin kocht.,,55
+c05,caption,Steam needs much more room than water. | It pushes the water out.,Dampf braucht viel mehr Platz als Wasser. | Er drückt es aus dem Rohr.,,68
+c06,caption,The steam cools and becomes water again. | The pressure drops.,Der Dampf kühlt ab und wird wieder zu Wasser. | Der Druck sinkt.,,62
+c07,caption,The pressure outside pushes | water back in.,Der Druck von außen schiebt | Wasser wieder hinein.,,49
+c08,caption,Out: the boat pushes water away. | The water pushes the boat forward.,Raus: Das Boot stößt Wasser weg. | Das Wasser stößt das Boot nach vorn.,,70
+c09,caption,In: water comes from all sides. | At first it holds the boat back.,Rein: Wasser kommt von allen Seiten. | Zuerst bremst es das Boot.,,67
+c10,caption,Then the water stops in the tube | and pushes forward just as hard.,Dann stoppt das Wasser im Rohr | und schiebt genauso stark nach vorn.,,70
+c11,caption,Only the jet leaves the boat. | Its push is what remains.,Nur der Strahl verlässt das Boot. | Sein Schub bleibt übrig.,,58
+c12,caption,Soon drag is as strong as the push. | Speed: about 12 cm per second (calculated).,Bald ist der Widerstand so groß wie der Schub. | Tempo: etwa 12 cm/s (berechnet).,,81
+c13,caption,Blow through a straw at a strip of paper. | Then suck. What happens?,Puste durch einen Strohhalm auf Papier. | Dann sauge. Was passiert?,,66
+c14,caption,"Only adults light it, | only on the water, only in the shade.","Nur Erwachsene zünden es an, | nur auf dem Wasser, nur im Schatten.",,66
+l01,label,slow motion,Zeitlupe,,56
+l02,label,coil of brass tube,Spule aus Messingrohr,,48
+l03,label,steam,Dampf,,55
+l04,label,water,Wasser,,55
+l05,label,cooler tube,kühleres Rohr,,53
+l06,label,slow motion,Zeitlupe,,56
+l07,label,push on the boat,Schub auf das Boot,,36
+l12,label,arrows drawn shorter,Pfeile kürzer gezeichnet,,56
+l08,label,tug backward,Zug nach hinten,,40
+l09,label,push forward,Schub nach vorn,,42
+l10,label,push,Schub,,56
+l11,label,water drag,Wasserwiderstand,,56
+credits,credits,Open teaching material,Freies Lehrmaterial,,34
+voice_note,note,Voice: AI-generated,Stimme: KI-generiert,,28

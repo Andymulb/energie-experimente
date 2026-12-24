@@ -1,0 +1,31 @@
+﻿id,kind,English,German,xx,max length
+title,title,The Tesla valve,Das Teslaventil,,15
+subtitle,title,"Easy one way, hard back","Hin leicht, zurück schwer",,25
+c01,caption,"The same part twice, the same amount of water. | One stands upside down.","Zweimal das gleiche Teil, gleich viel Wasser. | Eines steht auf dem Kopf.",,71
+c02,caption,Why is one so much slower?,Warum ist eines so viel langsamer?,,35
+c03,caption,Inside there is no flap and no ball. | Only the water moves.,Innen gibt es keine Klappe und keine Kugel. | Nur das Wasser bewegt sich.,,71
+c04,caption,The easy way: the water runs | almost straight past the loops.,Die leichte Richtung: Das Wasser läuft | fast gerade an den Schleifen vorbei.,,76
+c05,caption,The hard way: the water splits. Most of it | shoots straight into the loop.,Die schwere Richtung: Das Wasser teilt sich. | Das meiste schießt geradeaus in die Schleife.,,89
+c06,caption,The loop turns it round and throws it | in the way of the rest.,Die Schleife lenkt es um und wirft es | dem übrigen Wasser in den Weg.,,72
+c07,caption,There the streams collide and swirl. | This costs energy.,Dort prallen die Ströme aufeinander | und verwirbeln. Das kostet Energie.,,71
+c08,caption,This slows the water at all ten loops.,Das bremst an allen zehn Schleifen.,,39
+c09,caption,"The trick needs speed. For creeping water, | both directions are the same.",Der Trick braucht Tempo. Für kriechendes Wasser | sind beide Richtungen gleich.,,79
+c10,caption,Only fast water shoots straight into the loop.,Nur schnelles Wasser schießt | geradeaus in die Schleife.,,54
+c11,caption,The valve never closes. | It only slows the water.,Das Ventil macht nie ganz zu. | Es bremst nur.,,48
+c12,caption,"Try it: the same amount of water, | two stopwatches.","Probier es aus: gleich viel Wasser, | zwei Stoppuhren.",,53
+c13,caption,Calculated: the hard way takes 1.7 to 1.9 | times as long. What do you measure?,"Berechnet: In der schweren Richtung dauert es | 1,7- bis 1,9-mal so lange. Was misst du?",,87
+l01,label,loop,Schleife,,28
+l02,label,"slow motion, 40 times slower | calculated flow","Zeitlupe, 40-mal langsamer | berechnete Strömung",,56
+l03,label,"slow motion, 40 times slower | calculated flow","Zeitlupe, 40-mal langsamer | berechnete Strömung",,56
+l04,label,fork,Abzweigung,,56
+l05,label,loop,Schleife,,56
+l06,label,swirls,Wirbel,,54
+l07,label,"creeping water, | time lapse","kriechendes Wasser, | Zeitraffer",,56
+l08,label,easy way,leichte Richtung,,56
+l09,label,hard way,schwere Richtung,,56
+l10,label,fast water | slow motion,schnelles Wasser | Zeitlupe,,46
+l11,label,creeping water | time lapse,kriechendes Wasser | Zeitraffer,,46
+l12,label,about 4.2 s (calculated),"etwa 4,2 s (berechnet)",,56
+l13,label,about 7.7 s (calculated),"etwa 7,7 s (berechnet)",,28
+credits,credits,Open teaching material,Freies Lehrmaterial,,30
+voice_note,note,Voice: AI-generated,Stimme: KI-generiert,,28

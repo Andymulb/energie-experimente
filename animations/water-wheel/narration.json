@@ -1,0 +1,23 @@
+{
+  "id": "water-wheel",
+  "lines": [
+    {"id": "n01", "start": 1.6, "end": 7.0, "en": "The water goes round in a circle. Can the wheel run its own pump?", "de": "Das Wasser fließt im Kreis. Kann das Rad seine eigene Pumpe antreiben?"},
+    {"id": "n02", "start": 7.9, "end": 13.1, "en": "The pump lifts the water and gives it energy: the yellow beads.", "de": "Die Pumpe hebt das Wasser und gibt ihm Energie: die gelben Kugeln."},
+    {"id": "n03", "start": 14.3, "end": 19.2, "en": "The white rings move apart: the water is speeding up.", "de": "Die Ringe rücken auseinander: Das Wasser wird schneller."},
+    {"id": "n04", "start": 19.9, "end": 23.5, "en": "The wheel is made of old CDs and plastic pipe.", "de": "Das Rad besteht aus alten CDs und Plastikrohr."},
+    {"id": "n05", "start": 23.9, "end": 28.4, "en": "The jet hits a blade and pushes it down.", "de": "Der Strahl trifft eine Schaufel und drückt sie nach unten."},
+    {"id": "n06", "start": 28.9, "end": 32.0, "en": "Fifty teeth drive only twelve.", "de": "Fünfzig Zähne treiben nur zwölf an."},
+    {"id": "n07", "start": 32.4, "end": 37.1, "en": "The big gear turns once, the small gear about four times.", "de": "Das große Zahnrad dreht sich einmal, das kleine etwa viermal."},
+    {"id": "n08", "start": 37.5, "end": 41.3, "en": "This is a motor, but here the gears turn it.", "de": "Das ist ein Motor. Hier drehen ihn die Zahnräder."},
+    {"id": "n09", "start": 41.7, "end": 44.5, "en": "So it produces a voltage.", "de": "So erzeugt er Spannung."},
+    {"id": "n10", "start": 45.1, "end": 48.5, "en": "Inside the motor, coils turn between magnets.", "de": "Innen drehen sich Spulen zwischen Magneten."},
+    {"id": "n11", "start": 48.9, "end": 54.0, "en": "When the magnetic field in a coil changes, it creates a voltage.", "de": "Wenn sich das Magnetfeld in einer Spule ändert, entsteht Spannung."},
+    {"id": "n12", "start": 54.4, "end": 58.8, "en": "At every step, some energy turns into heat, shown in orange.", "de": "Bei jedem Schritt wird Energie zu Wärme, hier orange."},
+    {"id": "n13", "start": 59.6, "end": 65.3, "en": "By our calculation, at best about two of a thousand beads come back.", "de": "Laut Rechnung kommen von tausend Kugeln höchstens etwa zwei zurück."},
+    {"id": "n14", "start": 66.1, "end": 70.9, "en": "No, even the best wheel cannot run its own pump.", "de": "Nein, auch das beste Rad kann seine Pumpe nicht antreiben."},
+    {"id": "n15", "start": 71.6, "end": 74.6, "en": "In nature, the sun is the pump.", "de": "In der Natur ist die Sonne die Pumpe."},
+    {"id": "n16", "start": 74.95, "end": 78.8, "en": "The river from the hills drives a hydropower plant.", "de": "Der Fluss vom Berg treibt ein Wasserkraftwerk an."},
+    {"id": "n17", "start": 79.2, "end": 84.05, "en": "Try it: turn a small motor and measure the voltage.", "de": "Probier es aus: Dreh einen kleinen Motor und miss die Spannung."},
+    {"id": "n18", "start": 84.4, "end": 87.3, "en": "Now turn it back. What changes?", "de": "Und jetzt zurück. Was ändert sich?"}
+  ]
+}

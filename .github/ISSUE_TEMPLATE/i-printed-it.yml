@@ -1,0 +1,101 @@
+name: I printed it
+description: Tell us how a kit or a single part turned out. / Erzähl uns, wie ein Druck geworden ist.
+title: "Printed: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for printing. Failed prints help us too. Fill in what you know, an answer can take two weeks.
+        Danke fürs Drucken. Auch Fehldrucke helfen. Du kannst auf Deutsch schreiben.
+  - type: dropdown
+    id: kit
+    attributes:
+      label: Kit
+      description: Bausatz
+      options:
+        - Screw pump (Archimedische Schraube)
+        - Hydropower bench (Wasserkraftwerk)
+        - Steam boat (Dampfboot)
+        - Tesla valve (Teslaventil)
+    validations:
+      required: true
+  - type: input
+    id: parts
+    attributes:
+      label: Plate or parts
+      description: Platte oder Teile
+      placeholder: Plate 1
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the files
+      description: The number of the release. / Die Nummer der Veröffentlichung.
+      placeholder: v0.1.0
+  - type: input
+    id: printer
+    attributes:
+      label: Printer, nozzle and slicer
+      description: Drucker, Düse und Slicer
+      placeholder: Bambu Lab X1 Carbon, 0.4 mm, Bambu Studio
+    validations:
+      required: true
+  - type: input
+    id: filament
+    attributes:
+      label: Filament
+      description: Material, brand and colour. / Material, Marke und Farbe.
+      placeholder: PLA+, SUNLU, white
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Settings you changed
+      description: Geänderte Einstellungen. Leave it empty if you used the print project as it is.
+  - type: dropdown
+    id: fit
+    attributes:
+      label: Do the parts fit?
+      description: Passen die Teile?
+      options:
+        - "Yes"
+        - Partly
+        - "No"
+        - Not tried
+    validations:
+      required: true
+  - type: dropdown
+    id: tight
+    attributes:
+      label: Is it watertight?
+      description: Ist es dicht?
+      options:
+        - "Yes"
+        - It sweats a little
+        - "No"
+        - Not tried
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: How did it go?
+      description: Which part is too tight or too loose? What did you measure, for example time, water or voltage? / Was klemmt oder wackelt? Was hast du gemessen?
+    validations:
+      required: true
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Drag them into this field. No recognisable children, please. / Bitte keine Fotos, auf denen Kinder zu erkennen sind.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Please confirm
+      options:
+        - label: No child can be recognised in my photos. / Auf meinen Fotos ist kein Kind zu erkennen.
+          required: true
+        - label: My text and photos may be used under CC BY 4.0. / Mein Text und meine Fotos dürfen unter CC BY 4.0 verwendet werden.
+          required: true

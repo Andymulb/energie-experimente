@@ -1,0 +1,92 @@
+{
+ "title": "Teslaventil",
+ "color": "#CFE3EA",
+ "filament": "Bambu PETG Translucent @BBL X1C",
+ "filament_settings": {
+  "nozzle_temperature": "250",
+  "filament_flow_ratio": "1.0"
+ },
+ "bed": "High Temp Plate",
+ "parts": {
+  "probe": {
+   "design": "Teslaventil.sc",
+   "body": "Fensterprobe",
+   "stl": "stl/Fensterprobe.stl",
+   "name": "Fensterprobe",
+   "color": "#8fc7d6",
+   "settings": {
+    "wall_loops": "3",
+    "wall_generator": "arachne",
+    "sparse_infill_density": "100%",
+    "sparse_infill_pattern": "alignedrectilinear",
+    "infill_direction": "0",
+    "top_shell_layers": "0",
+    "bottom_shell_layers": "0",
+    "top_shell_thickness": "0",
+    "bottom_shell_thickness": "0",
+    "reduce_crossing_wall": "1",
+    "seam_position": "random",
+    "infill_wall_overlap": "30%",
+    "outer_wall_speed": "40",
+    "inner_wall_speed": "60",
+    "sparse_infill_speed": "40",
+    "internal_solid_infill_speed": "40",
+    "gap_infill_speed": "40",
+    "initial_layer_speed": "25",
+    "initial_layer_infill_speed": "25"
+   }
+  },
+  "valve": {
+   "design": "Teslaventil.sc",
+   "body": "Teslaventil",
+   "stl": "stl/Teslaventil.stl",
+   "name": "Teslaventil",
+   "color": "#8fc7d6",
+   "settings": {
+    "wall_loops": "3",
+    "wall_generator": "arachne",
+    "sparse_infill_density": "100%",
+    "sparse_infill_pattern": "alignedrectilinear",
+    "infill_direction": "90",
+    "top_shell_layers": "0",
+    "bottom_shell_layers": "0",
+    "top_shell_thickness": "0",
+    "bottom_shell_thickness": "0",
+    "reduce_crossing_wall": "1",
+    "seam_position": "random",
+    "infill_wall_overlap": "30%",
+    "outer_wall_speed": "40",
+    "inner_wall_speed": "60",
+    "sparse_infill_speed": "40",
+    "internal_solid_infill_speed": "40",
+    "gap_infill_speed": "40",
+    "initial_layer_speed": "25",
+    "initial_layer_infill_speed": "25"
+   }
+  }
+ },
+ "plates": [
+  {
+   "name": "1 Zuerst - Fensterprobe",
+   "at": [
+    [
+     "probe",
+     0,
+     128,
+     128
+    ]
+   ]
+  },
+  {
+   "name": "2 Teslaventil",
+   "at": [
+    [
+     "valve",
+     90,
+     128,
+     128
+    ]
+   ]
+  }
+ ]
+}

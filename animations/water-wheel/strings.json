@@ -1,0 +1,455 @@
+{
+  "id": "water-wheel",
+  "duration": 90.0,
+  "languages": [
+    "en",
+    "de"
+  ],
+  "title": {
+    "en": "Can a water wheel run its own pump?",
+    "de": "Kann ein Wasserrad seine eigene Pumpe antreiben?"
+  },
+  "subtitle": {
+    "en": "Energy on the move",
+    "de": "Energie unterwegs"
+  },
+  "title_time": [
+    0.4,
+    6.8
+  ],
+  "captions": [
+    {
+      "id": "c01",
+      "start": 7.4,
+      "end": 13.1,
+      "en": "The pump lifts the water.\nHigh up it holds more energy.",
+      "de": "Die Pumpe hebt das Wasser hoch.\nOben hat es mehr Energie."
+    },
+    {
+      "id": "c02",
+      "start": 13.9,
+      "end": 19.3,
+      "en": "The water leaves the nozzle\nand falls faster and faster.",
+      "de": "Das Wasser fällt aus der Düse\nund wird immer schneller."
+    },
+    {
+      "id": "c03",
+      "start": 20.0,
+      "end": 28.1,
+      "en": "The jet pushes the blades down.\nThe weight of the water helps only a little.",
+      "de": "Der Strahl drückt die Schaufeln nach unten.\nDas Gewicht des Wassers hilft nur wenig."
+    },
+    {
+      "id": "c04",
+      "start": 28.8,
+      "end": 36.4,
+      "en": "50 teeth drive 12 teeth. The small gear\nturns about four times as fast.",
+      "de": "50 Zähne treiben 12 Zähne an. Das kleine Zahnrad\ndreht sich etwa viermal so schnell.",
+      "source": "gesamt/checks/results.txt"
+    },
+    {
+      "id": "c05",
+      "start": 37.1,
+      "end": 44.5,
+      "en": "A motor, used the other way round:\nturn it and it produces a voltage.",
+      "de": "Ein Motor, andersherum benutzt: Man dreht ihn\nund er erzeugt elektrische Spannung."
+    },
+    {
+      "id": "c06",
+      "start": 45.0,
+      "end": 53.4,
+      "en": "Coils turn between magnets. The magnetic field\nin them keeps changing. This creates a voltage.",
+      "de": "Zwischen Magneten drehen sich Spulen. In ihnen\nändert sich das Magnetfeld. Das macht Spannung."
+    },
+    {
+      "id": "c07",
+      "start": 54.0,
+      "end": 59.1,
+      "en": "At every step, some energy turns into heat.",
+      "de": "Bei jedem Schritt wird ein Teil\nder Energie zu Wärme."
+    },
+    {
+      "id": "c08",
+      "start": 59.2,
+      "end": 65.4,
+      "en": "Of 1000 beads of energy, at best\nabout 2 come back (calculated).",
+      "de": "Von 1000 Energiekugeln kommen höchstens\netwa 2 zurück (berechnet).",
+      "source": "energy budget in storyboard.md, from wasserrad/checks/voltage.py and docs/research/physics-wasserrad.md"
+    },
+    {
+      "id": "c09",
+      "start": 65.5,
+      "end": 71.1,
+      "en": "No. Even the best wheel\ncannot run its own pump.",
+      "de": "Nein. Auch das beste Rad kann\nseine Pumpe nicht antreiben."
+    },
+    {
+      "id": "c10",
+      "start": 71.5,
+      "end": 78.9,
+      "en": "In nature, the sun is the pump: water\nevaporates and falls as rain on the hills.",
+      "de": "In der Natur ist die Sonne die Pumpe:\nWasser verdunstet und regnet über Bergen ab."
+    },
+    {
+      "id": "c11",
+      "start": 79.2,
+      "end": 87.2,
+      "en": "Try it: turn a small motor one way,\nthen the other, and measure the voltage.",
+      "de": "Probier es aus: Dreh einen kleinen Motor\nhin und zurück und miss dabei die Spannung."
+    }
+  ],
+  "labels": [
+    {
+      "id": "l01",
+      "anchor": "hud_top_right",
+      "start": 0.5,
+      "end": 44.4,
+      "en": "slow motion\n25 times slower",
+      "de": "Zeitlupe\n25‑mal langsamer",
+      "source": "chosen film clock, storyboard.md"
+    },
+    {
+      "id": "l02",
+      "anchor": "hud_top_right",
+      "start": 45.0,
+      "end": 53.3,
+      "en": "slow motion\n100 times slower",
+      "de": "Zeitlupe\n100‑mal langsamer",
+      "source": "chosen film clock, storyboard.md"
+    },
+    {
+      "id": "l03",
+      "anchor": "pump_side",
+      "start": 7.8,
+      "end": 13.1,
+      "en": "pump",
+      "de": "Pumpe",
+      "pos": [
+        1330,
+        690
+      ]
+    },
+    {
+      "id": "l04",
+      "anchor": "tank_water",
+      "start": 9.6,
+      "end": 13.1,
+      "en": "raised water",
+      "de": "Wasser oben",
+      "pos": [
+        735,
+        175
+      ]
+    },
+    {
+      "id": "l26",
+      "anchor": "bead_hose",
+      "start": 10.2,
+      "end": 13.1,
+      "en": "energy",
+      "de": "Energie",
+      "chip": "#FFD23F",
+      "pos": [
+        1275,
+        440
+      ]
+    },
+    {
+      "id": "l05",
+      "anchor": "jet_nozzle",
+      "start": 15.0,
+      "end": 19.3,
+      "en": "about 1 m/s (calculated)",
+      "de": "etwa 1 m/s (berechnet)",
+      "source": "flow 3.0 l/min through 8 mm, pruefstand/checks/results.txt",
+      "pos": [
+        715,
+        215
+      ]
+    },
+    {
+      "id": "l06",
+      "anchor": "jet_wheel",
+      "start": 16.4,
+      "end": 19.3,
+      "en": "about 2 m/s (calculated)",
+      "de": "etwa 2 m/s (berechnet)",
+      "source": "free fall of 157 mm from the nozzle",
+      "pos": [
+        690,
+        545
+      ]
+    },
+    {
+      "id": "l07",
+      "anchor": "cd_face",
+      "start": 20.4,
+      "end": 24.0,
+      "en": "old CD",
+      "de": "alte CD",
+      "pos": [
+        760,
+        76
+      ]
+    },
+    {
+      "id": "l08",
+      "anchor": "blade_far",
+      "start": 21.0,
+      "end": 23.7,
+      "en": "piece of plastic pipe",
+      "de": "Stück Plastikrohr",
+      "pos": [
+        236,
+        480
+      ]
+    },
+    {
+      "id": "l09",
+      "anchor": "arrow_push_mid",
+      "start": 24.7,
+      "end": 28.1,
+      "en": "push",
+      "de": "Stoß",
+      "pos": [
+        1270,
+        640
+      ]
+    },
+    {
+      "id": "l10",
+      "anchor": "gear_big",
+      "start": 29.2,
+      "end": 34.4,
+      "en": "50 teeth",
+      "de": "50 Zähne",
+      "source": "gesamt/checks/results.txt",
+      "pos": [
+        560,
+        165
+      ]
+    },
+    {
+      "id": "l11",
+      "anchor": "gear_small",
+      "start": 29.8,
+      "end": 34.4,
+      "en": "12 teeth",
+      "de": "12 Zähne",
+      "source": "gesamt/checks/results.txt",
+      "pos": [
+        1330,
+        350
+      ]
+    },
+    {
+      "id": "l12",
+      "anchor": "gear_big",
+      "start": 34.6,
+      "end": 36.9,
+      "en": "1 turn",
+      "de": "1 Umdrehung",
+      "source": "50 / 12 = 4.17",
+      "pos": [
+        560,
+        165
+      ]
+    },
+    {
+      "id": "l13",
+      "anchor": "gear_small",
+      "start": 34.6,
+      "end": 37.0,
+      "en": "about 4 turns",
+      "de": "etwa 4 Umdrehungen",
+      "source": "50 / 12 = 4.17",
+      "pos": [
+        1330,
+        350
+      ]
+    },
+    {
+      "id": "l14",
+      "anchor": "motor_body",
+      "start": 37.5,
+      "end": 41.0,
+      "en": "motor",
+      "de": "Motor",
+      "pos": [
+        650,
+        470
+      ]
+    },
+    {
+      "id": "l15",
+      "anchor": "meter_display",
+      "start": 41.2,
+      "end": 44.4,
+      "en": "about 0.8 V (calculated)",
+      "de": "etwa 0,8 V (berechnet)",
+      "source": "wasserrad/checks/results-voltage.txt",
+      "pos": [
+        560,
+        585
+      ]
+    },
+    {
+      "id": "l16",
+      "anchor": "motor_coil",
+      "start": 45.4,
+      "end": 48.6,
+      "en": "coil",
+      "de": "Spule",
+      "pos": [
+        500,
+        420
+      ]
+    },
+    {
+      "id": "l17",
+      "anchor": "motor_magnet",
+      "start": 46.4,
+      "end": 53.3,
+      "en": "magnet",
+      "de": "Magnet",
+      "pos": [
+        560,
+        250
+      ]
+    },
+    {
+      "id": "l18",
+      "anchor": "st_battery",
+      "start": 54.2,
+      "end": 65.4,
+      "en": "battery: 1000",
+      "de": "Batterie: 1000",
+      "source": "energy budget in storyboard.md, from wasserrad/checks/voltage.py and docs/research/physics-wasserrad.md",
+      "pos": [
+        233,
+        394
+      ]
+    },
+    {
+      "id": "l19",
+      "anchor": "st_tank",
+      "start": 55.6,
+      "end": 65.4,
+      "en": "raised water: 42",
+      "de": "Wasser oben: 42",
+      "source": "energy budget in storyboard.md, from wasserrad/checks/voltage.py and docs/research/physics-wasserrad.md",
+      "pos": [
+        597,
+        394
+      ]
+    },
+    {
+      "id": "l20",
+      "anchor": "st_jet",
+      "start": 56.7,
+      "end": 65.4,
+      "en": "jet: 24",
+      "de": "Strahl: 24",
+      "source": "energy budget in storyboard.md, from wasserrad/checks/voltage.py and docs/research/physics-wasserrad.md",
+      "pos": [
+        960,
+        394
+      ]
+    },
+    {
+      "id": "l21",
+      "anchor": "st_wheel",
+      "start": 57.8,
+      "end": 65.4,
+      "en": "wheel: 7",
+      "de": "Rad: 7",
+      "source": "energy budget in storyboard.md, from wasserrad/checks/voltage.py and docs/research/physics-wasserrad.md",
+      "pos": [
+        1323,
+        394
+      ]
+    },
+    {
+      "id": "l22",
+      "anchor": "st_motor",
+      "start": 58.6,
+      "end": 65.4,
+      "en": "motor: 2",
+      "de": "Motor: 2",
+      "source": "energy budget in storyboard.md, from wasserrad/checks/voltage.py and docs/research/physics-wasserrad.md",
+      "pos": [
+        1687,
+        394
+      ]
+    },
+    {
+      "id": "l27",
+      "anchor": "st_battery",
+      "start": 67.8,
+      "end": 71.1,
+      "en": "2 of 1000 (calculated)",
+      "de": "2 von 1000 (berechnet)",
+      "source": "energy budget in storyboard.md, from wasserrad/checks/voltage.py and docs/research/physics-wasserrad.md",
+      "pos": [
+        470,
+        640
+      ]
+    },
+    {
+      "id": "l23",
+      "anchor": "plant",
+      "start": 74.6,
+      "end": 78.8,
+      "en": "hydropower plant",
+      "de": "Wasserkraftwerk",
+      "pos": [
+        890,
+        490
+      ]
+    },
+    {
+      "id": "l24",
+      "anchor": "meter_plus",
+      "start": 81.6,
+      "end": 84.0,
+      "en": "voltage +",
+      "de": "Spannung +",
+      "pos": [
+        728,
+        684
+      ]
+    },
+    {
+      "id": "l25",
+      "anchor": "meter_minus",
+      "start": 84.8,
+      "end": 87.2,
+      "en": "voltage −",
+      "de": "Spannung −",
+      "pos": [
+        728,
+        684
+      ]
+    }
+  ],
+  "credits": {
+    "en": "Open teaching material",
+    "de": "Freies Lehrmaterial"
+  },
+  "voice_note": {
+    "en": "Voice: AI-generated",
+    "de": "Stimme: KI-generiert"
+  },
+  "credits_subtitle": {
+    "en": "Energiestammtisch Tacherting, CC BY 4.0\nenergie-tacherting.de",
+    "de": "Energiestammtisch Tacherting, CC BY 4.0\nenergie-tacherting.de"
+  },
+  "credits_hold": 5.0,
+  "credits_time": [
+    87.3,
+    90.0
+  ],
+  "poster": {
+    "t": 26.0
+  }
+}

@@ -1,0 +1,81 @@
+=== A grid: classic thrust and today valve, stern bore 4 / 5 / 3 mm
+d 4  V 0.3  f  5 | classic   0.44 mN  pk   1.6 kPa  u 0.37 | free:  52 % (Tb 0.02) pumped 0.12 ml/s Re  182 | no net flow:  46 %  head    -47 Pa
+d 4  V 0.3  f  8 | classic   1.13 mN  pk   4.0 kPa  u 0.60 | free:  54 % (Tb 0.05) pumped 0.25 ml/s Re  299 | no net flow:  46 %  head   -151 Pa
+d 4  V 0.3  f 15 | classic   3.97 mN  pk  13.7 kPa  u 1.12 | free:  57 % (Tb 0.16) pumped 0.62 ml/s Re  574 | no net flow:  47 %  head   -607 Pa
+d 4  V 0.5  f  5 | classic   1.22 mN  pk   2.7 kPa  u 0.62 | free:  56 % (Tb 0.05) pumped 0.29 ml/s Re  311 | no net flow:  48 %  head   -161 Pa
+d 4  V 0.5  f  8 | classic   3.14 mN  pk   6.7 kPa  u 1.00 | free:  58 % (Tb 0.12) pumped 0.56 ml/s Re  508 | no net flow:  48 %  head   -463 Pa
+d 4  V 0.5  f 15 | classic  11.02 mN  pk  22.8 kPa  u 1.87 | free:  60 % (Tb 0.39) pumped 1.17 ml/s Re  964 | no net flow:  48 %  head  -1658 Pa
+d 4  V 1.0  f  5 | classic   4.90 mN  pk   5.4 kPa  u 1.25 | free:  62 % (Tb 0.16) pumped 0.76 ml/s Re  618 | no net flow:  53 %  head   -657 Pa
+d 4  V 1.0  f  8 | classic  12.54 mN  pk  13.5 kPa  u 2.00 | free:  63 % (Tb 0.39) pumped 1.28 ml/s Re  994 | no net flow:  53 %  head  -1701 Pa
+d 4  V 1.0  f 15 | classic  44.09 mN  pk  45.9 kPa  u 3.75 | free:  64 % (Tb 1.33) pumped 2.46 ml/s Re 1860 | no net flow:  53 %  head  -5982 Pa
+d 5  V 0.3  f  5 | classic   0.28 mN  pk   1.0 kPa  u 0.24 | free:  62 % (Tb 0.01) pumped 0.07 ml/s Re  133 | no net flow:  58 %  head    -21 Pa
+d 5  V 0.3  f  8 | classic   0.72 mN  pk   2.5 kPa  u 0.38 | free:  64 % (Tb 0.03) pumped 0.16 ml/s Re  218 | no net flow:  58 %  head    -70 Pa
+d 5  V 0.3  f 15 | classic   2.54 mN  pk   8.6 kPa  u 0.72 | free:  66 % (Tb 0.09) pumped 0.43 ml/s Re  424 | no net flow:  58 %  head   -319 Pa
+d 5  V 0.5  f  5 | classic   0.78 mN  pk   1.7 kPa  u 0.40 | free:  65 % (Tb 0.03) pumped 0.19 ml/s Re  228 | no net flow:  59 %  head    -75 Pa
+d 5  V 0.5  f  8 | classic   2.01 mN  pk   4.2 kPa  u 0.64 | free:  67 % (Tb 0.07) pumped 0.39 ml/s Re  375 | no net flow:  59 %  head   -239 Pa
+d 5  V 0.5  f 15 | classic   7.05 mN  pk  14.4 kPa  u 1.20 | free:  69 % (Tb 0.22) pumped 0.87 ml/s Re  719 | no net flow:  59 %  head   -890 Pa
+d 5  V 1.0  f  5 | classic   3.14 mN  pk   3.3 kPa  u 0.80 | free:  70 % (Tb 0.09) pumped 0.55 ml/s Re  461 | no net flow:  63 %  head   -352 Pa
+d 5  V 1.0  f  8 | classic   8.03 mN  pk   8.4 kPa  u 1.28 | free:  71 % (Tb 0.22) pumped 0.98 ml/s Re  749 | no net flow:  63 %  head   -927 Pa
+d 5  V 1.0  f 15 | classic  28.22 mN  pk  28.8 kPa  u 2.40 | free:  72 % (Tb 0.74) pumped 1.91 ml/s Re 1409 | no net flow:  63 %  head  -3314 Pa
+d 3  V 0.3  f  5 | classic   0.78 mN  pk   3.0 kPa  u 0.67 | free:  39 % (Tb 0.04) pumped 0.17 ml/s Re  251 | no net flow:  32 %  head   -110 Pa
+d 3  V 0.3  f  8 | classic   2.01 mN  pk   7.4 kPa  u 1.07 | free:  42 % (Tb 0.09) pumped 0.35 ml/s Re  408 | no net flow:  33 %  head   -331 Pa
+d 3  V 0.3  f 15 | classic   7.05 mN  pk  25.0 kPa  u 2.00 | free:  45 % (Tb 0.30) pumped 0.78 ml/s Re  775 | no net flow:  33 %  head  -1194 Pa
+d 3  V 0.5  f  5 | classic   2.18 mN  pk   5.1 kPa  u 1.11 | free:  44 % (Tb 0.09) pumped 0.40 ml/s Re  425 | no net flow:  34 %  head   -350 Pa
+d 3  V 0.5  f  8 | classic   5.57 mN  pk  12.4 kPa  u 1.78 | free:  46 % (Tb 0.23) pumped 0.72 ml/s Re  686 | no net flow:  35 %  head   -916 Pa
+d 3  V 0.5  f 15 | classic  19.60 mN  pk  41.9 kPa  u 3.33 | free:  47 % (Tb 0.76) pumped 1.42 ml/s Re 1286 | no net flow:  35 %  head  -3253 Pa
+d 3  V 1.0  f  5 | classic   8.71 mN  pk  12.2 kPa  u 2.22 | free:  49 % (Tb 0.32) pumped 0.91 ml/s Re  833 | no net flow:  39 %  head  -1290 Pa
+d 3  V 1.0  f  8 | classic  22.30 mN  pk  30.0 kPa  u 3.56 | free:  50 % (Tb 0.79) pumped 1.51 ml/s Re 1331 | no net flow:  39 %  head  -3329 Pa
+d 3  V 1.0  f 15 | classic  78.38 mN  pk 101.3 kPa  u 6.67 | free:  50 % (Tb 2.67) pumped 2.92 ml/s Re 2488 | no net flow:  40 %  head -11645 Pa
+=== B variants, V 0.5 ml, 8 Hz, bore 4 mm
+classic 3.1353094682826126
+ideal              net  112 %  Tb 0.00  pumped  3.71 ml/s =  93 % of V*f  Re  2707 | no net flow  nan % head    nan Pa
+open               net    0 %  Tb 0.78  pumped  0.00 ml/s =   0 % of V*f  Re  2000 | no net flow   -1 % head      1 Pa
+(5, 0.002, 24)     net   58 %  Tb 0.12  pumped  0.56 ml/s =  14 % of V*f  Re   508 | no net flow   48 % head   -463 Pa
+(5, 0.002, 16)     net   52 %  Tb 0.16  pumped  0.60 ml/s =  15 % of V*f  Re   574 | no net flow   41 % head   -405 Pa
+(5, 0.002, 12)     net   48 %  Tb 0.19  pumped  0.61 ml/s =  15 % of V*f  Re   612 | no net flow   36 % head   -356 Pa
+(5, 0.002, 8)      net   42 %  Tb 0.23  pumped  0.59 ml/s =  15 % of V*f  Re   654 | no net flow   31 % head   -286 Pa
+(5, 0.002, 4)      net   34 %  Tb 0.30  pumped  0.50 ml/s =  12 % of V*f  Re   695 | no net flow   24 % head   -184 Pa
+(5, 0.002, 2)      net   28 %  Tb 0.35  pumped  0.38 ml/s =  10 % of V*f  Re   711 | no net flow   20 % head   -118 Pa
+(5, 0.002, 0)      net   20 %  Tb 0.44  pumped  0.18 ml/s =   4 % of V*f  Re   720 | no net flow   16 % head    -37 Pa
+(3, 0.002, 24)     net   69 %  Tb 0.11  pumped  0.48 ml/s =  12 % of V*f  Re   655 | no net flow   60 % head   -686 Pa
+(1, 0.002, 24)     net   87 %  Tb 0.06  pumped  0.23 ml/s =   6 % of V*f  Re   872 | no net flow   83 % head  -1041 Pa
+(1, 0.002, 8)      net   75 %  Tb 0.18  pumped  0.34 ml/s =   8 % of V*f  Re  1446 | no net flow   68 % head   -967 Pa
+(5, 0.003, 16)     net   36 %  Tb 0.15  pumped  0.58 ml/s =  15 % of V*f  Re   496 | no net flow   27 % head   -178 Pa
+(3, 0.003, 16)     net   49 %  Tb 0.14  pumped  0.60 ml/s =  15 % of V*f  Re   673 | no net flow   38 % head   -284 Pa
+(3, 0.003, 5)      net   32 %  Tb 0.25  pumped  0.51 ml/s =  13 % of V*f  Re   821 | no net flow   23 % head   -158 Pa
+(1, 0.003, 5)      net   51 %  Tb 0.30  pumped  0.50 ml/s =  13 % of V*f  Re  1705 | no net flow   40 % head   -472 Pa
+(3, 0.004, 12)     net   34 %  Tb 0.15  pumped  0.54 ml/s =  13 % of V*f  Re   632 | no net flow   26 % head   -141 Pa
+(3, 0.004, 4)      net   21 %  Tb 0.23  pumped  0.39 ml/s =  10 % of V*f  Re   717 | no net flow   15 % head    -79 Pa
+(1, 0.004, 12)     net   60 %  Tb 0.13  pumped  0.53 ml/s =  13 % of V*f  Re  1185 | no net flow   49 % head   -359 Pa
+(1, 0.004, 4)      net   41 %  Tb 0.27  pumped  0.50 ml/s =  12 % of V*f  Re  1542 | no net flow   31 % head   -224 Pa
+reversed valve      net   41 %  pumped -0.34 | no net flow 47 %
+=== C equal peak pressure (4 kPa) and equal indicated power (2 mW), own resonance, gas volume 2.5 ml
+pk  one stern exit             f  10.3 Hz  stroke 0.18 ml  thrust  0.69 mN =  100 %  jet 0.47 m/s  pumped 0.00
+pk  two stern exits            f  14.6 Hz  stroke 0.18 ml  thrust  0.71 mN =  103 %  jet 0.34 m/s  pumped 0.00
+pk  today free                 f  12.2 Hz  stroke 0.18 ml  thrust  0.52 mN =   75 %  jet 0.42 m/s  pumped 0.21
+pk  today no net flow          f  12.2 Hz  stroke 0.18 ml  thrust  0.45 mN =   65 %  jet 0.40 m/s  pumped 0.00
+pk  5x2 8 loops                f  13.0 Hz  stroke 0.18 ml  thrust  0.33 mN =   47 %  jet 0.38 m/s  pumped -0.00
+pk  3x3 mm 5 loops/layer x1    f  13.6 Hz  stroke 0.18 ml  thrust  0.28 mN =   40 %  jet 0.36 m/s  pumped -0.00
+pk  1x4 mm 4 loops             f  12.8 Hz  stroke 0.18 ml  thrust  0.33 mN =   47 %  jet 0.38 m/s  pumped -0.00
+pk  ideal check valve          f  13.6 Hz  stroke 0.14 ml  thrust  0.87 mN =  126 %  jet 0.49 m/s  pumped 2.08
+W   one stern exit             f  10.3 Hz  stroke 0.20 ml  thrust  0.86 mN =  100 %  jet 0.52 m/s  pumped 0.00
+W   two stern exits            f  14.6 Hz  stroke 0.20 ml  thrust  0.85 mN =   99 %  jet 0.37 m/s  pumped 0.00
+W   today free                 f  12.2 Hz  stroke 0.19 ml  thrust  0.54 mN =   63 %  jet 0.43 m/s  pumped 0.21
+W   today no net flow          f  12.2 Hz  stroke 0.18 ml  thrust  0.45 mN =   53 %  jet 0.41 m/s  pumped 0.00
+W   5x2 8 loops                f  13.0 Hz  stroke 0.19 ml  thrust  0.34 mN =   39 %  jet 0.38 m/s  pumped -0.00
+W   3x3 mm 5 loops/layer x1    f  13.6 Hz  stroke 0.20 ml  thrust  0.32 mN =   37 %  jet 0.39 m/s  pumped -0.00
+W   1x4 mm 4 loops             f  12.8 Hz  stroke 0.20 ml  thrust  0.37 mN =   43 %  jet 0.41 m/s  pumped -0.00
+W   ideal check valve          f  13.6 Hz  stroke 0.15 ml  thrust  0.96 mN =  112 %  jet 0.51 m/s  pumped 2.17
+=== D uncertainty of today valve, V 0.5 ml, 8 Hz: net thrust in % of classic (free / no net flow)
+nominal                                    58 /   48 %   pumped 0.56 ml/s
+loss x0.7                                  57 /   46 %   pumped 0.55 ml/s
+loss x1.5                                  61 /   52 %   pumped 0.56 ml/s
+diodicity excess x0.5                      54 /   47 %   pumped 0.40 ml/s
+diodicity excess x2 (pulsation boost)      64 /   52 %   pumped 0.78 ml/s
+stern leg 80 mm                            69 /   60 %   pumped 0.45 ml/s
+stern leg 180 mm                           47 /   34 %   pumped 0.71 ml/s
+stern bore 5                               67 /   59 %   pumped 0.39 ml/s
+stern bore 3                               46 /   35 %   pumped 0.72 ml/s
+inertia of valve x0.8                      56 /   46 %   pumped 0.59 ml/s
+inertia x1.2                               61 /   51 %   pumped 0.53 ml/s
+Monte Carlo 400: free 5/50/95 %: [51. 65. 76.]   no net flow: [38. 54. 67.]   max [83. 75.]

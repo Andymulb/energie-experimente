@@ -1,0 +1,34 @@
+﻿id,kind,English,German,xx,max length
+title,title,The Archimedes Screw,Die archimedische Schraube,,26
+subtitle,title,How water climbs,So steigt Wasser,,16
+c01,caption,Water flows downhill. | So how does it climb up here?,Wasser fließt bergab. | Wie kommt es hier nach oben?,,53
+c02,caption,The black dot only goes in circles.,Der schwarze Punkt läuft nur im Kreis.,,40
+c03,caption,The ball on the water travels up.,Der Ball auf dem Wasser wandert nach oben.,,44
+c04,caption,Cut it open: the water | lies in separate pockets.,Aufgeschnitten: Das Wasser | liegt in einzelnen Taschen.,,55
+c05,caption,Each pocket rests at the lowest point | of its turn.,Jede Tasche liegt am tiefsten Punkt | ihrer Windung.,,50
+c06,caption,Turn it and the lowest point moves up. | The water follows.,Beim Drehen wandert dieser Punkt | nach oben. Das Wasser folgt.,,61
+c07,caption,The wall lifts the water. | It slides back to the lowest point.,Die Wand hebt das Wasser an. | Es rutscht zum tiefsten Punkt zurück.,,66
+c08,caption,It slides down the turning wall | and still climbs.,Es rutscht an der Wand hinab | und steigt trotzdem.,,50
+c09,caption,"At the top, each pocket pours out.",Oben läuft jede Tasche aus.,,36
+c10,caption,Too steep: the pockets shrink | and water runs back down.,Zu steil: Die Taschen werden kleiner | und Wasser läuft zurück.,,65
+c11,caption,Turning faster lifts more water. | But more of it splashes back.,Schneller drehen hebt mehr Wasser. | Aber es spritzt auch mehr zurück.,,68
+c12,caption,The energy comes from your hand: | work = weight × height.,Die Energie kommt aus deiner Hand: | Arbeit = Gewichtskraft × Höhe.,,66
+c13,caption,People have watered fields this way | for over 2000 years.,So bewässern Menschen seit über | 2000 Jahren ihre Felder.,,56
+c14,caption,Or water turns the screw: | that makes electricity.,Oder Wasser dreht die Schraube: | So entsteht Strom.,,50
+c15,caption,Your turn: wind a hose around a pipe. | Tilt it and turn.,"Jetzt du: Schlauch um ein Rohr wickeln, | kippen und drehen.",,58
+l01,label,lowest point,tiefster Punkt,,48
+l02,label,one turn: 2.1 cm up | (calculated),"eine Umdrehung: 2,1 cm höher | (berechnet)",,42
+l03,label,up to 6.7 ml per turn | (calculated),"bis 6,7 ml pro Umdrehung | (berechnet)",,35
+l04,label,35°: 6.7 ml,"35°: 6,7 ml",,11
+l05,label,45°: 3 ml,45°: 3 ml,,11
+l06,label,55°: 0.5 ml,"55°: 0,5 ml",,11
+l07,label,"calculated, per pocket","berechnet, pro Tasche",,56
+l08,label,weight,Gewichtskraft,,56
+l09,label,height,Höhe,,56
+l10,label,your push,deine Kraft,,56
+l11,label,modern pump,moderne Pumpe,,48
+l12,label,power plant,Kraftwerk,,40
+l13,label,clear hose,durchsichtiger Schlauch,,44
+l14,label,scoops water here,schöpft hier Wasser,,31
+credits,credits,Open teaching material,Freies Lehrmaterial,,34
+voice_note,note,Voice: AI-generated,Stimme: KI-generiert,,28

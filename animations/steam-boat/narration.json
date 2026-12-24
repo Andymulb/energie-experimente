@@ -1,0 +1,21 @@
+{
+  "id": "steam-boat",
+  "lines": [
+    {"id": "n01", "start": 2.0, "end": 6.8, "en": "This boat has no propeller. One tea light is enough.", "de": "Dieses Boot hat keinen Propeller. Ein Teelicht reicht."},
+    {"id": "n02", "start": 7.9, "end": 13.1, "en": "Water shoots out at the back. Then the same amount flows back in.", "de": "Hinten schießt Wasser raus. Dann strömt genauso viel wieder rein."},
+    {"id": "n03", "start": 14.5, "end": 17.6, "en": "So why does the boat move forward?", "de": "Warum fährt das Boot trotzdem vorwärts?"},
+    {"id": "n04", "start": 18.3, "end": 23.2, "en": "The flame heats the coil. The water in it bubbles and boils.", "de": "Die Flamme heizt die Rohrspule. Das Wasser kocht und blubbert."},
+    {"id": "n05", "start": 24.0, "end": 29.5, "en": "The white steam needs much more room than water, so it pushes the water out.", "de": "Der weiße Dampf braucht viel mehr Platz. Er drückt das Wasser raus."},
+    {"id": "n06", "start": 30.1, "end": 35.5, "en": "In the cooler tube, steam becomes water again. See the droplets?", "de": "Im kühleren Rohr wird Dampf wieder zu Wasser. Siehst du die Tropfen?"},
+    {"id": "n07", "start": 36.0, "end": 40.5, "en": "Now the pressure outside is higher. It pushes water back in.", "de": "Jetzt ist außen mehr Druck. Er schiebt Wasser wieder rein."},
+    {"id": "n08", "start": 41.1, "end": 46.8, "en": "Out: the boat pushes the water. The water pushes the boat just as hard.", "de": "Raus: Das Boot stößt Wasser weg. Das Wasser stößt das Boot genauso stark."},
+    {"id": "n09", "start": 47.8, "end": 53.1, "en": "In: the water comes from all sides. At first, it holds the boat back.", "de": "Rein: Das Wasser kommt von allen Seiten. Zuerst bremst es das Boot."},
+    {"id": "n10", "start": 53.5, "end": 58.7, "en": "Then the water stops in the tube and pushes forward just as hard.", "de": "Dann stoppt das Wasser im Rohr und schiebt genauso stark nach vorn."},
+    {"id": "n11", "start": 59.1, "end": 60.8, "en": "The two cancel out.", "de": "Beides hebt sich auf."},
+    {"id": "n12", "start": 61.2, "end": 65.9, "en": "Only the jet leaves for good. Its push moves the boat forward.", "de": "Nur der Strahl verlässt das Boot. Sein Schub treibt es voran."},
+    {"id": "n13", "start": 66.8, "end": 73.1, "en": "The faster the boat, the stronger the drag. Soon the speed stays the same.", "de": "Je schneller das Boot, desto größer der Widerstand. Bald bleibt das Tempo gleich."},
+    {"id": "n14", "start": 73.8, "end": 76.9, "en": "Blow through a straw at a strip of paper.", "de": "Puste durch einen Strohhalm auf Papier."},
+    {"id": "n15", "start": 77.3, "end": 79.3, "en": "Then suck. What happens?", "de": "Dann sauge. Was passiert?"},
+    {"id": "n16", "start": 79.9, "end": 86.3, "en": "Only adults light the tea light, only on the water and only in the shade.", "de": "Nur Erwachsene zünden das Teelicht an, nur auf dem Wasser und nur im Schatten."}
+  ]
+}

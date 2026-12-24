@@ -1,0 +1,20 @@
+{
+  "id": "screw-pump",
+  "lines": [
+    {"id": "n01", "start": 4.6, "end": 9.1, "en": "Normally, water flows downhill. So how does it climb up here?", "de": "Wasser fließt doch bergab. Wie kommt es hier nach oben?"},
+    {"id": "n02", "start": 9.9, "end": 13.6, "en": "Look: the black dot only goes in circles.", "de": "Schau: Der schwarze Punkt läuft nur im Kreis."},
+    {"id": "n03", "start": 14.3, "end": 18.2, "en": "But the ball on the water travels up.", "de": "Der Ball auf dem Wasser wandert aber nach oben."},
+    {"id": "n04", "start": 18.7, "end": 24.1, "en": "Now we cut the screw open. The water lies in separate pockets.", "de": "Wir schneiden die Schraube auf. Das Wasser liegt in einzelnen Taschen."},
+    {"id": "n05", "start": 24.5, "end": 29.0, "en": "Gravity keeps it at the lowest point of each turn.", "de": "Die Schwerkraft hält es am tiefsten Punkt jeder Windung."},
+    {"id": "n06", "start": 29.9, "end": 35.0, "en": "Turn the screw and the lowest point moves up. The water follows.", "de": "Beim Drehen wandert dieser Punkt nach oben. Das Wasser folgt."},
+    {"id": "n07", "start": 35.6, "end": 41.6, "en": "The wall lifts the water. But it keeps sliding back to the lowest point.", "de": "Die Wand hebt das Wasser an. Es rutscht aber immer zum tiefsten Punkt zurück."},
+    {"id": "n08", "start": 42.1, "end": 46.5, "en": "So the water slides down the turning wall and still climbs.", "de": "Es rutscht also an der Wand hinab und steigt trotzdem."},
+    {"id": "n09", "start": 47.1, "end": 50.2, "en": "At the top, each pocket pours out.", "de": "Oben läuft jede Tasche aus."},
+    {"id": "n10", "start": 52.15, "end": 57.95, "en": "If the screw gets too steep, the pockets shrink. Water runs back down.", "de": "Ist die Schraube zu steil, werden die Taschen kleiner. Wasser läuft zurück."},
+    {"id": "n11", "start": 58.35, "end": 64.3, "en": "If you turn faster, you lift more water. But more of it splashes back.", "de": "Drehst du schneller, hebst du mehr Wasser. Aber es spritzt auch mehr zurück."},
+    {"id": "n12", "start": 64.9, "end": 70.3, "en": "The energy comes from your hand. Work is weight times height.", "de": "Die Energie kommt aus deiner Hand. Arbeit ist Gewichtskraft mal Höhe."},
+    {"id": "n13", "start": 70.95, "end": 75.8, "en": "People have watered fields this way for over two thousand years.", "de": "So bewässern Menschen seit über zweitausend Jahren ihre Felder."},
+    {"id": "n14", "start": 76.4, "end": 80.5, "en": "Or water turns the screw. That makes electricity.", "de": "Oder Wasser dreht die Schraube. So entsteht Strom."},
+    {"id": "n15", "start": 80.95, "end": 86.6, "en": "Now you: wind a hose around a pipe, tilt it into water and turn.", "de": "Jetzt du: Schlauch ums Rohr wickeln, schräg ins Wasser halten und drehen."}
+  ]
+}

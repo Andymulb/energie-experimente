@@ -1,0 +1,43 @@
+﻿id,kind,English,German,xx,max length
+title,title,Can a water wheel run its own pump?,Kann ein Wasserrad seine eigene Pumpe antreiben?,,49
+subtitle,title,Energy on the move,Energie unterwegs,,19
+c01,caption,The pump lifts the water. | High up it holds more energy.,Die Pumpe hebt das Wasser hoch. | Oben hat es mehr Energie.,,61
+c02,caption,The water leaves the nozzle | and falls faster and faster.,Das Wasser fällt aus der Düse | und wird immer schneller.,,57
+c03,caption,The jet pushes the blades down. | The weight of the water helps only a little.,Der Strahl drückt die Schaufeln nach unten. | Das Gewicht des Wassers hilft nur wenig.,,92
+c04,caption,50 teeth drive 12 teeth. The small gear | turns about four times as fast.,50 Zähne treiben 12 Zähne an. Das kleine Zahnrad | dreht sich etwa viermal so schnell.,,85
+c05,caption,"A motor, used the other way round: | turn it and it produces a voltage.","Ein Motor, andersherum benutzt: Man dreht ihn | und er erzeugt elektrische Spannung.",,83
+c06,caption,Coils turn between magnets. The magnetic field | in them keeps changing. This creates a voltage.,Zwischen Magneten drehen sich Spulen. In ihnen | ändert sich das Magnetfeld. Das macht Spannung.,,96
+c07,caption,"At every step, some energy turns into heat.",Bei jedem Schritt wird ein Teil | der Energie zu Wärme.,,53
+c08,caption,"Of 1000 beads of energy, at best | about 2 come back (calculated).",Von 1000 Energiekugeln kommen höchstens | etwa 2 zurück (berechnet).,,67
+c09,caption,No. Even the best wheel | cannot run its own pump.,Nein. Auch das beste Rad kann | seine Pumpe nicht antreiben.,,59
+c10,caption,"In nature, the sun is the pump: water | evaporates and falls as rain on the hills.",In der Natur ist die Sonne die Pumpe: | Wasser verdunstet und regnet über Bergen ab.,,83
+c11,caption,"Try it: turn a small motor one way, | then the other, and measure the voltage.",Probier es aus: Dreh einen kleinen Motor | hin und zurück und miss dabei die Spannung.,,91
+l01,label,slow motion | 25 times slower,Zeitlupe | 25‑mal langsamer,,56
+l02,label,slow motion | 100 times slower,Zeitlupe | 100‑mal langsamer,,56
+l03,label,pump,Pumpe,,55
+l04,label,raised water,Wasser oben,,32
+l26,label,energy,Energie,,24
+l05,label,about 1 m/s (calculated),etwa 1 m/s (berechnet),,42
+l06,label,about 2 m/s (calculated),etwa 2 m/s (berechnet),,24
+l07,label,old CD,alte CD,,33
+l08,label,piece of plastic pipe,Stück Plastikrohr,,22
+l09,label,push,Stoß,,31
+l10,label,50 teeth,50 Zähne,,54
+l11,label,12 teeth,12 Zähne,,46
+l12,label,1 turn,1 Umdrehung,,16
+l13,label,about 4 turns,etwa 4 Umdrehungen,,18
+l14,label,motor,Motor,,32
+l15,label,about 0.8 V (calculated),"etwa 0,8 V (berechnet)",,28
+l16,label,coil,Spule,,28
+l17,label,magnet,Magnet,,56
+l18,label,battery: 1000,Batterie: 1000,,56
+l19,label,raised water: 42,Wasser oben: 42,,56
+l20,label,jet: 24,Strahl: 24,,56
+l21,label,wheel: 7,Rad: 7,,56
+l22,label,motor: 2,Motor: 2,,56
+l27,label,2 of 1000 (calculated),2 von 1000 (berechnet),,29
+l23,label,hydropower plant,Wasserkraftwerk,,41
+l24,label,voltage +,Spannung +,,18
+l25,label,voltage −,Spannung −,,18
+credits,credits,Open teaching material,Freies Lehrmaterial,,25
+voice_note,note,Voice: AI-generated,Stimme: KI-generiert,,28

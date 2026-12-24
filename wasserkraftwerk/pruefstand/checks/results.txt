@@ -1,0 +1,434 @@
+Checks on the design "Wasserkraftwerk - Prüfstand.sc", 23.12.2026. Everything here is calculation, simulation or slicing.
+
+=== overlaps between all bodies (SolidCraft)
+5 found, 0 of them not declared as intended, unchecked []
+   Becken / Rohr vorn links: 0.16 mm3, intended: declared (press fit: eight crush pips hold the post)
+   Becken / Rohr vorn rechts: 0.16 mm3, intended: declared (press fit: eight crush pips hold the post)
+   Becken / Rohr hinten links: 0.16 mm3, intended: declared (press fit: eight crush pips hold the post)
+   Becken / Rohr hinten rechts: 0.16 mm3, intended: declared (press fit: eight crush pips hold the post)
+   Generatorlager RF-300 / Motor RF-300: 0.70 mm3, intended: declared (press fit: four crush ribs hold the motor)
+
+=== measure  [15 s]
+--- basin
+ok   wall outside left x: expected -50, measured -50.000 (tol 0.02)
+ok   wall inside left x: expected -48.4, measured -48.400 (tol 0.02)
+ok   wall inside right x: expected 48.4, measured 48.400 (tol 0.02)
+ok   wall outside right x: expected 50, measured 50.000 (tol 0.02)
+ok   front outside y: expected -50, measured -50.000 (tol 0.02)
+ok   rear inside y: expected 168.4, measured 168.400 (tol 0.02)
+ok   rear outside y: expected 170, measured 170.000 (tol 0.02)
+ok   floor thickness: expected 1.2, measured 1.200 (tol 0.01)
+ok   rim z, left rear: expected 82, measured 82.000 (tol 0.02)
+ok   rim z, rear: expected 82, measured 82.000 (tol 0.02)
+ok   corner radius outside: expected 12, measured 11.997 (tol 0.02)
+ok   bearing right outside |x|: expected 54.4, measured 54.400 (tol 0.02)
+ok   bearing right inside |x|: expected 48.4, measured 48.400 (tol 0.02)
+ok   thrust pad right |x|: expected 45.5, measured 45.500 (tol 0.02)
+ok   slot right width: expected 4.5, measured 4.500 (tol 0.02)
+ok   slot right centre y: expected 84, measured 84.000 (tol 0.02)
+ok   slot right bottom z (axle axis 2 higher): expected 100.0, measured 100.009 (tol 0.02)
+ok   slot right entry width at z 113: expected 10.4, measured 10.400 (tol 0.1)
+ok   bearing right top z: expected 116, measured 116.000 (tol 0.05)
+ok   splash guard right top at y 20: expected 134, measured 134.000 (tol 0.05)
+ok   splash guard right top at y -38: expected 118, measured 118.000 (tol 0.05)
+ok   bearing left outside |x|: expected 54.4, measured 54.400 (tol 0.02)
+ok   bearing left inside |x|: expected 48.4, measured 48.400 (tol 0.02)
+ok   thrust pad left |x|: expected 45.5, measured 45.500 (tol 0.02)
+ok   slot left width: expected 4.5, measured 4.500 (tol 0.02)
+ok   slot left centre y: expected 84, measured 84.000 (tol 0.02)
+ok   slot left bottom z (axle axis 2 higher): expected 100.0, measured 100.009 (tol 0.02)
+ok   slot left entry width at z 113: expected 10.4, measured 10.400 (tol 0.1)
+ok   bearing left top z: expected 116, measured 116.000 (tol 0.05)
+ok   splash guard left top at y 20: expected 134, measured 134.000 (tol 0.05)
+ok   splash guard left top at y -38: expected 118, measured 118.000 (tol 0.05)
+ok   splash guard front top: expected 118, measured 118.000 (tol 0.05)
+ok   cable notch bottom z: expected 112.85, measured 112.850 (tol 0.05)
+ok   cable notch above the lowest rim: expected 30.85, measured 30.850 (tol 0.07)
+ok   splash guard right: thickness: expected 2.4, measured 2.400 (tol 0.02)
+ok   splash guard right: inner face: expected 48.4, measured 48.400 (tol 0.02)
+ok   splash guard left: thickness: expected 2.4, measured 2.400 (tol 0.02)
+ok   splash guard left: inner face: expected 48.4, measured 48.400 (tol 0.02)
+ok   splash guard front: thickness: expected 2.4, measured 2.400 (tol 0.02)
+ok   splash guard front: inner face: expected 48.4, measured 48.400 (tol 0.02)
+ok   splash guard right, near its top: thickness: expected 2.4, measured 2.400 (tol 0.02)
+ok   splash guard right, near its top: inner face: expected 48.4, measured 48.400 (tol 0.02)
+ok   splash guard right, beside the bearing: thickness: expected 2.4, measured 2.400 (tol 0.02)
+ok   splash guard right, beside the bearing: inner face: expected 48.4, measured 48.400 (tol 0.02)
+ok   wall below the guard right: still 1.6: expected 1.6, measured 1.600 (tol 0.02)
+ok   wall below the guard front: still 1.6: expected 1.6, measured 1.600 (tol 0.02)
+ok   mark MAX: top edge z: expected 56.62, measured 56.600 (tol 0.04)
+ok   mark Pumpe an, upper: top edge z: expected 36.0, measured 35.980 (tol 0.04)
+ok   mark Pumpe an, lower: top edge z: expected 24.0, measured 24.000 (tol 0.04)
+ok   post left front socket radius: expected 10.4, measured 10.394 (tol 0.03)
+ok   post left front socket centre error: expected 0, measured 0.004 (tol 0.03)
+ok   post left front pips at z 56, inscribed dia at 22.5 deg: expected 19.8, measured 19.806 (tol 0.03)
+ok   post left front pips at z 77, inscribed dia at 22.5 deg: expected 19.8, measured 19.806 (tol 0.03)
+ok   post left front upper ring wall: expected 3.2, measured 3.202 (tol 0.03)
+ok   post left front post stands at z: expected 50.0, measured 50.000 (tol 0.03)
+ok   post left front post end in the tank z: expected 300, measured 300.001 (tol 0.03)
+ok   post left front tank pips: two of them, inscribed dia: expected 20.0, measured 20.012 (tol 0.03)
+ok   post left front tank: the other two places are free, radius: expected 10.4, measured 10.396 (tol 0.03)
+ok   post left rear socket radius: expected 10.4, measured 10.396 (tol 0.03)
+ok   post left rear socket centre error: expected 0, measured 0.003 (tol 0.03)
+ok   post left rear pips at z 56, inscribed dia at 22.5 deg: expected 19.8, measured 19.806 (tol 0.03)
+ok   post left rear pips at z 77, inscribed dia at 22.5 deg: expected 19.8, measured 19.806 (tol 0.03)
+ok   post left rear upper ring wall: expected 3.2, measured 3.215 (tol 0.03)
+ok   post left rear post stands at z: expected 50.0, measured 50.000 (tol 0.03)
+ok   post left rear post end in the tank z: expected 300, measured 300.004 (tol 0.03)
+ok   post left rear tank pips: two of them, inscribed dia: expected 20.0, measured 20.006 (tol 0.03)
+ok   post left rear tank: the other two places are free, radius: expected 10.4, measured 10.397 (tol 0.03)
+ok   post right front socket radius: expected 10.4, measured 10.394 (tol 0.03)
+ok   post right front socket centre error: expected 0, measured 0.006 (tol 0.03)
+ok   post right front pips at z 56, inscribed dia at 22.5 deg: expected 19.8, measured 19.808 (tol 0.03)
+ok   post right front pips at z 77, inscribed dia at 22.5 deg: expected 19.8, measured 19.808 (tol 0.03)
+ok   post right front upper ring wall: expected 3.2, measured 3.202 (tol 0.03)
+ok   post right front post stands at z: expected 50.0, measured 50.000 (tol 0.03)
+ok   post right front post end in the tank z: expected 300, measured 299.996 (tol 0.03)
+ok   post right front tank pips: two of them, inscribed dia: expected 20.0, measured 20.006 (tol 0.03)
+ok   post right front tank: the other two places are free, radius: expected 10.4, measured 10.397 (tol 0.03)
+ok   post right rear socket radius: expected 10.4, measured 10.394 (tol 0.03)
+ok   post right rear socket centre error: expected 0, measured 0.003 (tol 0.03)
+ok   post right rear pips at z 56, inscribed dia at 22.5 deg: expected 19.8, measured 19.806 (tol 0.03)
+ok   post right rear pips at z 77, inscribed dia at 22.5 deg: expected 19.8, measured 19.808 (tol 0.03)
+ok   post right rear upper ring wall: expected 3.2, measured 3.202 (tol 0.03)
+ok   post right rear post stands at z: expected 50.0, measured 50.000 (tol 0.03)
+ok   post right rear post end in the tank z: expected 300, measured 300.001 (tol 0.03)
+ok   post right rear tank pips: two of them, inscribed dia: expected 20.0, measured 20.012 (tol 0.03)
+ok   post right rear tank: the other two places are free, radius: expected 10.4, measured 10.396 (tol 0.03)
+--- tank
+ok   outside x: expected -50, measured -50.000 (tol 0.02)
+ok   wall: expected 1.6, measured 1.600 (tol 0.01)
+ok   underside z: expected 280, measured 280.000 (tol 0.01)
+ok   floor: expected 1.6, measured 1.600 (tol 0.01)
+ok   rim top z: expected 362, measured 362.000 (tol 0.02)
+ok   overflow crest above the floor: expected 60.0, measured 60.000 (tol 0.02)
+ok   freeboard above the crest (min 18): expected 20.4, measured 20.400 (tol 0.05)
+ok   fins in the overflow, free radius: expected 6.4, measured 6.400 (tol 0.03)
+ok   ceiling above the overflow post is a 45 deg cone: rise from r 10 to 8.5: expected 1.49, measured 1.483 (tol 0.03)
+ok   riser top above the floor: expected 72, measured 72.000 (tol 0.02)
+ok   riser inside dia: expected 13.5, measured 13.488 (tol 0.03)
+ok   riser axis x: expected 0, measured 0.001 (tol 0.02)
+ok   riser axis y: expected -12, measured -11.999 (tol 0.02)
+ok   nozzle seat dia at the top (z 290): expected 18.0, measured 17.995 (tol 0.03)
+ok   seat taper on the diameter 1:: expected 6, measured 5.917 (tol 0.1)
+ok   wall behind the nozzle seat, thinnest: expected 3.0, measured 3.016 (tol 0.05)
+--- nozzles
+ok   exit z: expected 272, measured 272.000 (tol 0.02)
+ok   nozzle 8 bore: expected 8.0, measured 7.998 (tol 0.02)
+ok   jet axis y = 46 mm beside the axle: expected 38, measured 38.001 (tol 0.02)
+ok   neck dia: expected 12, measured 12.000 (tol 0.03)
+ok   flange to the rear wall: expected 0.6, measured 0.600 (tol 0.03)
+ok   nozzle 6 bore: expected 6.0, measured 5.996 (tol 0.02)
+--- generator
+ok   motor axis y: expected 123, measured 122.999 (tol 0.03)
+ok   motor axis z: expected 102, measured 102.001 (tol 0.03)
+ok   motor pocket dia: expected 24.7, measured 24.687 (tol 0.03)
+ok   mount front x = motor face: expected 46.4, measured 46.400 (tol 0.01)
+ok   motor stop x (46.4 + 12.3): expected 58.7, measured 58.700 (tol 0.02)
+ok   gear at full side play to the motor face (46.4 - 45.5): expected 0.9, measured 0.900 (tol 0.03)
+--- cap, hose, pump, plug
+ok   cap outlet above the tank floor, end z: expected 351.6, measured 351.600 (tol 0.05)
+ok   cap: water channel in the core, free area mm2: expected 55.0, measured 55.040 (tol 2)
+ok   hose axis x = pump outlet x: expected 0, measured 0.000 (tol 0.02)
+ok   hose length: expected 324.4, measured 324.400 (tol 0.05)
+ok   pump stands free in the basin, overlap mm3: expected 0, measured 0.000 (tol 0.01)
+ok   plug: lowest point (guide pin) z: expected 279.4, measured 279.400 (tol 0.02)
+ok   plug: guide pin dia: expected 5.0, measured 5.000 (tol 0.03)
+--- fit gauge, printed post
+ok   gauge socket: inside radius, nothing stands in it: expected 10.4, measured 10.393 (tol 0.03)
+ok   gauge riser: outside dia (as in the tank): expected 15.18, measured 15.160 (tol 0.03)
+ok   gauge riser: click bead radius: expected 7.99, measured 7.990 (tol 0.03)
+ok   gauge riser: room for the skirt of the cap (r 9.14) to the socket ring: expected 1.0, measured 1.008 (tol 0.03)
+ok   gauge riser top z: expected 16.4, measured 16.400 (tol 0.02)
+ok   printed post: channel across flats in the middle: expected 15.68, measured 15.678 (tol 0.02)
+ok   printed post: channel at the end face (0.6 mm funnel): expected 16.87, measured 16.868 (tol 0.03)
+ok   printed post: the same at the other end: expected 16.87, measured 16.868 (tol 0.03)
+ok   play of the overflow collar (r 7.59) at the mouth of a printed post, per side: expected 0.84, measured 0.844 (tol 0.03)
+129 of 129 ok
+
+=== water  [33 s]
+basin without pump, l at z: {2.0: 0.016, 5.0: 0.079, 10.0: 0.183, 15.0: 0.288, 20.0: 0.392, 24.0: 0.476, 28.0: 0.559, 32.0: 0.643, 36.0: 0.726, 40.0: 0.81, 42.0: 0.851, 45.0: 0.913, 50.0: 1.016, 55.0: 1.117, 60.0: 1.218, 65.0: 1.319, 70.0: 1.42, 75.0: 1.52, 80.0: 1.619, 81.9: 1.657}
+pump and hose displace 42 ml; tank at the crest 0.489 l, below the nozzle flange 92 ml, below the boss 60 ml; hose 17 ml
+MAX line z 56.6: 1.149 l without the pump, 1.110 l with it | 1.15 l stands at z 56.63 | up to the lowest rim (z 82): 1.657 l, with the pump 1.616 l
+ok   filled to MAX (1.11 l), pump on, overflow runs (tank 2.5 mm over the crest): level z 30.9 (limit 36)
+ok   same, weak pump, tank level only 39 mm: water below the wheel (42): level z 40.7 (limit 42)
+ok   same, plug closed, tank 8 mm over the crest: level z 28.6 (limit 36)
+ok   refill mistake: topped up to MAX while the upper tank is still full, then the plug is pulled: level z 76.4 (limit 81.9)
+ok   topped up to the upper line "Pumpe an" while running, then pump off: level z 57.3 (limit 81.9)
+the band "Pumpe an" (z 24 to 36) stands for 0.97 to 1.22 l in the whole bench
+5 of 5 ok
+
+=== fits  [64 s]
+printed post: across flats 18.48, corner radius 10.00
+ok   basin (-38,-38) z 56.05: printed post, flats parallel to the walls: clamped; turned 5 deg 0.23, 11 deg 0.43, 22.5 deg 0.54 mm play | pipe 20.0 clamped, 19.7 0.08
+ok   basin (-38,-38) z 77.05: printed post, flats parallel to the walls: clamped; turned 5 deg 0.23, 11 deg 0.42, 22.5 deg 0.41 mm play | pipe 20.0 clamped, 19.7 0.08
+ok   basin (38,-38) z 56.05: printed post, flats parallel to the walls: clamped; turned 5 deg 0.23, 11 deg 0.43, 22.5 deg 0.55 mm play | pipe 20.0 clamped, 19.7 0.08
+ok   basin (38,-38) z 77.05: printed post, flats parallel to the walls: clamped; turned 5 deg 0.23, 11 deg 0.42, 22.5 deg 0.41 mm play | pipe 20.0 clamped, 19.7 0.08
+ok   basin (-38,38) z 56.05: printed post, flats parallel to the walls: clamped; turned 5 deg 0.23, 11 deg 0.43, 22.5 deg 0.55 mm play | pipe 20.0 clamped, 19.7 0.08
+ok   basin (-38,38) z 77.05: printed post, flats parallel to the walls: clamped; turned 5 deg 0.23, 11 deg 0.42, 22.5 deg 0.41 mm play | pipe 20.0 clamped, 19.7 0.08
+ok   basin (38,38) z 56.05: printed post, flats parallel to the walls: clamped; turned 5 deg 0.23, 11 deg 0.43, 22.5 deg 0.55 mm play | pipe 20.0 clamped, 19.7 0.08
+ok   basin (38,38) z 77.05: printed post, flats parallel to the walls: clamped; turned 5 deg 0.23, 11 deg 0.42, 22.5 deg 0.41 mm play | pipe 20.0 clamped, 19.7 0.08
+ok   tank (-38,-38) z 286.05: printed post, flats parallel to the walls: 0.40; turned 5 deg 0.42, 11 deg 0.42, 22.5 deg 0.41 mm play | pipe 20.0 0.12, 19.7 0.54
+ok   tank (38,-38) z 286.05: printed post, flats parallel to the walls: 0.40; turned 5 deg 0.42, 11 deg 0.42, 22.5 deg 0.41 mm play | pipe 20.0 0.10, 19.7 0.54
+ok   tank (-38,38) z 286.05: printed post, flats parallel to the walls: clamped; turned 5 deg clamped, 11 deg clamped, 22.5 deg clamped mm play | pipe 20.0 clamped, 19.7 clamped
+ok   tank (38,38) z 286.05: printed post, flats parallel to the walls: 0.40; turned 5 deg 0.42, 11 deg 0.42, 22.5 deg 0.41 mm play | pipe 20.0 0.12, 19.7 0.54
+ok   plug put into the overflow: also pushed 2.4 mm to any side it stops at least 46.4 mm higher than in the nozzle, on the three fins; 150 mm2 stay open around it (the neck below has 143 mm2)
+ok   gauge, printed post pushed down to the plate, flats parallel to its edges: only the four pips bite, 0.02 mm3
+ok   gauge, the same post turned by 11 degrees: loose, 0.00 mm3
+ok   gauge, pipe 20 with 16 mm inside: only the pips bite, 0.07 mm3
+ok   gauge, pipe 20 with 17 mm inside: only the pips bite, 0.07 mm3
+ok   gauge, cap pushed on with its spout to any side: seated 0.000 mm3, on the way at most 2.4 mm3 (the click beads)
+ok   gauge, nozzle dropped into its seat, ears to any side: 0.000 mm3
+ok   printed post seated in the overflow socket of the tank, round the collar: 0.00 mm3 (only the two pips)
+ok   collar meets the mouth of a printed post: it still goes in when the post stands 0.75 mm off, inside there are 0.25 mm of play per side
+failed: 0
+
+=== motion  [396 s]
+ok   generator mount lifted out, overlap mm3: 0:0.00 1:0.18 2:0.28 3:0.00 5:0.00 8:0.00 14:0.00 24:0.00 34:0.00 42:0.00 (only the click bumps) | pinion 0.00
+ok   wheel lowered, dx -0.95, dy +0.0 above the slot: free
+ok   wheel lowered, dx -0.95, dy +1.5 above the slot: free
+ok   wheel lowered, dx -0.95, dy -1.5 above the slot: free
+ok   wheel lowered, dx +0.00, dy +0.0 above the slot: free
+ok   wheel lowered, dx +0.00, dy +1.5 above the slot: free
+ok   wheel lowered, dx +0.00, dy -1.5 above the slot: free
+ok   wheel lowered, dx +0.95, dy +0.0 above the slot: free
+ok   wheel lowered, dx +0.95, dy +1.5 above the slot: free
+ok   wheel lowered, dx +0.95, dy -1.5 above the slot: free
+ok   wheel lifted 46 mm and pulled out to the rear over the low rim: free
+ok   plug lifted out of both nozzles: free
+ok   plug put in at any angle: largest overlap 0.000 mm3
+ok   plug in the 8 mm nozzle: the guide pin stops it at 5.00 deg (limit 5.5)
+ok   plug in the 6 mm nozzle: the guide pin stops it at 1.75 deg (limit 2.5)
+ok   plug hung on the hook: ring rests 30.8 mm lower than plugged, tip at z 249 (wheel top 162), free lift inside the ring 7.5 mm
+ok   plug taken off the hook: lift by 4.5 mm, then outwards: free over a lift range of 3.0 mm; a knock outwards without lifting is held by the lip: overlap 74.6 mm3
+ok   play of the ring along the hook 5.5 and 5.5 mm
+ok   hung plug touches neither posts nor wheel; drops fall into the basin (y 50 to 66, x -48 to -16)
+ok   cap pushed on, overlap mm3 (only the click beads): 0:0.00 0.3:0.00 1:1.37 2:1.24 3:0.00 4:0.00 6:0.00 10:0.00 14:0.00
+failed: 0
+
+=== clear  [660 s]
+dx -0.98 gear   Becken 2.0 | Generatorlager 2.9 | vorn links 106.7 | vorn rechts 79.7 | hinten links 65.8 | hinten rechts 3.7
+dx -0.98 cdL    Becken 9.7 | Generatorlager 59.9 | vorn links 56.3 | vorn rechts 70.6 | hinten links 13.3 | hinten rechts 41.5
+dx -0.98 cdR    Becken 11.7 | Generatorlager 33.7 | vorn links 69.4 | vorn rechts 57.0 | hinten links 39.5 | hinten rechts 15.3
+dx -0.98 nut    Becken 0.0 | Generatorlager 62.0 | vorn links 97.5 | vorn rechts 109.7 | hinten links 21.5 | hinten rechts 51.4
+dx -0.98 shaft  Becken 9.0 | Generatorlager 15.6 | vorn links 110.2 | vorn rechts 99.0 | hinten links 50.5 | hinten rechts 23.0
+dx -0.98 rod    Generatorlager 20.7 | vorn links 110.0 | vorn rechts 110.0 | hinten links 34.0 | hinten rechts 34.0
+dx +0.00 gear   Becken 1.0 | Generatorlager 1.9 | vorn links 107.3 | vorn rechts 79.7 | hinten links 66.8 | hinten rechts 3.7
+dx +0.00 cdL    Becken 10.7 | Generatorlager 58.9 | vorn links 56.7 | vorn rechts 70.0 | hinten links 14.3 | hinten rechts 40.5
+dx +0.00 cdR    Becken 10.7 | Generatorlager 32.7 | vorn links 70.0 | vorn rechts 56.6 | hinten links 40.5 | hinten rechts 14.3
+dx +0.00 nut    Becken 1.0 | Generatorlager 61.0 | vorn links 97.5 | vorn rechts 109.3 | hinten links 21.5 | hinten rechts 50.6
+dx +0.00 shaft  Becken 8.0 | Generatorlager 15.0 | vorn links 110.7 | vorn rechts 99.0 | hinten links 51.3 | hinten rechts 23.0
+dx +0.00 rod    Generatorlager 20.7 | vorn links 110.0 | vorn rechts 110.0 | hinten links 34.0 | hinten rechts 34.0
+dx +0.98 gear   Becken 0.0 | Generatorlager 0.9 | vorn links 108.0 | vorn rechts 79.7 | hinten links 67.7 | hinten rechts 3.7
+dx +0.98 cdL    Becken 11.7 | Generatorlager 57.9 | vorn links 57.0 | vorn rechts 69.4 | hinten links 15.3 | hinten rechts 39.5
+dx +0.98 cdR    Becken 9.7 | Generatorlager 31.7 | vorn links 70.7 | vorn rechts 56.3 | hinten links 41.5 | hinten rechts 13.3
+dx +0.98 nut    Becken 2.0 | Generatorlager 60.1 | vorn links 97.5 | vorn rechts 108.9 | hinten links 21.5 | hinten rechts 49.7
+dx +0.98 shaft  Becken 7.0 | Generatorlager 14.5 | vorn links 111.1 | vorn rechts 99.0 | hinten links 52.2 | hinten rechts 23.0
+dx +0.98 rod    Generatorlager 20.7 | vorn links 110.0 | vorn rechts 110.0 | hinten links 34.0 | hinten rechts 34.0
+pinion 0 0 gap to mount 3.34 to basin 6.59
+failed: 0
+
+=== with_wheel (real parts of the wheel design)  [50 s]
+     Antriebswelle x -26.00..44.50
+     Spannmutter x -44.50..-13.70
+     Zahnrad Generator x 36.50..45.50
+     Achse 4 mm x -56.00..56.00
+     CD generatorseitig (Kaufteil) x 12.50..13.70
+     CD mutterseitig (Kaufteil) x -13.70..-12.50
+ok   side play 1.00 mm per side (wanted 1.0); gear front to the motor at full side play 0.90 mm
+ok   seated, shifted -0.97: no overlap
+ok   seated, shifted +0.00: no overlap
+ok   seated, shifted +0.97: no overlap
+ok   moved by (0, 0, 3) : free
+ok   moved by (0.8, 0, 8) : free
+ok   moved by (-0.8, 0, 14) : free
+ok   moved by (0, 0, 25) : free
+ok   moved by (0, 0, 46) lifted 46 mm: free
+ok   moved by (0, 30, 46) pulled back: free
+ok   moved by (0, 90, 46) over the rear rim: free
+failed: 0
+
+=== physics  [11 s]
+ok   tipping, running, 1.0 l in the bench: 1.65 kg, centre 155 mm up; push at the tank rim: weakest 3.3 N at 0 deg, sideways 3.3, to the front 3.6 N; tilts at 25 deg (aim 2.5 N)
+ok   tipping, running, filled to MAX (1.11 l): 1.76 kg, centre 147 mm up; push at the tank rim: weakest 3.5 N at 0 deg, sideways 3.5, to the front 3.9 N; tilts at 26 deg (aim 2.5 N)
+ok   tipping, all in the basin, MAX: 1.78 kg, centre 68 mm up; push at the tank rim: weakest 3.5 N at 0 deg, sideways 3.5, to the front 4.8 N; tilts at 47 deg (aim 2.5 N)
+     tipping, tank full, basin empty (cannot happen with 1.0 l): 1.16 kg, centre 210 mm up; push at the tank rim: weakest 2.1 N at -90 deg, sideways 2.3, to the front 2.1 N; tilts at 18 deg
+ok   no clamp: tips at 3.5 N (aim 2.5 N)
+     one clamp, on the right front foot: tips at 8 N (towards 0 deg), pushed sideways at 8 N
+ok   two clamps, on both front feet: tips at 37 N (towards -90 deg), pushed sideways at 86 N (aim 30 N)
+     reach of the clamps when the tower side stands at the edge of the table: rim to the middle of the pad 33 mm
+     jets at the overflow level (Cd 0.80 .. calculated): 8 mm 2.86 .. 3.19 l/min, 6 mm 1.61 .. 1.77 l/min; a change of the tank level by 3 mm changes the flow by 2.1 %
+ok   overflow at 4 l/min: 8.0 mm over the crest, 12.4 mm left to the rim (limit 10); the neck needs 17 of 38 mm height
+ok   overflow at 6 l/min: 10.5 mm over the crest, 9.9 mm left to the rim (limit 8); the neck needs 37 of 38 mm height
+     power supply: the 12 V, 240 l/h pump takes 4.2 W = 0.35 A (maker), 4 hours = 17 Wh; 2.5 m cable 2 x 0.5 mm2 loses 0.06 V, 2 x 0.14 mm2 0.22 V
+     head the pump sees at 3.5 l/min: 0.71 m
+     12 V, 240 l/h, 3 m (DC30A-1230): 3.8 l/min at 0.4 m -> 3.57 l/min here; spare for the overflow with 8 mm +0.37, with 6 mm +1.79 l/min
+     12 V, 200 l/h (DC30A-1227): 3.5 l/min at 0.4 m -> 3.34 l/min here; spare for the overflow with 8 mm +0.15, with 6 mm +1.57 l/min
+     12 V, 170 l/h (DC30A-1223): 3.1 l/min at 0.4 m -> 2.90 l/min here; spare for the overflow with 8 mm -0.29, with 6 mm +1.13 l/min
+     9 V, 130 l/h (DC30A-0913): 2.3 l/min at 0.4 m -> 2.19 l/min here; spare for the overflow with 8 mm -1.00, with 6 mm +0.42 l/min
+     5 V mini pump (DC30A-0507): 1.0 l/min at 0.4 m -> 1.10 l/min here; spare for the overflow with 8 mm -2.09, with 6 mm -0.67 l/min
+     needed at 0.4 m (pump of the 3 m class, 0.3 l/min spare): 8 mm nozzle 3.8 l/min, 6 mm nozzle 2.1 l/min
+ok   plug: 10 g, displaces 4.6 cm3 when closed, so it sinks by itself with 5.4 g; water presses with another 4.9 g: closing force 101 mN
+     pipe 20.00: bore 0 mm small: post into the basin 83 N, gauge 4.3 kg, tank on four posts 0 N | bore 0.2 mm small: post into the basin 193 N, gauge 9.8 kg, tank on four posts 83 N
+     pipe 19.85: bore 0 mm small: post into the basin 15 N, gauge 0.8 kg, tank on four posts 0 N | bore 0.2 mm small: post into the basin 110 N, gauge 5.6 kg, tank on four posts 15 N
+     pipe 19.70: bore 0 mm small: post into the basin 0 N, gauge 0.0 kg, tank on four posts 0 N | bore 0.2 mm small: post into the basin 34 N, gauge 1.7 kg, tank on four posts 0 N
+ok   tank on four posts of 20.0 mm with bores 0.2 mm small: 83 N
+ok   cap tongue: strain 0.54 % (limit 0.8 across layers), holds 4.4 N; a closed 3 m pump pushes 1.5 N
+ok   generator mount arm: strain 0.50 % (limit 1.2 in layer)
+ok   riser standing free: 20 N at its top bend it with 11 MPa at the foot without and 9 MPa above the 3 mm cone (design 10)
+ok   plug hook 9 mm wide: 30 N in the middle: 4.4 MPa; lip, 10 N outwards: 4.4 MPa
+     plug stem 8 x 9 mm, 10 N sideways at the ring, held at the rim: 3.1 MPa; guide pin 5 mm, 2 N at its tip: 2.0 MPa
+failed: 0
+
+=== guard_fe  [105 s]
+pruefstand, right side: guard 2.4 mm thick, 102381 tetrahedra, 539577 unknowns, 44 s
+   10 N outwards at y 20: bends 1.7 mm, tension 4 MPa (across the layers 2), in the corner itself 8
+   10 N outwards at y 50: bends 1.8 mm, tension 5 MPa (across the layers 3), in the corner itself 10
+   10 N inwards at y 50: bends 1.8 mm, tension 6 MPa (across the layers 4), in the corner itself 24
+   30 N with the flat hand inwards: bends 3.4 mm, tension 10 MPa (across the layers 5), in the corner itself 39
+pruefstand, left side: guard 2.4 mm thick, 112431 tetrahedra, 592986 unknowns, 33 s
+   10 N outwards at y 20: bends 1.7 mm, tension 4 MPa (across the layers 2), in the corner itself 8
+   10 N outwards at y 50: bends 1.9 mm, tension 5 MPa (across the layers 3), in the corner itself 9
+   10 N inwards at y 50: bends 1.9 mm, tension 5 MPa (across the layers 3), in the corner itself 22
+   30 N with the flat hand inwards: bends 3.6 mm, tension 9 MPa (across the layers 5), in the corner itself 36
+expected: 10 N at the edge bends the guard by at most 2.5 mm with at most 12 MPa. failed: 0
+
+=== strength_fe  [33 s]
+[11998 voxels of 0.8 mm, 47112 dof, 559 nodes held, 8 s]
+rear post of the generator frame, 10 N outwards at its top: moves 2.38 mm, tension 13 MPa (peak 15 at [46.0, 167.0, 72.0]), across the layers 13 MPa
+rear post of the generator frame, 10 N inwards at its top: moves 2.38 mm, tension 12 MPa (peak 13 at [49.0, 148.0, 77.0]), across the layers 12 MPa
+rear post of the generator frame, 10 N to the rear at its top: moves 0.33 mm, tension 8 MPa (peak 9 at [49.0, 139.0, 113.0]), across the layers 8 MPa
+front post of the generator frame, 10 N outwards at its top: moves 0.06 mm, tension 3 MPa (peak 6 at [49.0, 105.0, 116.0]), across the layers 3 MPa
+front post of the generator frame, 10 N inwards at its top: moves 0.06 mm, tension 3 MPa (peak 5 at [51.0, 106.0, 117.0]), across the layers 2 MPa
+front post of the generator frame, 10 N to the rear at its top: moves 0.04 mm, tension 5 MPa (peak 9 at [50.0, 105.0, 116.0]), across the layers 4 MPa
+[13536 voxels of 0.8 mm, 61260 dof, 582 nodes held, 11 s]
+post socket, tank pushed to the left, 100 N per pip: moves 0.32 mm, tension 19 MPa (peak 28 at [26.0, 33.0, 76.0]), across the layers 10 MPa
+post socket, tank pushed to the front, 100 N per pip: moves 0.17 mm, tension 29 MPa (peak 45 at [33.0, 48.0, 57.0]), across the layers 26 MPa
+post socket, tank pushed to the right, 100 N per pip: moves 0.23 mm, tension 39 MPa (peak 53 at [28.0, 32.0, 56.0]), across the layers 31 MPa
+post socket, tank pushed to the rear, 100 N per pip: moves 0.32 mm, tension 28 MPa (peak 44 at [43.0, 28.0, 57.0]), across the layers 24 MPa
+
+=== wall_fe  [30 s]
+check: strip 0.553 mm, formula 0.543 mm
+lip 0: I   0.0 mm4 | 1.4 l: bulge at the rim y0 0.01, y62 0.01, y84 0.05, y125 0.08 mm, largest anywhere 0.08 | finger 10 N at the rim: y0 1.7 mm, y125 4.5 mm
+lip 2: I  11.9 mm4 | 1.4 l: bulge at the rim y0 0.00, y62 0.01, y84 0.03, y125 0.04 mm, largest anywhere 0.06 | finger 10 N at the rim: y0 0.6 mm, y125 2.1 mm
+lip 2.4: I  18.3 mm4 | 1.4 l: bulge at the rim y0 0.00, y62 0.00, y84 0.02, y125 0.03 mm, largest anywhere 0.05 | finger 10 N at the rim: y0 0.4 mm, y125 1.7 mm
+lip 3: I  31.9 mm4 | 1.4 l: bulge at the rim y0 0.00, y62 0.00, y84 0.01, y125 0.02 mm, largest anywhere 0.05 | finger 10 N at the rim: y0 0.3 mm, y125 1.2 mm
+lip 4.4: I  85.8 mm4 | 1.4 l: bulge at the rim y0 0.00, y62 0.00, y84 0.01, y125 0.01 mm, largest anywhere 0.04 | finger 10 N at the rim: y0 0.1 mm, y125 0.5 mm
+wall 1.6 mm, splash guard 1.6 mm thick, finger 10 N at its top edge: y -25: 1.6 mm, 17 MPa at y -29 z 116, y 20: 6.3 mm, 19 MPa at y 73 z 112, y 50: 6.4 mm, 26 MPa at y 73 z 112
+wall 1.6 mm, splash guard 2.4 mm thick, finger 10 N at its top edge: y -25: 0.5 mm, 8 MPa at y -29 z 116, y 20: 2.2 mm, 9 MPa at y 27 z 80, y 50: 2.6 mm, 12 MPa at y 49 z 80
+wall 1.26 mm, splash guard 2.4 mm thick, finger 10 N at its top edge: y -25: 0.5 mm, 8 MPa at y -29 z 116, y 20: 2.5 mm, 13 MPa at y 27 z 80, y 50: 3.2 mm, 19 MPa at y 49 z 80
+wall 1.6 mm, splash guard 3.0 mm thick, finger 10 N at its top edge: y -25: 0.3 mm, 5 MPa at y -29 z 116, y 20: 1.3 mm, 9 MPa at y 27 z 80, y 50: 1.6 mm, 12 MPa at y 49 z 80
+
+=== spray  [9 s]
+left   top edge at -45:82 -30:119 -15:129 0:134 20:134 40:134 60:126 70:118 100:83 120:82 140:82 150:82 160:82
+right  top edge at -45:82 -30:119 -15:129 0:134 20:134 40:134 60:126 70:118 100:114 120:134 140:120 150:88 160:82
+front  top edge at -40:118 -16:113 0:118 40:118
+rear   top edge at -40:82 -16:82 0:82 40:82
+ml/min over the walls                                low rim   guard   +film   guard: left right front rear
+good wheel, jet 46 mm beside the axle: 50 rpm          137.0    14.8     2.5      5.0    4.2    4.5    1.2
+good wheel, jet 46 mm beside the axle: 100 rpm          27.2     4.8     3.5      2.6    1.3    0.4    0.5
+good wheel, jet 46 mm beside the axle: 150 rpm          22.7     3.7     2.5      1.6    1.0    0.6    0.5
+good wheel, jet 46 mm beside the axle: 200 rpm          25.0     0.9     0.5      0.2    0.1    0.2    0.4
+good wheel, jet 46 mm beside the axle: 250 rpm          28.3     2.9     0.9      0.9    1.1    0.1    0.9
+blades 3 mm proud, 150 rpm                              42.2     7.3     5.0      1.9    3.9    0.3    1.3
+blades 3 mm proud, 80 rpm                              598.6    13.7     9.1      5.6    7.1    0.5    0.5
+blades the wrong way round, 100 rpm                     84.5     7.0     1.9      1.6    1.3    2.7    1.4
+3 mm out of round                                       20.5     3.1     2.1      1.4    0.8    0.4    0.5
+only 4 half pipes                                       14.0     2.1     1.4      1.1    0.8    0.1    0.2
+half pipes dia 16                                       18.0     3.8     2.8      1.4    0.9    0.3    1.1
+half pipes dia 25                                       27.1     2.1     1.5      0.5    0.4    0.3    0.9
+blades 4 mm too deep                                     2.4     1.2     0.8      0.3    0.3    0.2    0.3
+6 mm nozzle, 100 rpm                                    14.4     2.7     0.9      1.2    1.0    0.1    0.4
+jet 3 mm off the middle                                 23.6     3.8     2.5      1.4    0.9    0.9    0.6
+wheel held still, mean of 20 positions                1522.4  1418.8   507.2    453.4  453.6  211.8  300.0
+mean of the turning wheels                              72.4     4.9     2.5
+wheel held still, worst of the 20 positions           2671.9  2564.4  2444.7
+
+=== variants: parameter changes, each rebuilt from the saved design  [1025 s]
+baseline {'bodies': 20, 'mass_g': 651.0977553684884, 'open_bodies_skipped': 0, 'unmeasured_bodies': 0, 'volume_mm3': 504726.942146115}
+ok   pipe 16: 20 closed bodies, 472.3 cm3, problems none
+ok   pipe 25: 20 closed bodies, 559.5 cm3, problems none
+ok   axle 3: 20 closed bodies, 504.9 cm3, problems none
+ok   axle 5: 20 closed bodies, 504.5 cm3, problems none
+ok   hose 6: 20 closed bodies, 502.0 cm3, problems none
+ok   hose 10: 20 closed bodies, 507.6 cm3, problems none
+ok   wall 1.26: 20 closed bodies, 471.8 cm3, problems none
+ok   posts 200: 20 closed bodies, 478.8 cm3, problems none
+ok   overflow 50: 20 closed bodies, 496.6 cm3, problems none
+ok   screen 135: 20 closed bodies, 523.3 cm3, problems none
+ok   fits: 20 closed bodies, 504.9 cm3, problems none
+ok   nozzles 7 and 5: 20 closed bodies, 505.0 cm3, problems none
+ok   low guard: 20 closed bodies, 492.8 cm3, problems none
+ok   riser moved: 20 closed bodies, 504.7 cm3, problems none
+ok   motor 24 x 27: 20 closed bodies, 522.4 cm3, problems none
+ok   motor 130, 20 long: 20 closed bodies, 502.1 cm3, problems none
+ok   jet at y 34: 20 closed bodies, 505.2 cm3, problems none
+ok   plug 10 thick: 20 closed bodies, 505.8 cm3, problems none
+ok   cap duct 7: 20 closed bodies, 504.3 cm3, problems none
+ok   guard 1.6 thick: 20 closed bodies, 493.1 cm3, problems none
+ok   guard 3 thick, walls 1.26: 20 closed bodies, 480.6 cm3, problems none
+ok   guard high: 20 closed bodies, 514.5 cm3, problems none
+ok   lip 2: 20 closed bodies, 510.7 cm3, problems none
+failed: 0
+
+=== step: STEP against STL (OpenCASCADE)  [47 s]
+ok   Becken: 1 solid, valid True, STEP 181.893 cm3, STL 181.880 cm3 (+0.007 %)
+ok   Speicherbecken: 1 solid, valid True, STEP 78.228 cm3, STL 78.219 cm3 (+0.012 %)
+ok   Ablassstutzen 8 mm: 1 solid, valid True, STEP 3.911 cm3, STL 3.908 cm3 (+0.063 %)
+ok   Ablassstutzen 6 mm: 1 solid, valid True, STEP 4.330 cm3, STL 4.328 cm3 (+0.058 %)
+ok   Stopfen: 1 solid, valid True, STEP 10.276 cm3, STL 10.274 cm3 (+0.020 %)
+ok   Füllstutzen: 1 solid, valid True, STEP 3.725 cm3, STL 3.723 cm3 (+0.056 %)
+ok   Generatorlager RF-300: 1 solid, valid True, STEP 9.515 cm3, STL 9.518 cm3 (-0.024 %)
+ok   Generatorlager 130: 1 solid, valid True, STEP 19.381 cm3, STL 19.384 cm3 (-0.014 %)
+ok   Generatorlager Original: 1 solid, valid True, STEP 7.744 cm3, STL 7.745 cm3 (-0.007 %)
+ok   Pfosten: 1 solid, valid True, STEP 19.787 cm3, STL 19.787 cm3 (+0.000 %)
+ok   Passprobe: 1 solid, valid True, STEP 5.723 cm3, STL 5.722 cm3 (+0.027 %)
+ok   Dichtprobe: 1 solid, valid True, STEP 8.094 cm3, STL 8.090 cm3 (+0.049 %)
+failed: 0
+
+=== printcheck of the STL files  [211 s]
+OK   Ablassstutzen 6 mm.stl: size [40.0, 19.6, 22.5], 4.33 cm3, watertight True, bodies 1, bed contact 370 mm2 | islands 0, bridges 2 (longest 1.2), cantilevers 0 (reach 0)
+OK   Ablassstutzen 8 mm.stl: size [40.0, 19.6, 22.5], 3.91 cm3, watertight True, bodies 1, bed contact 369 mm2 | islands 0, bridges 2 (longest 1.0), cantilevers 0 (reach 0)
+OK   Becken.stl: size [150.0, 226.0, 134.0], 181.88 cm3, watertight True, bodies 1, bed contact 23848 mm2 | islands 0, bridges 1 (longest 2.1), cantilevers 15 (reach 0.34)
+OK   Dichtprobe.stl: size [40.0, 40.0, 30.0], 8.09 cm3, watertight True, bodies 1, bed contact 1443 mm2 | islands 0, bridges 0 (longest 0), cantilevers 0 (reach 0)
+OK   Füllstutzen.stl: size [18.28, 27.08, 23.6], 3.72 cm3, watertight True, bodies 1, bed contact 421 mm2 | islands 0, bridges 1 (longest 0.9), cantilevers 0 (reach 0)
+OK   Generatorlager 130.stl: size [48.1, 33.4, 26.6], 19.38 cm3, watertight True, bodies 1, bed contact 535 mm2 | islands 0, bridges 0 (longest 0), cantilevers 28 (reach 0.28)
+OK   Generatorlager Original.stl: size [48.1, 33.4, 9.15], 7.74 cm3, watertight True, bodies 1, bed contact 965 mm2 | islands 0, bridges 0 (longest 0), cantilevers 1 (reach 0.28)
+OK   Generatorlager RF-300.stl: size [48.1, 33.4, 13.9], 9.52 cm3, watertight True, bodies 1, bed contact 868 mm2 | islands 0, bridges 0 (longest 0), cantilevers 0 (reach 0)
+OK   Passprobe.stl: size [77.33, 31.6, 16.4], 5.72 cm3, watertight True, bodies 1, bed contact 1906 mm2 | islands 0, bridges 0 (longest 0), cantilevers 0 (reach 0)
+OK   Pfosten.stl: size [250.0, 18.48, 18.48], 19.79 cm3, watertight True, bodies 1, bed contact 1989 mm2 | islands 0, bridges 1 (longest 6.15), cantilevers 0 (reach 0)
+OK   Speicherbecken.stl: size [106.0, 118.8, 86.1], 78.22 cm3, watertight True, bodies 1, bed contact 7948 mm2 | islands 0, bridges 8 (longest 7.2), cantilevers 5 (reach 0.3)
+OK   Stopfen.stl: size [32.0, 15.56, 118.1], 10.27 cm3, watertight True, bodies 1, bed contact 212 mm2 | islands 0, bridges 1 (longest 1.6), cantilevers 10 (reach 0.4)
+
+=== slices  [91 s]
+ok   plate 1 Zuerst - Passprobe, Dichtprobe, Zahnrad   0.65 h   18.5 g, support 0%
+ok   plate 2 Becken und Kleinteile                     5.78 h  248.3 g, support 0%
+ok   plate 3 Speicherbecken, Welle, Mutter             3.15 h  118.2 g, support 0%
+ok   plate 4 Zwanzig Naben                             2.11 h   60.4 g, support 0%
+ok   plate 5 Pfosten, nur ohne Rohr                    2.54 h   94.3 g, support 0%
+     plates 1 to 3 together 9.6 h, 385 g
+ok   Ablassstutzen 6 mm        0.31 h    4.6 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=3
+ok   Ablassstutzen 8 mm        0.31 h    4.3 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=3
+ok   Antriebswelle             1.07 h   19.4 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=8, wall_generator=arachne
+ok   Becken                    4.39 h  210.8 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=3
+ok   Dichtprobe                0.36 h   10.0 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=3
+ok   Füllstutzen               0.30 h    4.3 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=3
+ok   Generatorlager 130        0.57 h   14.7 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=3
+ok   Generatorlager Original   0.35 h    7.2 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=3
+ok   Generatorlager RF-300     0.42 h    8.8 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=3
+ok   Nabe                      0.30 h    3.3 g, support 0% | brim_type=outer_only, brim_width=3, brim_object_gap=0
+ok   Passprobe                 0.33 h    7.1 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=3
+ok   Pfosten                   0.73 h   23.8 g, support 0% | nothing changed
+ok   Spannmutter               0.38 h    6.8 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=4, wall_generator=arachne
+ok   Speicherbecken            2.11 h   92.6 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=4, wall_generator=arachne
+ok   Stopfen                   0.85 h   10.2 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=4, brim_type=outer_only, brim_width=5, brim_object_gap=0
+ok   Zahnrad Generator         0.25 h    2.1 g, support 0% | bottom_shell_layers=8, inner_wall_speed=200, internal_solid_infill_speed=200, wall_loops=8, wall_generator=arachne
+failed: 0
+
+=== walls as sliced: open area between the lines at the joint of wall and floor, and in the splash guard
+Becken in plate_2 (object 20, turned 90 deg, fit 0.00 mm): open area in the band along the wall, mm2 per layer: 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0 12:0 13:0 14:0 15:0 | sum 0
+Speicherbecken in plate_3 (object 48, turned 0 deg, fit 0.00 mm): open area in the band along the wall, mm2 per layer: 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0 12:0 13:0 14:0 15:0 16:0 17:0 | sum 0
+Dichtprobe in plate_1 (object 8, turned 0 deg, fit 0.00 mm): open area in the band along the wall, mm2 per layer: 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0 12:0 13:0 14:0 15:0 | sum 0
+Becken in plate_2 (object 20, turned 90 deg, fit 0.00 mm), region -60,60,-120,12,82,134: 260 layers, 0.05 % of the section open, 14 layers with more than 0.5 mm2 open; largest gaps (mm2, z, x, y): (4.8, 82.9, 50.6, 10.8), (4.8, 82.9, -50.7, 10.8), (4.8, 82.1, 50.6, 10.8), (4.8, 82.1, -50.7, 10.8), (4.2, 83.1, 50.6, 10.9)
+
+failed: none

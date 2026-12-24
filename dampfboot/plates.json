@@ -1,0 +1,87 @@
+{
+ "title": "Dampfboot",
+ "color": "#FFFFFF",
+ "change": {
+  "z": 21.8,
+  "color": "#F2561D"
+ },
+ "parts": {
+  "boot": {
+   "design": "Dampfboot.sc",
+   "body": "Boot",
+   "stl": "stl/Boot.stl",
+   "name": "Boot",
+   "color": "#f3f0e6",
+   "lay": false,
+   "settings": {
+    "outer_wall_line_width": "0.62",
+    "inner_wall_line_width": "0.62",
+    "wall_generator": "arachne",
+    "wall_loops": "3",
+    "seam_position": "random",
+    "top_shell_thickness": "0",
+    "sparse_infill_pattern": "lightning",
+    "sparse_infill_density": "10%",
+    "bottom_shell_layers": "5",
+    "top_shell_layers": "4",
+    "bridge_speed": "100"
+   }
+  },
+  "jig": {
+   "design": "Dampfboot.sc",
+   "body": "Biegehilfe",
+   "stl": "stl/Biegehilfe.stl",
+   "name": "Biegehilfe",
+   "color": "#e39a33",
+   "settings": {
+    "outer_wall_line_width": "0.62",
+    "inner_wall_line_width": "0.62",
+    "wall_generator": "arachne",
+    "wall_loops": "3",
+    "seam_position": "random",
+    "top_shell_thickness": "0",
+    "sparse_infill_pattern": "grid",
+    "sparse_infill_density": "6%",
+    "bottom_shell_layers": "5",
+    "top_shell_layers": "4",
+    "bridge_speed": "100"
+   }
+  }
+ },
+ "plates": [
+  {
+   "name": "1 Probe - ein Boot, eine Biegehilfe - weiß, ab 21,8 mm Farbe",
+   "at": [
+    [
+     "boot",
+     0,
+     178,
+     135
+    ],
+    [
+     "jig",
+     90,
+     82,
+     142
+    ]
+   ]
+  },
+  {
+   "name": "2 Zwei Boote - weiß, ab 21,8 mm Farbe",
+   "at": [
+    [
+     "boot",
+     0,
+     81,
+     135
+    ],
+    [
+     "boot",
+     180,
+     175,
+     135
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+### 8 mm nozzle, 3.0 l/min: ideal wheel stands still at 4.9 mNm, best 41 mW at 190 rpm
+  weak wheel, 45 % of the model
+    RF-300 (RF-300CA-11440)          rod friction 0.32 mNm: 180 rpm 0.61 V open,  20 mA shorted | rod friction 0.45 mNm: 156 rpm 0.53 V open,  18 mA shorted | rod friction 0.65 mNm: 125 rpm 0.42 V open,  15 mA shorted
+    RF-300 (RF-300CA-09550)          rod friction 0.32 mNm: 206 rpm 0.88 V open,  17 mA shorted | rod friction 0.45 mNm: 179 rpm 0.76 V open,  16 mA shorted | rod friction 0.65 mNm: 144 rpm 0.61 V open,  13 mA shorted
+    130 (FA-130RA-14150)             rod friction 0.32 mNm:  63 rpm 0.08 V open,  13 mA shorted | rod friction 0.45 mNm:  49 rpm 0.06 V open,  10 mA shorted | rod friction 0.65 mNm:  22 rpm 0.03 V open,   4 mA shorted
+    130 (FA-130RA-18100)             rod friction 0.32 mNm:  74 rpm 0.07 V open,  20 mA shorted | rod friction 0.45 mNm:  59 rpm 0.06 V open,  16 mA shorted | rod friction 0.65 mNm:  36 rpm 0.03 V open,   9 mA shorted
+    130 long life (FF-130SH-11340)   rod friction 0.32 mNm:  63 rpm 0.31 V open,   7 mA shorted | rod friction 0.45 mNm:  49 rpm 0.24 V open,   5 mA shorted | rod friction 0.65 mNm:  22 rpm 0.11 V open, stands still shorted
+  good wheel, 75 % of the model
+    RF-300 (RF-300CA-11440)          rod friction 0.32 mNm: 261 rpm 0.88 V open,  33 mA shorted | rod friction 0.45 mNm: 244 rpm 0.83 V open,  32 mA shorted | rod friction 0.65 mNm: 219 rpm 0.74 V open,  29 mA shorted
+    RF-300 (RF-300CA-09550)          rod friction 0.32 mNm: 277 rpm 1.18 V open,  27 mA shorted | rod friction 0.45 mNm: 260 rpm 1.11 V open,  26 mA shorted | rod friction 0.65 mNm: 235 rpm 1.00 V open,  24 mA shorted
+    130 (FA-130RA-14150)             rod friction 0.32 mNm: 159 rpm 0.21 V open,  35 mA shorted | rod friction 0.45 mNm: 146 rpm 0.19 V open,  33 mA shorted | rod friction 0.65 mNm: 128 rpm 0.17 V open,  29 mA shorted
+    130 (FA-130RA-18100)             rod friction 0.32 mNm: 169 rpm 0.16 V open,  48 mA shorted | rod friction 0.45 mNm: 155 rpm 0.15 V open,  45 mA shorted | rod friction 0.65 mNm: 136 rpm 0.13 V open,  40 mA shorted
+    130 long life (FF-130SH-11340)   rod friction 0.32 mNm: 159 rpm 0.77 V open,  23 mA shorted | rod friction 0.45 mNm: 146 rpm 0.71 V open,  21 mA shorted | rod friction 0.65 mNm: 128 rpm 0.62 V open,  19 mA shorted
+### 6 mm nozzle, 1.7 l/min: ideal wheel stands still at 3.2 mNm, best 23 mW at 180 rpm
+  weak wheel, 45 % of the model
+    RF-300 (RF-300CA-11440)          rod friction 0.32 mNm:  85 rpm 0.29 V open,   9 mA shorted | rod friction 0.45 mNm:  63 rpm 0.21 V open,   7 mA shorted | rod friction 0.65 mNm:  34 rpm 0.12 V open,   3 mA shorted
+    RF-300 (RF-300CA-09550)          rod friction 0.32 mNm: 108 rpm 0.46 V open,   9 mA shorted | rod friction 0.45 mNm:  84 rpm 0.36 V open,   7 mA shorted | rod friction 0.65 mNm:  52 rpm 0.22 V open,   5 mA shorted
+    130 (FA-130RA-14150)             rod friction 0.32 mNm: stands still | rod friction 0.45 mNm: stands still | rod friction 0.65 mNm: stands still
+    130 (FA-130RA-18100)             rod friction 0.32 mNm: stands still | rod friction 0.45 mNm: stands still | rod friction 0.65 mNm: stands still
+    130 long life (FF-130SH-11340)   rod friction 0.32 mNm: stands still | rod friction 0.45 mNm: stands still | rod friction 0.65 mNm: stands still
+  good wheel, 75 % of the model
+    RF-300 (RF-300CA-11440)          rod friction 0.32 mNm: 171 rpm 0.58 V open,  20 mA shorted | rod friction 0.45 mNm: 149 rpm 0.50 V open,  18 mA shorted | rod friction 0.65 mNm: 121 rpm 0.41 V open,  16 mA shorted
+    RF-300 (RF-300CA-09550)          rod friction 0.32 mNm: 196 rpm 0.83 V open,  17 mA shorted | rod friction 0.45 mNm: 170 rpm 0.72 V open,  16 mA shorted | rod friction 0.65 mNm: 138 rpm 0.59 V open,  14 mA shorted
+    130 (FA-130RA-14150)             rod friction 0.32 mNm:  66 rpm 0.09 V open,  15 mA shorted | rod friction 0.45 mNm:  54 rpm 0.07 V open,  12 mA shorted | rod friction 0.65 mNm:  37 rpm 0.05 V open,   8 mA shorted
+    130 (FA-130RA-18100)             rod friction 0.32 mNm:  75 rpm 0.07 V open,  21 mA shorted | rod friction 0.45 mNm:  62 rpm 0.06 V open,  18 mA shorted | rod friction 0.65 mNm:  45 rpm 0.04 V open,  13 mA shorted
+    130 long life (FF-130SH-11340)   rod friction 0.32 mNm:  66 rpm 0.32 V open,   9 mA shorted | rod friction 0.45 mNm:  54 rpm 0.26 V open,   7 mA shorted | rod friction 0.65 mNm:  37 rpm 0.18 V open,   5 mA shorted

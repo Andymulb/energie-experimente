@@ -1,0 +1,15 @@
+{
+  "Versuch - Schritte": {
+    "columns": 4, "picture": [520, 1000], "step": [540, 1200], "pad": 10, "edge": 0, "title": 34, "text": 28,
+    "steps": [
+      {"de": ["SCHWER nach oben", "Senkrecht über eine Schüssel halten. Blaues Wasser bis über die obere Linie füllen."],
+       "en": ["Hard way: SCHWER up", "Hold it upright over a bowl. Fill in blue water until it stands above the upper line."]},
+      {"de": ["Zeit messen", "Uhr starten, wenn das Wasser an der Linie ist. Uhr stoppen, wenn der Becher leer ist."],
+       "en": ["Take the time", "Start the watch when the water is at the line. Stop it when the cup is empty."]},
+      {"de": ["LEICHT nach oben", "Umdrehen und noch einmal messen. Jetzt läuft das Wasser fast geradeaus."],
+       "en": ["Easy way: LEICHT up", "Turn it round and measure again. Now the water runs almost straight."]},
+      {"de": ["Leeren", "Mit klarem Wasser spülen und kräftig ausschütteln. Aufrecht trocknen lassen, LEICHT oben."],
+       "en": ["Empty it", "Rinse with clear water and shake it hard. Let it dry upright, LEICHT on top."]}
+    ]
+  }
+}
