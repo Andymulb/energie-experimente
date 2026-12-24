@@ -6,7 +6,7 @@ A channel without moving parts that lets water through faster one way than the o
 
 ![Window side with blue water, back, and the test strip](img/overview.png)
 
-**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/tesla-valve-kit.zip)** (print project, STL, STEP, sheets) | [Sheet for the table](Tesla%20valve%20experiment.pdf) (PDF, one page) | [Blatt für den Tisch](Versuch%20Teslaventil.pdf) (PDF, German) | [Film about it](../animations/tesla-valve/README.md)
+**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/tesla-valve-kit.zip)** (print project, STL, STEP, sheets) | [Guide](teslaventil-guide-en.pdf) (PDF, one page) | [Anleitung](teslaventil-anleitung.pdf) (PDF, German) | [Film about it](../animations/tesla-valve/README.md)
 
 | | |
 |---|---|
@@ -141,7 +141,7 @@ You need [SolidCraft](https://github.com/tangency-labs/solidcraft), a free CAD p
 Keep heights at multiples of 0.2 mm, the layer height. Save the design and run `uv run tools/update.py teslaventil` in the main folder. It exports both parts and builds the print project again, with the settings from `plates.json`.
 
 - `uv run checks/run_all.py` repeats all checks (about 20 minutes). `checks/results.txt` holds the values of the files in this folder.
-- `uv run checks/pictures.py` draws the pictures. The words under the four steps are in `checks/captions.json`, `uv run tools/captions.py teslaventil` in the main folder writes them. `uv run checks/sheet.py` makes the two PDF sheets.
+- `uv run checks/pictures.py` draws the pictures. The words under the four steps are in `checks/captions.json`, `uv run tools/captions.py teslaventil` in the main folder writes them. `uv run docs/sheets/make_sheets.py` in the main folder makes the PDF sheets.
 - `python3 build.py` builds everything again from scratch with the default values and overwrites `Teslaventil.sc`. The engraved words stand in this file too.
 
 Without SolidCraft you can start from the files in `step/`. They have no parameters.

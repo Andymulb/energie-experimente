@@ -1,0 +1,101 @@
+# /// script
+# requires-python = ">=3.11"
+# dependencies = ["pillow==11.3.0", "segno==1.6.6"]
+# ///
+"""Makes the A4 instruction sheets (PDF) for the four kits.
+
+usage: uv run docs/sheets/make_sheets.py [--films <folder with the films without text>] [--pictures-only]
+
+Needs: typst (0.13 or newer) and pdfinfo (poppler), with --films also ffmpeg. The words are in the .typ files, the common design is in common.typ.
+Every sheet is written into the folder of its kit.
+--films   folder with <film>.textless.mp4 from the release. Without it the pictures already in img/ are used again.
+"""
+import argparse
+import pathlib
+import subprocess
+
+import segno
+from PIL import Image
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT, IMG = HERE.parents[1], HERE / "img"
+SITE = "https://www.energie-tacherting.de/experimente/"
+SHEETS = [  # source, language, result, pages
+    ("teslaventil", "de", "teslaventil-anleitung.pdf", 1),
+    ("archimedische-schraube", "de", "archimedische-schraube-anleitung.pdf", 1),
+    ("wasserrad", "de", "wasserrad-anleitung.pdf", 1),
+    ("dampfboot", "de", "dampfboot-anleitung.pdf", 2),
+    ("teslaventil", "en", "teslaventil-guide-en.pdf", 1),
+    ("dampfboot", "en", "dampfboot-guide-en.pdf", 2),
+]
+# name: (film, second, box in the 1920 x 1080 frame)
+FRAMES = {
+    "tesla-hero": ("tesla-valve", 77, (395, 55, 1565, 879)),
+    "tesla-easy": ("tesla-valve", 22, (590, 40, 1170, 1040)),
+    "tesla-hard": ("tesla-valve", 38, (590, 40, 1170, 1040)),
+    "screw-hero": ("screw-pump", 1, (260, 20, 1700, 1034)),
+    "screw-run": ("screw-pump", 8, (300, 100, 1800, 1080)),
+    "screw-cut": ("screw-pump", 24, (320, 20, 1440, 930)),
+    "wheel-hero": ("water-wheel", 3, (820, 90, 1700, 1000)),
+    "wheel-start": ("water-wheel", 3, (985, 130, 1695, 1025)),
+}
+# name: (file in the kits folder, box)
+STEPS = "dampfboot/img/Schritte.png"
+CROPS = {
+    **{f"screw-{i+1}": ("archimedische-schraube/img/assembly.png", (x, 55, x + 660, 825)) for i, x in enumerate((135, 1035, 1935))},
+    **{f"tesla-{i+1}": ("teslaventil/img/Versuch - Schritte.png", (540 * i + 130, 5, 540 * i + 390, 995)) for i in range(4)},
+    "wheel-gauge": ("wasserkraftwerk/pruefstand/img/Passprobe.png", (25, 110, 505, 430)),
+    "wheel-tower": ("wasserkraftwerk/pruefstand/img/section.png", (1235, 150, 1760, 915)),
+    "wheel-tank": ("wasserkraftwerk/gesamt/img/overview.png", (1040, 1080, 1680, 1887)),
+    "wheel-gears": ("wasserkraftwerk/gesamt/img/overview.png", (215, 1060, 795, 1790)),
+    "wheel-child": ("wasserkraftwerk/wasserrad/img/overview.png", (1155, 1325, 2150, 2160)),
+    "boat-hero": ("dampfboot/img/hero.png", (120, 110, 1420, 1000)),
+    **{f"boat-{i+1}": (STEPS, (800 * (i % 3) + 8, 782 * (i // 3) + 2, 800 * (i % 3) + 792, 782 * (i // 3) + 556)) for i in range(6)},
+    **{f"bend-{i+1}-{l}": (f"dampfboot/img/Biegehilfe - Schritte{'' if l == 'de' else '.en'}.png",
+                          (1000 * (i % 2) + 4, 826 * (i // 2) + 20, 1000 * (i % 2) + 996, 826 * (i // 2) + 530)) for i in range(6) for l in ("de", "en")},
+}
+
+
+def save(im, name, width=1100):
+    im = im.convert("RGB")
+    im.thumbnail((width, 2000), Image.LANCZOS)
+    im.save(IMG / f"{name}.jpg", quality=88, optimize=True)
+
+
+def pictures(films):
+    IMG.mkdir(parents=True, exist_ok=True)
+    for name, (film, second, box) in FRAMES.items():
+        tmp = IMG / "frame.png"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(second), "-i", films / f"{film}.textless.mp4", "-frames:v", "1", tmp], check=True)
+        with Image.open(tmp) as im:
+            save(im.crop(box), name)
+        tmp.unlink()
+    for name, (file, box) in CROPS.items():
+        with Image.open(ROOT / file) as im:
+            save(im.crop(box), name)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--films", type=pathlib.Path)
+    p.add_argument("--pictures-only", action="store_true")
+    a = p.parse_args()
+    if a.films:
+        pictures(a.films)
+    for kit in ("teslaventil", "archimedische-schraube", "wasserrad", "dampfboot"):
+        segno.make(f"{SITE}{kit}/", error="m", micro=False).save(IMG / f"qr-{kit}.svg", border=2, dark="#003324", light="#ffffff")
+    if a.pictures_only:
+        return
+    for source, lang, result, pages in SHEETS:
+        out = ROOT / ("wasserkraftwerk" if source == "wasserrad" else source) / result
+        subprocess.run(["typst", "compile", "--root", HERE, "--ignore-system-fonts", "--font-path", ROOT / "animations/lib/font", "--creation-timestamp", "1798070400",
+                        "--input", f"lang={lang}", "--pdf-standard", "ua-1", HERE / f"{source}.typ", out], check=True)
+        n = subprocess.run(["pdfinfo", out], check=True, capture_output=True, text=True).stdout
+        n = int(next(l.split()[1] for l in n.splitlines() if l.startswith("Pages:")))
+        print(f"{result}: {n} page(s), {out.stat().st_size / 1e6:.2f} MB")
+        if n != pages:
+            raise SystemExit(f"{result} should have {pages} page(s)")
+
+
+if __name__ == "__main__":
+    main()

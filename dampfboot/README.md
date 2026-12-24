@@ -6,18 +6,18 @@ A small boat with a steam engine that has no moving parts. A tea light heats a c
 
 ![The boat](img/hero.png)
 
-**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat-kit.zip)** (print project, STL, STEP, sheets) | [Guide for helpers](Guide%20for%20helpers.pdf) (PDF, two pages) | [Anleitung für Helfer](Anleitung%20f%C3%BCr%20Helfer.pdf) (PDF, German) | [Film about it](../animations/steam-boat/README.md)
+**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat-kit.zip)** (print project, STL, STEP, sheets) | [Guide](dampfboot-guide-en.pdf) (PDF, two pages) | [Anleitung](dampfboot-anleitung.pdf) (PDF, German) | [Film about it](../animations/steam-boat/README.md)
 
 ## Safety first: open flame
 
 **This kit burns a candle in a plastic boat. Read these rules before you print it.**
 
 1. **Adults light it and stay beside it** as long as a light burns.
-2. **Only on the water and only in the shade.** Never on a table. The water cools the floor of the boat, and the sun would heat the plastic.
-3. **A fresh tea light for every run, at most 30 minutes.**
+2. **Only outdoors, on the water, in the shade and without wind.** Never on a table. Use a basin in which you can always reach the boat, not a pond or a lake. The water cools the floor of the boat, and the sun would heat the plastic.
+3. **A fresh tea light for every run. Blow it out after 30 minutes at the latest.**
 4. **The cup must never burn nearly empty.** The felt pad under it holds back the heat. When little wax is left, all of it can catch fire at once and burn like a torch.
 5. **When the boat stops puttering, blow the light out after two minutes at the latest.** The coil is then dry and gets much hotter.
-6. **Then wait five minutes** before you touch the tube or lift the boat out. Coil, tube and cup are hot. Pull the boat only by its string.
+6. **Wait five minutes every time you blow out the light** before you touch the tube or lift the boat out. Coil, tube and cup are hot. Pull the boat only by its string.
 7. **Burning wax: never use water.** Cover it with a fire blanket. It lies ready at the basin before the first light is lit.
 8. **Both ends of the tube stay open.** Never close, squeeze or kink the tube, or pressure builds up. Before lighting, check with the syringe that water runs through.
 9. No water in the cockpit. If some slops in, blow the light out, let it cool down and empty the boat. Throw away felt pads that are wet or waxy.
@@ -137,7 +137,7 @@ You need [SolidCraft](https://github.com/tangency-labs/solidcraft), a free CAD p
 - `uv run checks/run_all.py` repeats the checks. Do this after every change near the flame.
 - `build.py` draws everything from scratch with the default values.
 - `python3 project.py --pause Dampfboot-Pause.3mf` in this folder builds the project with the pause again.
-- The words under the step pictures are in `checks/captions.json`. `uv run tools/captions.py dampfboot` in the main folder writes them into the pictures, `uv run checks/helper_sheet.py` makes the two PDF sheets.
+- The words under the step pictures are in `checks/captions.json`. `uv run tools/captions.py dampfboot` in the main folder writes them into the pictures. `uv run docs/sheets/make_sheets.py` in the main folder makes the PDF sheets.
 
 Without SolidCraft you can start from the files in `step/`. They have no parameters.
 

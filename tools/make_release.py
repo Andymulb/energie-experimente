@@ -17,7 +17,6 @@ import zipfile
 import check_public
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-GERMAN_SHEETS = ("Anleitung", "Versuch")
 WEB = "https://www.energie-tacherting.de"
 SOURCE = "https://github.com/Andymulb/energie-experimente"
 ENGLISH = {"Schraube": "pump screw with crank", "Becken": "basin", "Boot": "hull of the boat", "Biegehilfe": "bending jig for the brass tube", "Fensterprobe": "test strip, print this first", "Teslaventil": "the valve",
@@ -35,19 +34,19 @@ KITS = {
         safety=["Nobody reaches into the basin while the screw turns.", *WATER], sicherheit=["Niemand greift ins Becken, solange sich die Schraube dreht.", *WASSER]),
     "hydropower-kit": dict(folder="wasserkraftwerk", title="Hydropower bench", german="Wasserkraftwerk", what="A test bench for water wheels that children build themselves. Pump, pipes, rod and motor are bought parts.",
         first="Plate 1 shows whether pipes and motor fit and whether your printer makes tight walls. Then follow the README of the kit.",
-        safety=["Use a 12 V battery pack, a power bank with a 12 V socket, or a 12 V DC adapter marked SELV. Never connect mains voltage.", "Keep the power supply at least 2 m away from the water, never on or under the table.",
+        safety=["Use only a 12 V battery pack or a power bank with a 12 V socket. No plug-in power supply. Never connect or measure anything at a wall socket.", "Keep the battery at least 2 m away from the water, never on or under the table.",
                 "Close the plug before you touch the wheel. Never hold a wheel in the jet.", "Nozzles, plug and cap are small enough to swallow. Not for children under three.", *WATER],
-        sicherheit=["Nur ein 12-V-Akkupack, eine Powerbank mit 12-V-Buchse oder ein 12-V-Gleichstromnetzteil mit dem Zeichen SELV verwenden. Nie Netzspannung anschließen.", "Die Stromquelle steht mindestens 2 m vom Wasser entfernt, nie auf oder unter dem Tisch.",
+        sicherheit=["Nur ein 12-V-Akkupack oder eine Powerbank mit 12-V-Buchse verwenden. Kein Netzteil. Nie etwas an der Steckdose anschließen oder messen.", "Der Akku steht mindestens 2 m vom Wasser entfernt, nie auf oder unter dem Tisch.",
                     "Erst den Stopfen schließen, dann das Rad anfassen. Nie ein Rad im Strahl festhalten.", "Düsen, Stopfen und Kappe sind so klein, dass Kinder sie verschlucken können. Nicht für Kinder unter drei Jahren.", *WASSER]),
     "steam-boat-kit": dict(folder="dampfboot", title="Steam boat", german="Dampfboot", what="A small boat with a steam engine. A tea light heats a coil of brass tube. OPEN FLAME: read the safety rules first.",
         first="Plate 1 holds one boat and the bending jig. Build and test one boat with adults only before you print more.",
-        safety=["Only adults light it. An adult stays beside it as long as a light burns.", "Light it only on the water and only in the shade. Never on a table.", "A fresh tea light for every run, at most 30 minutes.", "Both ends of the tube stay open. Never close, squeeze or kink the tube. Before lighting, check with the syringe that water runs through.",
+        safety=["Only adults light it. An adult stays beside it as long as a light burns.", "Light it only outdoors, on the water, in the shade and without wind. Never on a table. Use a basin in which you can always reach the boat, not a pond or a lake.", "A fresh tea light for every run. Blow it out after 30 minutes at the latest.", "Both ends of the tube stay open. Never close, squeeze or kink the tube. Before lighting, check with the syringe that water runs through.",
                 "The felt pad under the cup holds back heat. When the wax is nearly used up, all of it can catch fire at once. So never let the cup burn nearly empty.",
-                "When the boat stops puttering, blow the light out within two minutes.", "Coil, tube and cup are hot. Wait five minutes before you touch the tube or lift the boat out.",
+                "When the boat stops puttering, blow the light out within two minutes.", "Coil, tube and cup are hot. Wait five minutes every time you blow out the light before you touch the tube or lift the boat out.",
                 "Burning wax: never use water. Cover it with a fire blanket. It lies ready at the basin before the first light is lit."],
-        sicherheit=["Nur Erwachsene zünden an. Ein Erwachsener bleibt daneben, solange ein Licht brennt.", "Nur auf dem Wasser und nur im Schatten anzünden. Nie auf dem Tisch.", "Für jede Fahrt ein neues Teelicht, höchstens 30 Minuten.", "Beide Rohrenden bleiben offen. Das Rohr nie verschließen, quetschen oder knicken. Vor dem Anzünden mit der Spritze prüfen, ob Wasser durchläuft.",
+        sicherheit=["Nur Erwachsene zünden an. Ein Erwachsener bleibt daneben, solange ein Licht brennt.", "Nur draußen, auf dem Wasser, im Schatten und bei Windstille anzünden. Nie auf dem Tisch. Ein Becken nehmen, in dem man das Boot immer erreicht, keinen Teich oder See.", "Für jede Fahrt ein neues Teelicht. Spätestens nach 30 Minuten auspusten.", "Beide Rohrenden bleiben offen. Das Rohr nie verschließen, quetschen oder knicken. Vor dem Anzünden mit der Spritze prüfen, ob Wasser durchläuft.",
                     "Der Filz unter dem Becher hält die Wärme zurück. Ist das Wachs fast verbraucht, kann es auf einmal brennen. Den Becher darum nie fast leer brennen lassen.",
-                    "Tuckert das Boot nicht mehr, das Licht spätestens nach zwei Minuten auspusten.", "Spule, Rohr und Becher sind heiß. Fünf Minuten warten, erst dann das Rohr anfassen oder das Boot herausnehmen.",
+                    "Tuckert das Boot nicht mehr, das Licht spätestens nach zwei Minuten auspusten.", "Spule, Rohr und Becher sind heiß. Nach jedem Auspusten fünf Minuten warten, erst dann das Rohr anfassen oder das Boot herausnehmen.",
                     "Brennendes Wachs: nie Wasser nehmen. Mit einer Löschdecke abdecken. Sie liegt schon vor dem ersten Anzünden am Becken bereit."]),
     "tesla-valve-kit": dict(folder="teslaventil", title="Tesla valve", german="Teslaventil", what="A channel without moving parts that lets water through faster one way than the other. For clear PETG on a smooth PEI plate.",
         prepare=["Dry the PETG for 8 hours at 65 °C and print it straight from the dry box. Moist PETG gives bubbles and leaks.", "Use a smooth PEI plate and select 'Smooth PEI Plate / High Temp Plate' in Bambu Studio. Never use a plate made only for PLA.",
@@ -108,7 +107,7 @@ FILES
 - {names['project']}: print project for Bambu Studio
 {f"- {names['pause']}: the same with a pause instead of a second filament{chr(10)}" if "pause" in names else ""}- stl/: parts for any slicer
 - step/: the same parts for any CAD program
-{''.join(f"- {n}: sheet for the table, in {'German' if n.startswith(GERMAN_SHEETS) else 'English'}{chr(10)}" for n in names['sheets'])}- LICENSE.txt: the full licence
+{''.join(f"- {n}: sheet for the table, in {'German' if '-anleitung' in n else 'English'}{chr(10)}" for n in names['sheets'])}- LICENSE.txt: the full licence
 
 LICENCE
 Creative Commons Attribution 4.0 International (CC BY 4.0). You may print, change, share and sell it if you name the source:

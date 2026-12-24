@@ -3,7 +3,7 @@
 usage: python3 build.py [output folder] [--no-export]        (standard library only; default folder: next to this script)
 writes Teslaventil.sc (Teslaventil, Fensterprobe and two reference bodies, water and paper) and stl/ and step/ of both parts.
 Every size is a parameter of the design; the table below holds names, values and ranges. Pictures and the sheet come from checks/pictures.py and
-checks/sheet.py, the print project from ../tools/update.py.
+../docs/sheets/make_sheets.py, the print project from ../tools/update.py.
 
 How it lies: the window is the plate side, z = 0. The channel lies above it and the roof is on the back, z up. Whoever looks at the window looks along +z and
 sees x mirrored, so every word is drawn on a plane whose x runs to the left (WINDOW below). LEICHT is the end at +y, SCHWER the end at -y."""

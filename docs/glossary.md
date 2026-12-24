@@ -76,8 +76,7 @@ Part, file and folder names are German, because the designs, the print projects 
 
 | German | English |
 |---|---|
-| Anleitung für Helfer | guide for helpers, in English in `Guide for helpers.pdf` |
-| Versuch Teslaventil | experiment sheet, in English in `Tesla valve experiment.pdf` |
+| Anleitung | guide, for the boat and the valve also in English (`...-guide-en.pdf`) |
 | Schritte | steps |
 
 ## On the helper and experiment sheets

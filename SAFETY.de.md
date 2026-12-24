@@ -9,12 +9,12 @@ Die Bausätze sind Lehrmodelle für Kinder zusammen mit Erwachsenen. Sie sind ke
 **Das Boot trägt eine offene Flamme. Heißes Wachs kann brennen.**
 
 1. Nur Erwachsene zünden an. Ein Erwachsener bleibt daneben, solange das Licht brennt.
-2. Nur auf dem Wasser und nur im Schatten anzünden. Nie auf dem Tisch, nie in der Sonne.
+2. Nur draußen, nur auf dem Wasser, im Schatten und bei Windstille anzünden. Nie auf dem Tisch, nie in der Sonne. Ein Becken nehmen, in dem man das Boot immer erreicht, keinen Teich oder See.
 3. Vor dem Anzünden eine Löschdecke am Becken bereitlegen.
-4. Für jede Fahrt ein neues Teelicht nehmen. Eine Fahrt dauert höchstens 30 Minuten.
+4. Für jede Fahrt ein neues Teelicht nehmen. Das Licht spätestens nach 30 Minuten auspusten.
 5. Der Becher darf nie fast leer brennen. Er steht auf einem Filz, der die Wärme im Becher hält. Ist nur noch wenig Wachs da, kann alles auf einmal brennen.
 6. Tuckert das Boot nicht mehr, das Licht spätestens nach zwei Minuten auspusten.
-7. Spule, Rohr und Becher sind heiß. Nach dem Auspusten fünf Minuten warten. Erst dann das Rohr anfassen oder das Boot herausnehmen. Das Boot nur an der Schnur ziehen.
+7. Spule, Rohr und Becher sind heiß. Nach jedem Auspusten fünf Minuten warten. Erst dann das Rohr anfassen oder das Boot herausnehmen. Das Boot nur an der Schnur ziehen.
 8. **Brennendes Wachs: nie Wasser nehmen.** Ein Erwachsener legt die Löschdecke darüber. Geht das Feuer nicht aus, alle wegbringen und die Feuerwehr rufen, Notruf 112.
 
 Außerdem:
@@ -28,8 +28,8 @@ Außerdem:
 
 ## Wasserkraftwerk
 
-- Nur ein 12-V-Akkupack, eine Powerbank mit 12-V-Buchse oder ein 12-V-Gleichstromnetzteil mit dem Zeichen SELV verwenden. Nie Netzspannung anschließen.
-- Stromquelle und Schalter sind mindestens 2 m vom Prüfstand entfernt, nie auf dem Tisch und nie auf dem Boden darunter.
+- Nur ein 12-V-Akkupack oder eine Powerbank mit 12-V-Buchse verwenden. Kein Netzteil. Nie etwas an der Steckdose anschließen oder messen.
+- Akku und Schalter sind mindestens 2 m vom Prüfstand entfernt, nie auf dem Tisch und nie auf dem Boden darunter.
 - Das Kabel in einem Bogen hängen lassen, der tiefer liegt als der Stecker. So tropft Wasser vorher ab.
 - Erst den Stopfen schließen, dann das Rad anfassen. Nie ein Rad im Strahl festhalten.
 - Beide vorderen Füße am Tisch festklemmen. Niemand stützt sich auf den Turm.

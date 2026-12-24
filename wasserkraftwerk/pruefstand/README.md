@@ -75,7 +75,7 @@ The [shopping list](../README.md#shopping-list) is on the front page of the kit.
 
 ## Power
 
-- **Power:** use the 12 V battery pack or the power bank with the 12 V socket. A plug-in supply is only allowed if it is a 12 V DC adapter marked SELV (safety extra-low voltage). An ordinary power bank gives 5 V, that is not enough. A USB-C power bank must list 12 V and needs a 12 V trigger cable, otherwise it stays at 5 V.
+- **Power:** use the 12 V battery pack or the power bank with the 12 V socket. No plug-in power supply. An ordinary power bank gives 5 V, that is not enough. A USB-C power bank must list 12 V and needs a 12 V trigger cable, otherwise it stays at 5 V.
 - **Place:** at least 2 m away from the bench, never on the table and never on the floor below it. The switch stays there too, at the dry end of the cable.
 - **Cable:** let it hang in a loop that is lower than its plug. Water that creeps along the cable then drips off.
 

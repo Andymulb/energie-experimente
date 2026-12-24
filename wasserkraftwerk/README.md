@@ -6,7 +6,7 @@ Children build water wheels from two old CDs and pieces of plastic pipe. The ben
 
 ![The complete bench](gesamt/img/overview.png)
 
-**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/hydropower-kit.zip)** (print project, STL, STEP) | [Film about it](../animations/water-wheel/README.md)
+**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/hydropower-kit.zip)** (print project, STL, STEP, sheet) | [Anleitung](wasserrad-anleitung.pdf) (PDF, German) | [Film about it](../animations/water-wheel/README.md)
 
 | | |
 |---|---|
@@ -36,8 +36,8 @@ Numbers are calculated. Print plate 1 first (40 minutes). It shows whether pipes
 
 ## Safety
 
-- **Only low voltage.** Use a 12 V battery pack or a power bank with a 12 V socket. A plug-in supply is only allowed if it is a 12 V DC adapter marked SELV (safety extra-low voltage). Never connect anything else to the mains.
-- **Keep the power supply dry:** at least 2 m away from the bench, never on the table and never on the floor below it. The cable hangs in a loop that is lower than its plug.
+- **Only battery power.** Use a 12 V battery pack or a power bank with a 12 V socket, no plug-in power supply. Never connect or measure anything at a wall socket.
+- **Keep the battery dry:** at least 2 m away from the bench, never on the table and never on the floor below it. The cable hangs in a loop that is lower than its plug.
 - **Close the plug before you touch the wheel.** Never hold a wheel in the jet, it then throws water out of the bench.
 - **Clamp the bench** to the table with both front feet. Nobody leans on the tower or lifts the bench at the tank.
 - Nozzles, cap, hub, nut and small gear are small enough to swallow. Not for children under three.

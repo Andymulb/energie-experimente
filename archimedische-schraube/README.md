@@ -6,7 +6,7 @@ A water pump with a crank, in two printed parts. Turn the crank clockwise: the s
 
 ![The pump](img/overview.png)
 
-**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump-kit.zip)** (print project, STL, STEP) | [Film about it](../animations/screw-pump/README.md)
+**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump-kit.zip)** (print project, STL, STEP, sheet) | [Anleitung](archimedische-schraube-anleitung.pdf) (PDF, German) | [Film about it](../animations/screw-pump/README.md)
 
 | | |
 |---|---|
@@ -26,12 +26,12 @@ Numbers are calculated. Print one pump first and check the fit.
 2. Lay one hand flat on the plate with the hand symbol. It keeps the pump down.
 3. Turn the crank slowly, in the direction of the arrow. Look at one spot of water in the screw. Where does it go? And where does the wall of the screw go?
 4. Turn faster. Does more water come? Where does the rest go?
-5. Measure it: hold a dry sponge in the brook for five turns. Weigh it before and after.
+5. Turn backwards until the screw is empty. Then count the turns until water comes out at the top, once slowly and once fast.
 
 **What to look for**
 
 - The screw only turns on the spot. The lowest point of each turn moves up, and the water always slides back to this lowest point. So it lies in separate pockets and travels up with them.
-- By calculation one turn lifts 6.7 ml. At one turn per second about 80 % of it runs down the brook, so the sponge should take up 20 to 26 g. The rest falls back into the basin.
+- By calculation one turn lifts 6.7 ml. At one turn per second about 80 % of it runs down the brook. The rest falls back into the basin.
 - At two or three turns per second only about 65 % reaches the brook. More water comes per second, but more is lost.
 - The energy comes from the hand. Work is weight times height.
 

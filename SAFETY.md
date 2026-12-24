@@ -9,12 +9,12 @@ The kits are teaching models for children together with adults. They are not toy
 **The boat carries an open flame. Hot wax can burn.**
 
 1. Only adults light it. An adult stays beside it as long as the light burns.
-2. Light it only on the water and only in the shade. Never on a table, never in the sun.
+2. Light it only outdoors, only on the water, in the shade and when there is no wind. Never on a table, never in the sun. Use a basin in which you can always reach the boat, not a pond or a lake.
 3. Before you light it, lay a fire blanket ready beside the basin.
-4. Take a fresh tea light for every run. One run lasts at most 30 minutes.
+4. Take a fresh tea light for every run. Blow it out after 30 minutes at the latest.
 5. The cup must never burn nearly empty. It stands on a felt pad that keeps the heat in. When little wax is left, all of it can catch fire at once.
 6. When the boat stops puttering, blow the light out within two minutes at the latest.
-7. The coil, the tube and the cup are hot. Wait five minutes after you blow out the light before you touch the tube or lift the boat out. Pull the boat only by its string.
+7. The coil, the tube and the cup are hot. Wait five minutes every time you blow out the light before you touch the tube or lift the boat out. Pull the boat only by its string.
 8. **Burning wax: never use water.** An adult covers it with the fire blanket. If the fire does not go out, move everyone away and call the fire service, in Europe 112.
 
 Also:
@@ -28,8 +28,8 @@ Also:
 
 ## Hydropower bench
 
-- Use a 12 V battery pack, a power bank with a 12 V socket or a 12 V DC adapter marked SELV. Never connect mains voltage.
-- Keep the power supply and the switch at least 2 m away from the bench, never on the table and never on the floor below it.
+- Use only a 12 V battery pack or a power bank with a 12 V socket. No plug-in power supply. Never connect or measure anything at a wall socket.
+- Keep the battery and the switch at least 2 m away from the bench, never on the table and never on the floor below it.
 - Let the cable hang in a loop that is lower than its plug, so that water drips off.
 - Close the plug of the tank before you touch the wheel. Never hold a wheel in the jet.
 - Clamp both front feet to the table. Nobody leans on the tower.
