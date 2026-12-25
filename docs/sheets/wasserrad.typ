@@ -1,6 +1,6 @@
 #import "common.typ": *
 #show: sheet.with(
-  kit: t("wasserrad", "water-wheel"), size: 8.3pt, hero-height: 37mm, hero-ratio: 1.05,
+  kit: t("wasserrad", "water-wheel"), size: 8.1pt, hero-height: 35mm, hero-ratio: 1.05,
   kicker: t("Bausatz Wasserkraftwerk mit Wasserrad", "Hydropower kit with water wheel (Wasserkraftwerk)"),
   title: t("Wer baut das beste Wasserrad?", "Who builds the best water wheel?"),
   lead: t([Kinder bauen Räder aus alten CDs. Jedes Rad bekommt den gleichen Wasserstrahl. Das Rad dreht einen kleinen Motor und der erzeugt Spannung.],
@@ -63,10 +63,10 @@
   },
 )
 
-#v(3.2mm, weak: true)
+#v(2.8mm, weak: true)
 #grid(columns: (auto, 1fr), column-gutter: 4mm, t(h("Zusammenbauen"), h("Put it together")), align(right, text(size: 7.8pt)[#t("Alle Einzelheiten auf Englisch:", "All details:") #link("https://github.com/Andymulb/energie-experimente")[github.com/Andymulb/energie-experimente]]))
 
-#let S = side-step.with(size: 17mm, height: 26mm)
+#let S = side-step.with(size: 13mm, height: 22mm)
 #grid(columns: (1fr,) * 3, column-gutter: 3.6mm, row-gutter: 3.6mm, ..t((
   S(1, "wheel-gauge", "Zuerst prüfen", fit: "contain", alt: "Passprobe mit drei Ringen und einem Schlitz")[Rohr und Stange in der Passprobe testen, das Zahnrad am Motor. Die Dichtprobe mit Wasser füllen und einen Tag auf Papier stellen. Es muss trocken bleiben.],
   S(2, "wheel-tower", "Turm bauen", alt: "Schnitt durch den Prüfstand mit Pumpe, Schlauch, Rohren und Rad")[Vier Rohre ins Becken drücken. Schlauch kürzen: 367 mm minus Höhe des Pumpenauslasses (bei 42 mm sind das 325 mm). Auf die Pumpe stecken, mit Kabelbinder sichern. Die Pumpe steht mitten im Turm.],
@@ -83,31 +83,36 @@
   S(6, "wheel-start", "Start", alt: "Finished test bench")[Clamp the two feet on the tower side to the table. Pour in 1.1 litres of cool water up to "MAX, Pumpe aus" (pump off). Put in nozzle and plug, pump on. When water runs into the overflow, lay the rod into the two slots, big gear towards the motor. Pull the plug.],
 )))
 
-#v(3.2mm, weak: true)
-#grid(columns: (1fr, 84mm), column-gutter: 5.5mm,
+#v(3mm, weak: true)
+#grid(columns: (1fr, 76mm), column-gutter: 5.5mm,
   {
     h(t("Das Experiment", "The experiment"))
     t([Ratet zuerst, welches Rad gewinnt. Lest die Spannung ab, wenn das Rad gleichmäßig läuft (Messbereich 2 V Gleichspannung). Vor dem Radwechsel den Stopfen schließen, das Rad mit der Stange herausheben und die Mutter lösen.],
       [First guess which wheel will win. Read the voltage when the wheel runs steadily (range 2 V DC). Before you change the wheel, close the plug, lift the wheel out by its rod and undo the nut.])
-    v(2.2mm, weak: true)
-    write-table(first-fill: white, columns: (1.2fr, 1fr, 1fr), rows: 4, row: 5.9mm,
-      [*#t("Rad von", "Wheel by")*], [*#t("Schaufeln", "Blades")*], [*#t("Spannung", "Voltage")*],
-      ..(([], unit(t("Stück", "number")), unit(t("Volt", "volts"))) * 4))
     v(2mm, weak: true)
     t([Am Turm zeigen die offenen Schaufeln nach oben. Probiert auch weniger Schaufeln oder dünneres Rohr. Die Rechnung sagt 0,4 bis 1,2 Volt mit der 8-mm-Düse.],
       [On the tower side the open sides of the blades point up. Try fewer blades or thinner pipe too. The calculation says 0.4 to 1.2 volts with the 8 mm nozzle.])
   },
-  warn-box(t("Sicherheit: Wasser und Strom", "Safety: water and electricity"), { set text(size: 8pt); t(bullets(color: warn, gap: 1.35mm,
+  write-table(first-fill: white, columns: (1.2fr, 1fr, 1fr), rows: 4, row: 5.4mm,
+      [*#t("Rad von", "Wheel by")*], [*#t("Schaufeln", "Blades")*], [*#t("Spannung", "Voltage")*],
+      ..(([], unit(t("Stück", "number")), unit(t("Volt", "volts"))) * 4)),
+)
+
+#v(3mm, weak: true)
+#warn-box(t("Sicherheit: Wasser und Strom", "Safety: water and electricity"), { set text(size: 8.1pt); t(bullets(color: warn, gap: 1.6mm,
     [Nur die 12-V-Pumpe mit Akkupack benutzen, nie Netzstrom. Nur am Motor messen, nie an der Steckdose.],
     [Stromquelle und Schalter bleiben mindestens 2 m entfernt, nicht auf dem Tisch und nicht darunter. Das Kabel hängt in einem Bogen, der tiefer liegt als der Stecker.],
-    [Erst den Stopfen schließen, dann das Rad anfassen. Niemand stützt sich auf den Turm.],
+    [Erst den Stopfen schließen, dann das Rad anfassen. Nie ein Rad im Strahl festhalten. Niemand stützt sich auf den Turm.],
     [Düsen, Füllstutzen, Nabe, Mutter und kleines Zahnrad kann man verschlucken. Nicht für Kinder unter 3 Jahren.],
-    [Erwachsene sägen und löten. Beim Heißkleben bleiben sie dabei.],
-  ), bullets(color: warn, gap: 1.35mm,
+    [Erwachsene sägen und löten. Zum Kleben eine Pistole mit niedriger Temperatur nehmen, ein Erwachsener bleibt dabei.],
+    [Nur kühles Wasser. PLA wird bei etwa 55 °C weich, den Prüfstand nicht im heißen Auto lassen.],
+    [Kleine Kinder nie allein an einem Becken mit Wasser lassen.],
+  ), bullets(color: warn, gap: 1.6mm,
     [Use only the 12 V pump with a battery pack, never mains power. Measure only at the motor, never at a wall socket.],
     [The power source and the switch stay at least 2 m away, not on the table and not under it. The cable hangs in a loop that is lower than its connector.],
-    [First close the plug in the tank, then touch the wheel. Nobody leans on the tower.],
+    [First close the plug in the tank, then touch the wheel. Never hold a wheel in the jet. Nobody leans on the tower.],
     [Nozzles, cap, hub, nut and small gear can be swallowed. Not for children under 3.],
-    [Adults do the sawing and soldering. They stay with the children during hot gluing.],
-  )) }),
-)
+    [Adults do the sawing and soldering. They stay with the children during hot gluing. Use a low temperature glue gun.],
+    [Cool water only. PLA gets soft at about 55 °C, so do not leave the bench in a hot car.],
+    [Never leave small children alone near a basin of water.],
+  )) })

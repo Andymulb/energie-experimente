@@ -3,6 +3,7 @@
 ## Unreleased
 
 - English sheets for the screw pump and the hydropower bench. All four kits now have a sheet in English and in German.
+- The hydropower sheets now carry all safety rules of the kit: never hold a wheel in the jet, use a low temperature glue gun, cool water only, never leave small children alone near water.
 - The QR codes on the English sheets lead to the English pages at https://www.energie-tacherting.de/en/experiments/.
 
 ## v0.1.0, December 2026
