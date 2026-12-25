@@ -2,7 +2,7 @@
 
 ![Preview](video/water-wheel.poster.en.png)
 
-**Watch it:** [with voice](https://github.com/Andymulb/energie-experimente/releases/latest/download/water-wheel.voice.en.mp4), [silent](https://github.com/Andymulb/energie-experimente/releases/latest/download/water-wheel.en.mp4), [auf Deutsch](https://github.com/Andymulb/energie-experimente/releases/latest/download/water-wheel.voice.de.mp4) | [The kit: hydropower bench](../../wasserkraftwerk/README.md)
+**Watch it:** [in English](https://www.energie-tacherting.de/en/experiments/water-wheel/), [auf Deutsch](https://www.energie-tacherting.de/experimente/wasserrad/) | **Download:** [with voice](https://github.com/Andymulb/energie-experimente/releases/latest/download/water-wheel.voice.en.mp4), [silent](https://github.com/Andymulb/energie-experimente/releases/latest/download/water-wheel.en.mp4), [auf Deutsch](https://github.com/Andymulb/energie-experimente/releases/latest/download/water-wheel.voice.de.mp4) | [The kit: hydropower bench](../../wasserkraftwerk/README.md)
 
 The film follows the energy: battery, raised water, jet, wheel, gears, motor, voltage. At every step a part of it turns into heat. Of 1000 beads of energy at best about 2 come back. So the wheel cannot run its own pump. In nature the sun lifts the water.
 

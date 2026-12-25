@@ -2,7 +2,7 @@
 
 ![Preview](video/tesla-valve.poster.en.png)
 
-**Watch it:** [with voice](https://github.com/Andymulb/energie-experimente/releases/latest/download/tesla-valve.voice.en.mp4), [silent](https://github.com/Andymulb/energie-experimente/releases/latest/download/tesla-valve.en.mp4), [auf Deutsch](https://github.com/Andymulb/energie-experimente/releases/latest/download/tesla-valve.voice.de.mp4) | [The kit: Tesla valve](../../teslaventil/README.md)
+**Watch it:** [in English](https://www.energie-tacherting.de/en/experiments/tesla-valve/), [auf Deutsch](https://www.energie-tacherting.de/experimente/teslaventil/) | **Download:** [with voice](https://github.com/Andymulb/energie-experimente/releases/latest/download/tesla-valve.voice.en.mp4), [silent](https://github.com/Andymulb/energie-experimente/releases/latest/download/tesla-valve.en.mp4), [auf Deutsch](https://github.com/Andymulb/energie-experimente/releases/latest/download/tesla-valve.voice.de.mp4) | [The kit: Tesla valve](../../teslaventil/README.md)
 
 It shows why water runs through the printed valve faster one way than the other: fast water keeps going straight. In the easy direction that leads past the loops, in the hard direction into them.
 

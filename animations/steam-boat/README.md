@@ -2,7 +2,7 @@
 
 ![Preview](video/steam-boat.poster.en.png)
 
-**Watch it:** [with voice](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat.voice.en.mp4), [silent](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat.en.mp4), [auf Deutsch](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat.voice.de.mp4) | [The kit: steam boat](../../dampfboot/README.md)
+**Watch it:** [in English](https://www.energie-tacherting.de/en/experiments/steam-boat/), [auf Deutsch](https://www.energie-tacherting.de/experimente/dampfboot/) | **Download:** [with voice](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat.voice.en.mp4), [silent](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat.en.mp4), [auf Deutsch](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat.voice.de.mp4) | [The kit: steam boat](../../dampfboot/README.md)
 
 **The film shows a boat with an open flame. If you build one, read the [safety rules](../../SAFETY.md#steam-boat) first.** Adults light it and stay beside it, only on the water and in the shade, with a fresh tea light and for at most 30 minutes.
 

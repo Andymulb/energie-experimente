@@ -2,7 +2,7 @@
 
 ![Preview](video/screw-pump.poster.en.png)
 
-**Watch it:** [with voice](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump.voice.en.mp4), [silent](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump.en.mp4), [auf Deutsch](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump.voice.de.mp4) | [The kit: screw pump](../../archimedische-schraube/README.md)
+**Watch it:** [in English](https://www.energie-tacherting.de/en/experiments/archimedes-screw/), [auf Deutsch](https://www.energie-tacherting.de/experimente/archimedische-schraube/) | **Download:** [with voice](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump.voice.en.mp4), [silent](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump.en.mp4), [auf Deutsch](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump.voice.de.mp4) | [The kit: screw pump](../../archimedische-schraube/README.md)
 
 It shows how a screw that only turns on the spot carries water up: each turn has a lowest point, the water lies there as a pocket and this point travels up.
 
