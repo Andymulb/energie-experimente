@@ -1,6 +1,7 @@
 // Common design of all instruction sheets. The words are in the file of each kit.
 #let lang = sys.inputs.at("lang", default: "de")
 #let t(de, en) = if lang == "de" { de } else { en }
+#let site = "energie-tacherting.de/" + t("experimente", "en/experiments") // the kit of a sheet is the name of its page there
 
 #let ink = rgb("#1b1d1c")
 #let green = rgb("#003324")
@@ -77,12 +78,12 @@
   set text(font: "Inter", size: size, number-width: "proportional", fill: ink, lang: lang, hyphenate: false)
   show regex("\\d x \\d"): it => it.text.replace(" x ", "\u{a0}×\u{a0}")
   // keep number and unit together
-  show regex("\\d (mm|cm|m|g|ml|V|A|h|Stunden|Minuten|Jahren|Liter|Volt|hours|minutes|years|litres|%|°C)\\b"): it => it.text.replace(" ", "\u{a0}")
+  show regex("\\d (mm|cm|m|g|ml|V|A|h|Stunden|Minuten|Jahren|Liter|Volt|hours|minutes|years|litres|volts|%|°C)\\b"): it => it.text.replace(" ", "\u{a0}")
   set par(leading: 0.58em, spacing: 0.9em, justify: false)
   set page(paper: "a4", margin: (x: 12mm, top: 9mm, bottom: 12mm), footer-descent: 3mm, footer: context {
     set text(size: 7.6pt, fill: rgb("#3f4d48"))
     grid(columns: (1fr, auto), align: (left, right),
-      [Energiestammtisch Tacherting, CC BY 4.0, energie-tacherting.de/experimente], // an accessible PDF allows no links in the footer
+      [Energiestammtisch Tacherting, CC BY 4.0, #site], // an accessible PDF allows no links in the footer
       [#t("Alle Zahlen sind berechnet.", "All numbers are calculated.") #h-gap #t("Stand", "Version") 12/2026#if counter(page).final().first() > 1 [ #h-gap #t("Seite", "Page") #counter(page).display() #t("von", "of") #counter(page).final().first()]])
   })
   grid(columns: (1fr, auto), column-gutter: 6mm, align: (left + horizon, right + horizon),
@@ -94,7 +95,7 @@
       v(3.4mm, weak: true)
       grid(columns: (auto, 1fr), column-gutter: 2.5mm, align: horizon,
         box(stroke: 0.6pt + line-color, radius: 1.2mm, clip: true, image("img/qr-" + kit + ".svg", width: 16mm, alt: t("QR-Code zur Seite mit dem Film", "QR code to the page with the film"))),
-        text(size: 8.4pt)[*#t("Zuerst den Film ansehen", "Watch the film first")*\ #t("Er dauert etwa 95 Sekunden.", "It takes about 95 seconds.")\ #link("https://www.energie-tacherting.de/experimente/" + kit + "/")[energie-tacherting.de/experimente/#kit]])
+        text(size: 8.4pt)[*#t("Zuerst den Film ansehen", "Watch the film first")*\ #t("Er dauert etwa 95 Sekunden.", "It takes about 95 seconds.")\ #link("https://www." + site + "/" + kit + "/")[#site/#kit]])
     },
     pic(hero, hero-alt, height: hero-height, width: hero-height * hero-ratio),
   )

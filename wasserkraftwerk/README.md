@@ -6,7 +6,7 @@ Children build water wheels from two old CDs and pieces of plastic pipe. The ben
 
 ![The complete bench](gesamt/img/overview.png)
 
-**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/hydropower-kit.zip)** (print project, STL, STEP, sheet) | [Anleitung](wasserrad-anleitung.pdf) (PDF, German) | [Film about it](../animations/water-wheel/README.md)
+**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/hydropower-kit.zip)** (print project, STL, STEP, sheets) | [Guide](wasserrad-guide-en.pdf) (PDF, one page) | [Anleitung](wasserrad-anleitung.pdf) (PDF, German) | [Film about it](../animations/water-wheel/README.md)
 
 | | |
 |---|---|

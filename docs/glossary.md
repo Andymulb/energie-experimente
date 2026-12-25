@@ -76,7 +76,7 @@ Part, file and folder names are German, because the designs, the print projects 
 
 | German | English |
 |---|---|
-| Anleitung | guide, for the boat and the valve also in English (`...-guide-en.pdf`) |
+| Anleitung | guide, the English one is `...-guide-en.pdf` |
 | Schritte | steps |
 
 ## On the helper and experiment sheets

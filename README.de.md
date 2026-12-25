@@ -15,7 +15,7 @@ Das Material kommt vom Energiestammtisch Tacherting, einer ehrenamtlichen Gruppe
 | [Dampfboot](dampfboot/README.md). Offene Flamme, zuerst die [Sicherheitsregeln](SAFETY.de.md#dampfboot) lesen | Warum fährt das Boot vorwärts, wenn gleich viel Wasser wieder hineinfließt? | <!-- film link steam-boat --> [Film laden](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat.voice.de.mp4) | [steam-boat-kit.zip](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat-kit.zip) |
 | [Teslaventil](teslaventil/README.md) | Warum ist ein Ventil so viel langsamer, wenn beide gleich gebaut sind? | <!-- film link tesla-valve --> [Film laden](https://github.com/Andymulb/energie-experimente/releases/latest/download/tesla-valve.voice.de.mp4) | [tesla-valve-kit.zip](https://github.com/Andymulb/energie-experimente/releases/latest/download/tesla-valve-kit.zip) |
 
-Die Seiten der Bausätze sind auf Englisch. Die Teile haben deutsche Namen. Zum Dampfboot und zum Teslaventil gibt es je ein deutsches Blatt für den Tisch, es liegt in der ZIP-Datei.
+Die Seiten der Bausätze sind auf Englisch. Die Teile haben deutsche Namen. Zu jedem Bausatz gibt es ein deutsches Blatt für den Tisch. Es liegt im Ordner des Bausatzes.
 
 ## Das erste Teil drucken
 

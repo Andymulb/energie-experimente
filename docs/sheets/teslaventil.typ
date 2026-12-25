@@ -1,6 +1,6 @@
 #import "common.typ": *
 #show: sheet.with(
-  kit: "teslaventil", size: t(8.9pt, 9.3pt), hero-height: 42mm,
+  kit: t("teslaventil", "tesla-valve"), size: t(8.9pt, 9.3pt), hero-height: 42mm,
   kicker: t("Bausatz Teslaventil", "Tesla valve kit (Teslaventil)"),
   title: t("Leicht oder schwer?", "Easy or hard?"),
   lead: t([In diesem Ventil bewegt sich nur das Wasser. Trotzdem läuft es in einer Richtung schneller durch als in der anderen. Nikola Tesla hat es sich vor über 100 Jahren ausgedacht.],
@@ -41,7 +41,7 @@
   {
     h(t("Drucken", "Print it"))
     t([In der Datei für Bambu Studio sind alle Werte gespeichert. Für andere Drucker nehmen Sie die STL-Dateien und stellen diese Werte ein:],
-      [The file for Bambu Studio holds all settings. For other printers take the STL files and set these values:])
+      [The file for Bambu Studio holds all settings. For other printers use the STL files and set these values:])
     v(2.2mm, weak: true)
     set text(size: 8.3pt)
     plain-table(columns: (auto, 1fr), head: false,
@@ -60,7 +60,7 @@
       )))
     v(2.4mm, weak: true)
     t([*Drucken Sie zuerst die Fensterprobe* (1,1 Stunden, 15 g). Füllen Sie blaues Wasser ein und stellen Sie die Probe 30 Minuten in ein trockenes Glas auf Küchenpapier. Bleibt das Papier trocken, drucken Sie das Ventil. Prüfen Sie es genauso: das untere Kanalende mit Knete schließen, Wasser einfüllen, auf Küchenpapier stellen.],
-      [*Print the test strip "Fensterprobe" first* (1.1 hours, 15 g). Fill in blue water and stand it in a dry glass on kitchen paper for 30 minutes. If the paper stays dry, print the valve. Check it the same way: close the lower end of the channel with modelling clay, fill in water and stand it on kitchen paper.])
+      [*Print the test strip "Fensterprobe" first* (1.1 hours, 15 g). Pour in blue water and stand the strip in a dry glass on kitchen paper for 30 minutes. If the paper stays dry, print the valve. Check it the same way: close the lower end of the channel with modelling clay, pour in water and stand it on kitchen paper.])
   },
 )
 
@@ -71,7 +71,7 @@
   { num(n); v(2mm, weak: true); text(weight: "bold", fill: green, title); linebreak(); body })
 #grid(columns: (1fr,) * 4, column-gutter: 3.5mm,
   s(1, t("SCHWER oben", "SCHWER on top"), t([Haltet das Ventil an den Leisten senkrecht über die Schüssel. Gießt schnell Wasser ein, bis es deutlich über der Linie steht.], [SCHWER means hard. Hold the valve upright over the bowl by its rails. Pour in water quickly until it stands well above the line.]), t("Ventil mit SCHWER oben, der Becher ist voll", "Valve with SCHWER on top, the cup is full")),
-  s(2, t("Zeit messen", "Take the time"), t([Start: Das Wasser ist an der Linie. Stopp: Der Becher ist leer.], [Start when the water is at the line. Stop when the cup is empty.]), t("Der Becher läuft leer", "The cup runs empty")),
+  s(2, t("Zeit messen", "Measure the time"), t([Start: Das Wasser ist an der Linie. Stopp: Der Becher ist leer.], [Start when the water is at the line. Stop when the cup is empty.]), t("Der Becher läuft leer", "The cup runs empty")),
   s(3, t("LEICHT oben", "LEICHT on top"), t([Dreht das Ventil um und messt noch einmal.], [LEICHT means easy. Turn the valve round and measure again.]), t("Ventil umgedreht, LEICHT ist oben", "Valve turned round, LEICHT is on top")),
   s(4, t("Leeren", "Empty it"), t([Spült am Ende mit klarem Wasser und schüttelt kräftig. Lasst das Ventil aufrecht trocknen, LEICHT oben.], [At the end rinse with clear water and shake it hard. Let it dry upright, LEICHT on top.]), t("Leeres Ventil, LEICHT ist oben", "Empty valve, LEICHT is on top")),
 )
@@ -85,7 +85,7 @@
       [*#t("LEICHT oben", "LEICHT (easy)")*], u, u, u, u)
     v(2.4mm, weak: true)
     t([Der allererste Durchgang zählt nicht, er drückt die Luft heraus. Ist die Kanne leer, gießt das Wasser aus der Schüssel zurück. Hängt eine Blase in einer Schleife, klopft leicht gegen das Ventil.],
-      [The very first run does not count, it pushes out the air. If the jug is empty, pour the water from the bowl back into it. If a bubble hangs in a loop, tap the valve gently.])
+      [The very first run does not count, it pushes out the air. If the jug is empty, pour the water from the bowl back into it. If a bubble gets stuck in a loop, tap the valve gently.])
   },
   warn-box(t("Sicherheit", "Safety"), { set text(size: 8.4pt); t(bullets(color: warn,
     [Das Wasser aus dem Ventil nicht trinken.],
@@ -104,7 +104,7 @@
   pic("tesla-easy", t("Leichte Richtung: Das Wasser läuft an den Schleifen vorbei", "Easy way: the water runs past the loops"), width: 17mm, height: 26mm),
   pic("tesla-hard", t("Schwere Richtung: Das Wasser läuft durch die Schleifen", "Hard way: the water runs through the loops"), width: 17mm, height: 26mm),
   {
-    h(t("Was passiert da?", "What happens there?"))
+    h(t("Was passiert da?", "What is happening?"))
     t([Schnelles Wasser will geradeaus weiter. Bei *LEICHT* (linkes Bild) läuft es fast gerade an den Schleifen vorbei. Bei *SCHWER* (rechtes Bild) schießt das meiste Wasser in jede Schleife, dreht um und kommt dem Rest in die Quere. Zehn Schleifen bremsen zehnmal.
 
     Die Rechnung sagt 4 bis 5 Sekunden für LEICHT und etwa 8 Sekunden für SCHWER. Ganz dicht macht das Ventil nie.],

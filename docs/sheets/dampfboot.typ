@@ -1,6 +1,6 @@
 #import "common.typ": *
 #show: sheet.with(
-  kit: "dampfboot", size: t(8.7pt, 8.9pt), hero-height: 36mm, hero-ratio: 1.46,
+  kit: t("dampfboot", "steam-boat"), size: t(8.7pt, 8.9pt), hero-height: 36mm, hero-ratio: 1.46,
   kicker: t("Bausatz Dampfboot", "Steam boat kit (Dampfboot)"),
   title: t("Ein Boot ohne Propeller", "A boat without a propeller"),
   lead: t([Ein Teelicht heizt eine Rohrspule. Das Wasser darin kocht und schießt hinten in kurzen Stößen hinaus. So fährt das Boot.],
@@ -82,7 +82,7 @@
   {
     h(t("Drucken", "Print it"))
     t([In der Datei für Bambu Studio sind alle Werte gespeichert. Für andere Drucker nehmen Sie die STL-Dateien und diese Werte:],
-      [The file for Bambu Studio holds all settings. For other printers take the STL files and these settings:])
+      [The file for Bambu Studio holds all settings. For other printers use the STL files and these settings:])
     v(2.2mm, weak: true)
     set text(size: 8.4pt)
     plain-table(columns: (auto, 1fr), head: false, ..t((
@@ -93,7 +93,7 @@
       [*Füllung*], [Boot 10 % Lightning, Biegehilfe 6 % Gitter],
       [*Zeit*], [Boot allein 1,4 Stunden, 69 g],
     ), (
-      [*Material*], [PLA, white below. Change the colour at 21.8 mm height. Light plastic gets less hot in the sun.],
+      [*Material*], [PLA, white below. Change the colour at a height of 21.8 mm. Light-coloured plastic stays cooler.],
       [*Size*], [boat 235 x 86 x 36 mm, jig 200 x 61 x 19 mm],
       [*Layers*], [0.2 mm, 5 at the bottom, 4 at the top, no supports],
       [*Walls*], [3 walls, each 0.62 mm wide, random seam],
@@ -105,7 +105,7 @@
       [*Before the first run:* weigh the boat, let it float for an hour without a light, dry it well and weigh it again. If it is more than 1 g heavier, it leaks. Then print it with 4 walls. Only adults run the first boat.])
     v(2.4mm, weak: true)
     t([*Filz prüfen:* Ein Erwachsener hält draußen einen zweiten Filzgleiter mit einer Zange in eine Flamme, über Stein oder Sand und mit Abstand zum Körper. Tropft er, ist er aus Kunststoff. Nehmen Sie dann einen anderen.],
-      [*Check the felt:* outdoors, an adult holds a second felt pad into a flame with tongs, over stone or sand and away from the body. If it drips, it is plastic. Then take another kind.])
+      [*Check the felt:* outdoors, an adult holds a second felt pad into a flame with tongs, over stone or sand and away from the body. If it drips, it is plastic. Then use a different one.])
   },
 )
 
@@ -118,7 +118,7 @@
       [*Mit Boot:* Messt am Becken einen Meter ab. Ein Erwachsener zündet an. Stoppt die Zeit, die das Boot dafür braucht.],
     ), steps(
       [*Without fire:* hang up a strip of paper. Hold a straw about 8 cm in front of it and blow. Then suck. What does the paper do?],
-      [*With the boat:* measure one metre along the basin. An adult lights the tea light. Take the time the boat needs for it.],
+      [*With the boat:* measure one metre along the basin. An adult lights the tea light. Measure how long the boat takes.],
     ))
     v(3mm, weak: true)
     let u = unit(t("Sekunden", "seconds"))
@@ -126,7 +126,7 @@
       [], [*1.*], [*2.*], [*3.*], [*#t("1 Meter", "1 metre")*], u, u, u)
   },
   {
-    h(t("Was passiert da?", "What happens there?"))
+    h(t("Was passiert da?", "What is happening?"))
     t([Dampf braucht viel mehr Platz als Wasser. Er drückt das Wasser als schmalen Strahl nach hinten hinaus. Danach strömt genauso viel Wasser wieder hinein, aber von allen Seiten. Nur der Strahl verlässt das Boot. Sein Schub treibt es an.
 
     Die Rechnung sagt etwa 12 cm in der Sekunde. Für einen Meter sind das ungefähr 8 Sekunden.],
@@ -140,7 +140,7 @@
 #block(above: 0pt, below: 3mm, heading(level: 1, outlined: false, text(size: 17pt, fill: green, t("Dampfboot bauen", "Build the steam boat"))))
 #h(t("Zuerst das Rohr biegen", "First bend the tube"))
 #t([Schrauben Sie die Biegehilfe auf ein Brett und klemmen Sie es mit zwei Zwingen am Tisch fest. Das Rohr auf 500 mm kürzen, die Enden gerade feilen und innen mit dem Bohrer von Hand entgraten. Drücken Sie das Rohr immer 2 bis 3 cm neben dem Ring oder dem Stift. Die roten Pfeile zeigen die Stelle.],
-  [Screw the bending jig onto a board and clamp the board to the table. Cut the tube to 500 mm, file the ends straight and clear the inner burr with the drill bit, by hand. Always push the tube 2 to 3 cm beside the ring or the pin. The red arrows show the place. Words on the jig: ROHR = tube, SCHENKEL = leg, WEICH = soft, HART = hard.])
+  [Screw the bending jig onto a board and clamp the board to the table with two clamps. Cut the tube to 500 mm, file the ends straight and clear the inner burr with the drill bit, by hand. Always push the tube 2 to 3 cm beside the ring or the pin. The red arrows show the place. Words on the jig: ROHR = tube, SCHENKEL = leg, WEICH = soft, HART = hard.])
 #v(2.8mm, weak: true)
 #let B(n, title, alt, body) = step(n, "bend-" + str(n) + "-" + lang, title, body, height: 25mm, alt: alt, fit: "contain")
 #grid(columns: (1fr,) * 3, column-gutter: 4mm, row-gutter: 3.4mm,

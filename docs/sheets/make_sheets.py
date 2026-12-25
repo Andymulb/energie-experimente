@@ -19,13 +19,19 @@ from PIL import Image
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT, IMG = HERE.parents[1], HERE / "img"
-SITE = "https://www.energie-tacherting.de/experimente/"
+SITE = "https://www.energie-tacherting.de/"
+PAGES = {  # pages on the website, the last part is also the kit in the .typ files
+    "de": ("experimente/", ("teslaventil", "archimedische-schraube", "wasserrad", "dampfboot")),
+    "en": ("en/experiments/", ("tesla-valve", "archimedes-screw", "water-wheel", "steam-boat")),
+}
 SHEETS = [  # source, language, result, pages
     ("teslaventil", "de", "teslaventil-anleitung.pdf", 1),
     ("archimedische-schraube", "de", "archimedische-schraube-anleitung.pdf", 1),
     ("wasserrad", "de", "wasserrad-anleitung.pdf", 1),
     ("dampfboot", "de", "dampfboot-anleitung.pdf", 2),
     ("teslaventil", "en", "teslaventil-guide-en.pdf", 1),
+    ("archimedische-schraube", "en", "archimedische-schraube-guide-en.pdf", 1),
+    ("wasserrad", "en", "wasserrad-guide-en.pdf", 1),
     ("dampfboot", "en", "dampfboot-guide-en.pdf", 2),
 ]
 # name: (film, second, box in the 1920 x 1080 frame)
@@ -82,8 +88,9 @@ def main():
     a = p.parse_args()
     if a.films:
         pictures(a.films)
-    for kit in ("teslaventil", "archimedische-schraube", "wasserrad", "dampfboot"):
-        segno.make(f"{SITE}{kit}/", error="m", micro=False).save(IMG / f"qr-{kit}.svg", border=2, dark="#003324", light="#ffffff")
+    for folder, kits in PAGES.values():
+        for kit in kits:
+            segno.make(f"{SITE}{folder}{kit}/", error="m", micro=False).save(IMG / f"qr-{kit}.svg", border=2, dark="#003324", light="#ffffff")
     if a.pictures_only:
         return
     for source, lang, result, pages in SHEETS:

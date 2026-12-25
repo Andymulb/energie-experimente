@@ -6,7 +6,7 @@ A water pump with a crank, in two printed parts. Turn the crank clockwise: the s
 
 ![The pump](img/overview.png)
 
-**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump-kit.zip)** (print project, STL, STEP, sheet) | [Anleitung](archimedische-schraube-anleitung.pdf) (PDF, German) | [Film about it](../animations/screw-pump/README.md)
+**[Download the kit](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump-kit.zip)** (print project, STL, STEP, sheets) | [Guide](archimedische-schraube-guide-en.pdf) (PDF, one page) | [Anleitung](archimedische-schraube-anleitung.pdf) (PDF, German) | [Film about it](../animations/screw-pump/README.md)
 
 | | |
 |---|---|
