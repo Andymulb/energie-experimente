@@ -19,7 +19,9 @@ import check_public
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 WEB = "https://www.energie-tacherting.de"
 SOURCE = "https://github.com/Andymulb/energie-experimente"
-ENGLISH = {"Schraube": "pump screw with crank", "Becken": "basin", "Boot": "hull of the boat", "Biegehilfe": "bending jig for the brass tube", "Fensterprobe": "test strip, print this first", "Teslaventil": "the valve",
+ENGLISH = {"Zylinder": "cylinder", "Zylinderboden": "bottom of the cylinder", "Kolben": "piston, 25.9 mm", "Kolben 25.8": "piston for a tight cylinder, 25.8 mm", "Kolbenstange": "piston rod", "Schieber": "slider of the air valve", "Kamin": "chimney",
+           "Pleuel": "connecting rod", "Ventilstange": "valve rod", "Ventilkurbel": "valve crank", "Gestell": "frame", "Ventildeckel": "valve cover", "Mundstück": "mouthpiece, one per child", "Schwungrad": "flywheel with shaft", "Fuß": "foot",
+           "Schraube": "pump screw with crank", "Becken": "basin", "Boot": "hull of the boat", "Biegehilfe": "bending jig for the brass tube", "Fensterprobe": "test strip, print this first", "Teslaventil": "the valve",
            "Passprobe": "fit gauge, print this first", "Dichtprobe": "small cup for a leak test, print this first", "Zahnrad Generator": "small gear on the motor, print this first", "Speicherbecken": "upper tank",
            "Ablassstutzen 8 mm": "nozzle 8 mm", "Ablassstutzen 6 mm": "nozzle 6 mm", "Stopfen": "plug for the nozzle", "Füllstutzen": "cap that holds the hose", "Generatorlager Original": "motor mount for the motor of our first bench",
            "Generatorlager RF-300": "motor mount for an RF-300", "Generatorlager 130": "motor mount for a 130 motor. It is on no plate, print it with the settings of the RF-300 mount", "Antriebswelle": "drive shaft with the big gear", "Spannmutter": "clamping nut", "Nabe": "hub, one per child",
@@ -29,6 +31,12 @@ WASSER = ["Nur kühles Wasser verwenden. PLA wird bei etwa 55 °C weich, also ni
 PLA = ["Choose the print plate that is in your printer. The project is set to the Cool Plate."]
 PLA_VALUES = "nozzle 220 °C, bed 55 to 60 °C for SUNLU PLA+ 2.0. For another PLA use the values of its maker"
 KITS = {
+    "steam-engine-kit": dict(folder="dampfmaschine", title="Steam engine", german="Dampfmaschine", what="A small engine with piston, slide valve and flywheel. It runs on breath only. Screws, nuts and bearing are bought parts.",
+        first="Plate 1 holds one complete engine with two pistons. Take the 25.9 mm piston if it drops to the closed end of the empty cylinder by its own weight, otherwise the 25.8 mm one. For 20 engines print the plates 2 to 5 five times and plate 6 once.",
+        safety=["Only blow into it. Never connect steam, compressed air or a pump. PLA gets soft at about 55 °C, and the parts are not made for more pressure than breath.", "One mouthpiece for each child, marked with the name. Never share it. Wash it with lukewarm water and dish soap.",
+                "Take breaks between blowing, or you get dizzy.", "Keep fingers away from the wheel and the rods while they move. Tie long hair back. Hold the foot with one hand.", "Screws and nuts are small enough to swallow. Not for children under three."],
+        sicherheit=["Nur hineinpusten. Nie Dampf, Druckluft oder eine Pumpe anschließen. PLA wird bei etwa 55 °C weich und die Teile sind nur für den Druck von Puste gemacht.", "Jedes Kind hat sein eigenes Mundstück mit Namen darauf. Mundstücke nie tauschen. Mit lauwarmem Wasser und Spülmittel waschen.",
+                    "Zwischendurch Pausen machen, sonst wird einem schwindlig.", "Keine Finger an Rad und Stangen, solange sie sich bewegen. Lange Haare zurückbinden. Den Fuß mit einer Hand festhalten.", "Schrauben und Muttern sind so klein, dass Kinder sie verschlucken können. Nicht für Kinder unter drei Jahren."]),
     "screw-pump-kit": dict(folder="archimedische-schraube", title="Screw pump (Archimedes screw)", german="Archimedische Schraube", what="A hand-cranked water pump in two printed parts.",
         first="Plate 1 holds one complete kit. Print it, fill the basin and let it stand on kitchen paper before you print more.",
         safety=["Nobody reaches into the basin while the screw turns.", *WATER], sicherheit=["Niemand greift ins Becken, solange sich die Schraube dreht.", *WASSER]),

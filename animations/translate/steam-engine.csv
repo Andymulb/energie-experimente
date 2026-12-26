@@ -1,0 +1,34 @@
+﻿id,kind,English,German,xx,max length
+title,title,How can breath run | a steam engine?,Wie läuft eine | Dampfmaschine mit Puste?,,46
+subtitle,title,"Piston, slider, wheel","Kolben, Schieber, Rad",,28
+c02,caption,You always blow in the same direction. | But the piston goes up and down.,Du pustest nur in eine Richtung. | Trotzdem geht der Kolben auf und ab.,,70
+c03,caption,How does that work?,Wie geht das?,,20
+c04,caption,Your air flows in above the piston | and pushes it down.,Deine Luft strömt oben hinein. | Sie drückt den Kolben nach unten.,,63
+c05,caption,Then it flows in below the piston | and pushes it up.,Dann strömt sie unten hinein | und drückt den Kolben nach oben.,,66
+c06,caption,The used air flows out | through the chimney.,"Die alte Luft strömt hinaus, | oben durch den Kamin.",,66
+c07,caption,A slider directs the air: | to the top or to the bottom.,"Ein Schieber lenkt die Luft um: | mal nach oben, mal nach unten.",,66
+c08,caption,The engine moves it by itself. | A second crank pushes it up and down.,Die Maschine bewegt ihn selbst. | Eine zweite Kurbel schiebt ihn auf und ab.,,74
+c09,caption,The big crank turns up and down | into round and round.,Die große Kurbel macht aus Auf und Ab | eine Drehung.,,53
+c10,caption,"At the very top and bottom, | the air can't turn the wheel.",Ganz oben und unten schiebt die Luft | das Rad nicht weiter.,,61
+c11,caption,Then the heavy wheel carries on. | Six nuts give it weight.,Dann hilft sein Schwung. | Sechs Muttern geben ihm Gewicht.,,57
+c12,caption,"Real engines ran on steam. It needs | about 1,700 times as much room as water.",Früher nahm man Dampf. Er braucht | rund 1700-mal so viel Platz wie Wasser.,,83
+c13,caption,Put a book on a bag. | Blow up the bag. What happens?,Leg ein Buch auf einen Beutel. | Puste den Beutel auf. Was passiert?,,72
+c14,caption,"Use your own mouthpiece. | Only breath, never steam!","Nimm dein eigenes Mundstück. | Nur pusten, nie Dampf!",,50
+l00,label,slow motion,Zeitlupe,,22
+l01,label,"slow motion, air calculated","Zeitlupe, Luft berechnet",,56
+l02,label,piston,Kolben,,53
+l03,label,your air,deine Luft,,56
+l04,label,push of the air,Kraft der Luft,,41
+l04b,label,push of the air,Kraft der Luft,,53
+l05,label,used air,alte Luft,,50
+l15,label,the way to the chimney | lies behind the cut,Der Weg zum Kamin | liegt hinter dem Schnitt,,50
+l06,label,slider,Schieber,,46
+l07,label,second crank,zweite Kurbel,,44
+l08,label,big crank,große Kurbel,,45
+l12,label,slow motion,Zeitlupe,,56
+l13,label,film paused,Film angehalten,,44
+l14,label,slow motion,Zeitlupe,,50
+l10,label,1 cm³ of water,1 cm³ Wasser,,56
+l11,label,1.7 litres of steam,"1,7 Liter Dampf",,36
+credits,credits,Open teaching material,Freies Lehrmaterial,,38
+voice_note,note,Voice: AI-generated,Stimme: KI-generiert,,28

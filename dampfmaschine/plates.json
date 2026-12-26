@@ -1,0 +1,464 @@
+{
+ "title": "Dampfmaschine",
+ "parts": {
+  "zylinder": {
+   "design": "Dampfmaschine.sc",
+   "body": "Zylinder",
+   "stl": "stl/Zylinder.stl",
+   "name": "Zylinder",
+   "color": "#D6DADD",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3"
+   }
+  },
+  "zylinderboden": {
+   "design": "Dampfmaschine.sc",
+   "body": "Zylinderboden",
+   "stl": "stl/Zylinderboden.stl",
+   "name": "Zylinderboden",
+   "color": "#D6DADD",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3"
+   }
+  },
+  "kolben": {
+   "design": "Dampfmaschine.sc",
+   "body": "Kolben",
+   "stl": "stl/Kolben.stl",
+   "name": "Kolben",
+   "color": "#F5B92E",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3"
+   }
+  },
+  "kolben-25.8": {
+   "design": "Dampfmaschine.sc",
+   "body": "Kolben 25.8",
+   "stl": "stl/Kolben 25.8.stl",
+   "name": "Kolben 25.8",
+   "color": "#F5B92E",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3"
+   }
+  },
+  "kolbenstange": {
+   "design": "Dampfmaschine.sc",
+   "body": "Kolbenstange",
+   "stl": "stl/Kolbenstange.stl",
+   "name": "Kolbenstange",
+   "color": "#F5B92E",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3"
+   }
+  },
+  "schieber": {
+   "design": "Dampfmaschine.sc",
+   "body": "Schieber",
+   "stl": "stl/Schieber.stl",
+   "name": "Schieber",
+   "color": "#8A7BD0",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3"
+   }
+  },
+  "kamin": {
+   "design": "Dampfmaschine.sc",
+   "body": "Kamin",
+   "stl": "stl/Kamin.stl",
+   "name": "Kamin",
+   "color": "#46525F",
+   "chord": 0.01,
+   "pad": 3,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3",
+    "brim_type": "outer_only",
+    "brim_width": "3"
+   }
+  },
+  "pleuel": {
+   "design": "Dampfmaschine.sc",
+   "body": "Pleuel",
+   "stl": "stl/Pleuel.stl",
+   "name": "Pleuel",
+   "color": "#F5B92E",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "3",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3"
+   }
+  },
+  "ventilstange": {
+   "design": "Dampfmaschine.sc",
+   "body": "Ventilstange",
+   "stl": "stl/Ventilstange.stl",
+   "name": "Ventilstange",
+   "color": "#8A7BD0",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "3",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3"
+   }
+  },
+  "ventilkurbel": {
+   "design": "Dampfmaschine.sc",
+   "body": "Ventilkurbel",
+   "stl": "stl/Ventilkurbel.stl",
+   "name": "Ventilkurbel",
+   "color": "#8A7BD0",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "3",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3"
+   }
+  },
+  "gestell": {
+   "design": "Dampfmaschine.sc",
+   "body": "Gestell",
+   "stl": "stl/Gestell.stl",
+   "name": "Gestell",
+   "color": "#46525F",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "2"
+   }
+  },
+  "ventildeckel": {
+   "design": "Dampfmaschine.sc",
+   "body": "Ventildeckel",
+   "stl": "stl/Ventildeckel.stl",
+   "name": "Ventildeckel",
+   "color": "#D6DADD",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3"
+   }
+  },
+  "mundstueck": {
+   "design": "Dampfmaschine.sc",
+   "body": "Mundstück",
+   "stl": "stl/Mundstück.stl",
+   "name": "Mundstück",
+   "color": "#6DBB63",
+   "chord": 0.01,
+   "pad": 3,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "4",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "3",
+    "brim_type": "outer_only",
+    "brim_width": "3"
+   }
+  },
+  "schwungrad": {
+   "design": "Dampfmaschine.sc",
+   "body": "Schwungrad",
+   "stl": "stl/Schwungrad.stl",
+   "name": "Schwungrad",
+   "color": "#1FA79B",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "2"
+   }
+  },
+  "fuss": {
+   "design": "Dampfmaschine.sc",
+   "body": "Fuß",
+   "stl": "stl/Fuß.stl",
+   "name": "Fuß",
+   "color": "#1FA79B",
+   "chord": 0.01,
+   "settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_layers": "2"
+   }
+  }
+ },
+ "plates": [
+  {
+   "name": "1 Probe - eine Maschine",
+   "items": [
+    [
+     "zylinder",
+     1,
+     0
+    ],
+    [
+     "zylinderboden",
+     1,
+     0
+    ],
+    [
+     "kolben",
+     1,
+     0
+    ],
+    [
+     "kolben-25.8",
+     1,
+     0
+    ],
+    [
+     "kolbenstange",
+     1,
+     0
+    ],
+    [
+     "schieber",
+     1,
+     0
+    ],
+    [
+     "kamin",
+     1,
+     0
+    ],
+    [
+     "pleuel",
+     1,
+     0
+    ],
+    [
+     "ventilstange",
+     1,
+     0
+    ],
+    [
+     "ventilkurbel",
+     1,
+     0
+    ],
+    [
+     "gestell",
+     1,
+     0
+    ],
+    [
+     "ventildeckel",
+     1,
+     0
+    ],
+    [
+     "mundstueck",
+     1,
+     0
+    ],
+    [
+     "schwungrad",
+     1,
+     0
+    ],
+    [
+     "fuss",
+     1,
+     0
+    ]
+   ],
+   "spacing": 5
+  },
+  {
+   "name": "2 Zylinder und Deckel - 5x drucken",
+   "items": [
+    [
+     "zylinder",
+     4,
+     0
+    ],
+    [
+     "ventildeckel",
+     4,
+     0
+    ]
+   ],
+   "spacing": 5
+  },
+  {
+   "name": "3 Kleinteile - 5x drucken",
+   "items": [
+    [
+     "zylinderboden",
+     4,
+     0
+    ],
+    [
+     "kolben",
+     4,
+     0
+    ],
+    [
+     "schieber",
+     4,
+     0
+    ],
+    [
+     "ventilkurbel",
+     4,
+     0
+    ]
+   ],
+   "spacing": 5
+  },
+  {
+   "name": "4 Gestell und Stangen - 5x drucken",
+   "items": [
+    [
+     "gestell",
+     4,
+     0
+    ],
+    [
+     "pleuel",
+     4,
+     0
+    ],
+    [
+     "ventilstange",
+     4,
+     0
+    ],
+    [
+     "kolbenstange",
+     4,
+     0
+    ],
+    [
+     "kamin",
+     4,
+     0
+    ]
+   ],
+   "spacing": 5
+  },
+  {
+   "name": "5 Schwungrad und Fuß - 5x drucken",
+   "items": [
+    [
+     "schwungrad",
+     4,
+     0
+    ],
+    [
+     "fuss",
+     4,
+     0
+    ]
+   ],
+   "spacing": 5
+  },
+  {
+   "name": "6 Mundstücke - 1x drucken",
+   "items": [
+    [
+     "mundstueck",
+     24,
+     0
+    ]
+   ],
+   "spacing": 5
+  }
+ ]
+}

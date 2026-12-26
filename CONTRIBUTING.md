@@ -14,7 +14,7 @@ You need no special knowledge for most of this. We are volunteers and read every
 
 ## Translate a film without Blender
 
-1. Get the table of a film: [screw pump](animations/translate/screw-pump.csv), [water wheel](animations/translate/water-wheel.csv), [steam boat](animations/translate/steam-boat.csv) or [Tesla valve](animations/translate/tesla-valve.csv). Use the download button on that page and open the file in LibreOffice, Excel or Google Sheets.
+1. Get the table of a film: [steam engine](animations/translate/steam-engine.csv), [screw pump](animations/translate/screw-pump.csv), [water wheel](animations/translate/water-wheel.csv), [steam boat](animations/translate/steam-boat.csv) or [Tesla valve](animations/translate/tesla-valve.csv). Use the download button on that page and open the file in LibreOffice, Excel or Google Sheets.
 2. Write your language into the empty column `xx`. Keep each text within the number in `max length`, so that it fits and can be read in time. A `|` starts a new line. In Excel save the table as "CSV UTF-8" or as an Excel file (.xlsx). The plain "CSV" of Excel can lose letters.
 3. Attach the table to the form [Translate a film](https://github.com/Andymulb/energie-experimente/issues/new?template=translate-a-film.yml).
 

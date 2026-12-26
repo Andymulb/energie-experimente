@@ -4,6 +4,15 @@
 
 The kits are teaching models for children together with adults. They are not toys and have not been tested as toys. All temperatures, times and forces are calculated. Try every kit yourself before children use it.
 
+## Steam engine
+
+- **Only blow into it.** Never connect steam, compressed air or a pump. PLA gets soft at about 55 °C, and the parts are not made for more pressure than breath.
+- One mouthpiece for each child, marked with the name. Never share it. Wash it with lukewarm water and dish soap.
+- Take breaks between blowing, or you get dizzy.
+- Keep fingers away from the wheel and the rods while they move. Tie long hair back.
+- Hold the foot with one hand.
+- For the experiment with the freezer bag: each child uses its own straw. Never pull the bag over the head. Put it away afterwards.
+
 ## Steam boat
 
 **The boat carries an open flame. Hot wax can burn.**
@@ -49,7 +58,7 @@ Also:
 ## All kits
 
 - Never leave small children alone at a basin with water.
-- Small parts can be swallowed, for example nozzles, plug, cap, hub, nut and small gear. Not for children under three.
+- Small parts can be swallowed, for example screws, nuts, nozzles, plug, cap, hub and small gear. Not for children under three.
 - Use cool water only. PLA gets soft at about 55 °C, so keep the parts out of the sun and out of a hot car. No dishwasher.
 - Remove brim and sharp edges after printing.
 - Wipe up water on the floor at once. Empty and dry the parts after use.

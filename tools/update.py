@@ -4,7 +4,7 @@
 # ///
 """Brings changes made in SolidCraft into the print files of a kit.
 
-usage: uv run tools/update.py KIT        KIT = archimedische-schraube, wasserkraftwerk, dampfboot or teslaventil
+usage: uv run tools/update.py KIT        KIT = dampfmaschine, archimedische-schraube, wasserkraftwerk, dampfboot or teslaventil
 
 Save the design in SolidCraft first. This exports every part named in KIT/plates.json to stl/ (as it lies on the bed) and step/ (as placed in the
 design) and then builds the print project again with all plates and settings. The design files are only read. build.py is not used: it would

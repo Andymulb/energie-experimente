@@ -13,6 +13,7 @@ body:
       label: Kit
       description: Bausatz
       options:
+        - Steam engine (Dampfmaschine)
         - Screw pump (Archimedische Schraube)
         - Hydropower bench (Wasserkraftwerk)
         - Steam boat (Dampfboot)
@@ -32,7 +33,7 @@ body:
     attributes:
       label: Version of the files
       description: The number of the release. / Die Nummer der Veröffentlichung.
-      placeholder: v0.1.0
+      placeholder: v0.2.0
   - type: input
     id: printer
     attributes:
@@ -69,8 +70,8 @@ body:
   - type: dropdown
     id: tight
     attributes:
-      label: Is it watertight?
-      description: Ist es dicht?
+      label: Is it tight?
+      description: Watertight, or airtight for the steam engine. / Ist es dicht?
       options:
         - "Yes"
         - It sweats a little

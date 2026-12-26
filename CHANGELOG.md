@@ -1,8 +1,10 @@
 # Changelog
 
-## Unreleased
+## v0.2.0, December 2026
 
-- English sheets for the screw pump and the hydropower bench. All four kits now have a sheet in English and in German.
+- New kit: steam engine that runs on breath, with a real piston, a slide valve and a flywheel. Print plates for one engine and for a group of 20, checks, pictures and safety rules in English and German. Numbers are calculated.
+- New film of 95 seconds: How can breath run a steam engine? In English and German.
+- English sheets for the screw pump and the hydropower bench. All five kits now have a sheet in English and in German.
 - The hydropower sheets now carry all safety rules of the kit: never hold a wheel in the jet, use a low temperature glue gun, cool water only, never leave small children alone near water.
 - The QR codes on the English sheets lead to the English pages at https://www.energie-tacherting.de/en/experiments/.
 - "Watch" links open the film pages of the website, where the films play in the browser. The files here are for downloading.

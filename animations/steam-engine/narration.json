@@ -1,0 +1,19 @@
+{
+  "id": "steam-engine",
+  "lines": [
+    {"id": "n01", "start": 1.5, "end": 8.2, "en": "Blow in, and the wheel turns. No electricity, just your breath.", "de": "Puste hinein und das Rad dreht sich. Ganz ohne Strom, nur mit deiner Puste."},
+    {"id": "n02", "start": 8.9, "end": 14.9, "en": "You always blow in the same direction. But inside, the piston goes up and down.", "de": "Du pustest immer in dieselbe Richtung. Trotzdem geht der Kolben auf und ab."},
+    {"id": "n03", "start": 15.4, "end": 17.7, "en": "How does that work?", "de": "Wie geht das?"},
+    {"id": "n04", "start": 18.2, "end": 23.9, "en": "Your air flows in above the piston. It pushes the piston down.", "de": "Deine Luft strömt von oben auf den Kolben. Sie drückt ihn nach unten."},
+    {"id": "n05", "start": 24.4, "end": 30.1, "en": "Then the air comes in from below. Now it pushes the piston up.", "de": "Dann kommt die Luft von unten. Jetzt drückt sie den Kolben nach oben."},
+    {"id": "n06", "start": 30.7, "end": 36.3, "en": "And the used air? It flows out through the chimney at the top.", "de": "Und die alte Luft? Sie strömt oben durch den Kamin hinaus."},
+    {"id": "n07", "start": 36.9, "end": 42.8, "en": "The purple part is the slider. It sends the air either to the top or to the bottom.", "de": "Das lila Teil ist der Schieber. Er lenkt die Luft mal nach oben, mal nach unten."},
+    {"id": "n08", "start": 43.3, "end": 49.7, "en": "Nobody has to push it. A second crank on the same shaft moves it for you.", "de": "Niemand muss ihn schieben. Eine zweite Kurbel auf derselben Achse bewegt ihn."},
+    {"id": "n09", "start": 50.2, "end": 55.1, "en": "The big crank turns up and down into round and round.", "de": "Die große Kurbel macht aus Auf und Ab eine Drehung."},
+    {"id": "n10", "start": 55.5, "end": 60.9, "en": "Only at the very top and bottom, the air can't turn the wheel.", "de": "Nur ganz oben und ganz unten schiebt die Luft das Rad nicht weiter."},
+    {"id": "n11", "start": 61.3, "end": 66.6, "en": "Then the heavy wheel carries on. Six steel nuts give it weight.", "de": "Dann hilft der Schwung. Sechs Muttern aus Stahl machen das Rad schwer."},
+    {"id": "n12", "start": 67.0, "end": 74.2, "en": "Real engines ran on steam. It needs about 1,700 times as much room as water.", "say_en": "Real engines ran on steam. It needs about seventeen hundred times as much room as water.", "de": "Echte Dampfmaschinen liefen mit Dampf. Er braucht rund 1700-mal so viel Platz wie Wasser.", "say_de": "Echte Dampfmaschinen liefen mit Dampf. Er braucht rund siebzehnhundert Mal so viel Platz wie Wasser."},
+    {"id": "n13", "start": 74.6, "end": 81.0, "en": "Put a book on a freezer bag. Blow into the bag through a straw. What happens?", "de": "Leg ein Buch auf einen Gefrierbeutel. Puste mit einem Strohhalm hinein. Was passiert?"},
+    {"id": "n14", "start": 81.4, "end": 86.3, "en": "Always use your own mouthpiece. And only breath, never steam!", "de": "Nimm immer dein eigenes Mundstück. Und nur pusten, nie Dampf!"}
+  ]
+}

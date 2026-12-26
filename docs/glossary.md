@@ -6,6 +6,7 @@ Part, file and folder names are German, because the designs, the print projects 
 
 | German | English |
 |---|---|
+| Dampfmaschine | steam engine |
 | Archimedische Schraube | Archimedes screw, screw pump |
 | Wasserkraftwerk | hydropower bench (the word means hydropower plant) |
 | Prüfstand | test bench: basins, tower and mounts |
@@ -18,6 +19,20 @@ Part, file and folder names are German, because the designs, the print projects 
 
 | Kit | German | English |
 |---|---|---|
+| Steam engine | Zylinder | cylinder |
+| | Zylinderboden | bottom of the cylinder |
+| | Kolben, Kolben 25.8 | piston, second size for a tight cylinder |
+| | Kolbenstange | piston rod |
+| | Pleuel | connecting rod |
+| | Schwungrad | flywheel |
+| | Schieber | slider of the air valve |
+| | Ventilstange | valve rod, moves the slider |
+| | Ventilkurbel | valve crank |
+| | Ventildeckel | valve cover |
+| | Mundstück | mouthpiece, one per child |
+| | Kamin | chimney, way out for the used air |
+| | Gestell | frame |
+| | Fuß | foot |
 | Screw pump | Schraube | screw with crank |
 | | Becken | basin |
 | Hydropower bench | Becken | lower basin |
@@ -63,6 +78,9 @@ Part, file and folder names are German, because the designs, the print projects 
 | Zuerst | first, print this first |
 | Bausatz | kit |
 | Kleinteile | small parts |
+| eine Maschine | one engine |
+| 5x drucken | print five times |
+| Deckel, Stangen | cover, rods |
 | Welle, Mutter | shaft, nut |
 | weiß, ab 21,8 mm Farbe | white, from 21.8 mm on a colour |
 | nur ohne Rohr | only if you have no pipe |
@@ -83,6 +101,9 @@ Part, file and folder names are German, because the designs, the print projects 
 
 | German | English |
 |---|---|
+| Puste | breath |
+| Gefrierbeutel | freezer bag |
+| Strohhalm | straw |
 | Teelicht | tea light |
 | Löschdecke | fire blanket |
 | Filzgleiter | felt pad |

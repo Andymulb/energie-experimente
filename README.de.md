@@ -4,12 +4,13 @@
 
 ![Die Archimedische Schraube aufgeschnitten: Das Wasser liegt in einzelnen Taschen in der Schraube](animations/screw-pump/video/screw-pump.poster.de.png)
 
-Mit vier Bausätzen aus dem 3D-Drucker und vier kurzen Filmen finden Kinder heraus, wie Wasser nach oben steigt, wie ein Wasserrad Strom macht, wie Dampf ein Boot antreibt und warum Wasser in einer Richtung leicht und in der anderen langsam fließt.
+Mit fünf Bausätzen aus dem 3D-Drucker und fünf kurzen Filmen finden Kinder heraus, wie eine Dampfmaschine mit Puste läuft, wie Wasser nach oben steigt, wie ein Wasserrad Strom macht, wie Dampf ein Boot antreibt und warum Wasser in einer Richtung leicht und in der anderen langsam fließt.
 
 Das Material kommt vom Energiestammtisch Tacherting, einer ehrenamtlichen Gruppe in Oberbayern. Alles darf gedruckt, verändert und weitergegeben werden.
 
 | Bausatz | Frage | Film, 95 s | Druckdateien |
 |---|---|---|---|
+| [Dampfmaschine](dampfmaschine/README.md), angetrieben nur mit Puste | Wie läuft eine Dampfmaschine mit Puste? | <!-- film link steam-engine --> [Film ansehen](https://www.energie-tacherting.de/experimente/dampfmaschine/), [laden](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-engine.voice.de.mp4) | [steam-engine-kit.zip](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-engine-kit.zip) |
 | [Archimedische Schraube](archimedische-schraube/README.md) | Wasser fließt bergab. Wie steigt es hier nach oben? | <!-- film link screw-pump --> [Film ansehen](https://www.energie-tacherting.de/experimente/archimedische-schraube/), [laden](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump.voice.de.mp4) | [screw-pump-kit.zip](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump-kit.zip) |
 | [Wasserkraftwerk](wasserkraftwerk/README.md) für selbst gebaute Wasserräder | Kann ein Wasserrad seine eigene Pumpe antreiben? | <!-- film link water-wheel --> [Film ansehen](https://www.energie-tacherting.de/experimente/wasserrad/), [laden](https://github.com/Andymulb/energie-experimente/releases/latest/download/water-wheel.voice.de.mp4) | [hydropower-kit.zip](https://github.com/Andymulb/energie-experimente/releases/latest/download/hydropower-kit.zip) |
 | [Dampfboot](dampfboot/README.md). Offene Flamme, zuerst die [Sicherheitsregeln](SAFETY.de.md#dampfboot) lesen | Warum fährt das Boot vorwärts, wenn gleich viel Wasser wieder hineinfließt? | <!-- film link steam-boat --> [Film ansehen](https://www.energie-tacherting.de/experimente/dampfboot/), [laden](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat.voice.de.mp4) | [steam-boat-kit.zip](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat-kit.zip) |
@@ -27,7 +28,7 @@ Die Seiten der Bausätze sind auf Englisch. Die Teile haben deutsche Namen. Zu j
 
 Alle Zahlen sind berechnet. Drucke zuerst ein Teil und prüfe, ob es passt.
 
-Die Projekte sind für den Bambu Lab X1 Carbon mit 0,4-mm-Düse gemacht. Für andere Drucker gibt es STL-Dateien, die nötigen Einstellungen stehen in der `README.txt`. Pumpe, Wasserkraftwerk und Boot werden aus PLA gedruckt, das Ventil aus klarem PETG. Für das Wasserkraftwerk und das Boot muss man einige Teile kaufen, die Listen stehen auf den Seiten der Bausätze.
+Die Projekte sind für den Bambu Lab X1 Carbon mit 0,4-mm-Düse gemacht. Für andere Drucker gibt es STL-Dateien, die nötigen Einstellungen stehen in der `README.txt`. Dampfmaschine, Pumpe, Wasserkraftwerk und Boot werden aus PLA gedruckt, das Ventil aus klarem PETG. Für die Dampfmaschine, das Wasserkraftwerk und das Boot muss man einige Teile kaufen, die Listen stehen auf den Seiten der Bausätze.
 
 ## Mithelfen
 

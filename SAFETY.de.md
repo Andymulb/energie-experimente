@@ -4,6 +4,15 @@
 
 Die Bausätze sind Lehrmodelle für Kinder zusammen mit Erwachsenen. Sie sind kein Spielzeug und wurden nicht als Spielzeug geprüft. Alle Temperaturen, Zeiten und Kräfte sind berechnet. Probiere jeden Bausatz selbst aus, bevor Kinder ihn benutzen.
 
+## Dampfmaschine
+
+- **Nur hineinpusten.** Nie Dampf, Druckluft oder eine Pumpe anschließen. PLA wird bei etwa 55 °C weich und die Teile sind nur für den Druck von Puste gemacht.
+- Jedes Kind hat sein eigenes Mundstück mit Namen darauf. Mundstücke nie tauschen. Mit lauwarmem Wasser und Spülmittel waschen.
+- Zwischendurch Pausen machen, sonst wird einem schwindlig.
+- Keine Finger an Rad und Stangen, solange sie sich bewegen. Lange Haare zurückbinden.
+- Den Fuß mit einer Hand festhalten.
+- Beim Versuch mit dem Gefrierbeutel: Jedes Kind nimmt seinen eigenen Strohhalm. Den Beutel nie über den Kopf ziehen. Danach wegräumen.
+
 ## Dampfboot
 
 **Das Boot trägt eine offene Flamme. Heißes Wachs kann brennen.**
@@ -49,7 +58,7 @@ Außerdem:
 ## Alle Bausätze
 
 - Kleine Kinder nie allein an einem Becken mit Wasser lassen.
-- Kleine Teile können verschluckt werden, zum Beispiel Düsen, Stopfen, Kappe, Nabe, Mutter und kleines Zahnrad. Nicht für Kinder unter drei Jahren.
+- Kleine Teile können verschluckt werden, zum Beispiel Schrauben, Muttern, Düsen, Stopfen, Kappe, Nabe und kleines Zahnrad. Nicht für Kinder unter drei Jahren.
 - Nur kühles Wasser verwenden. PLA wird bei etwa 55 °C weich, also nicht in die Sonne und nicht ins heiße Auto legen. Nicht in die Spülmaschine.
 - Nach dem Drucken Brim und scharfe Kanten entfernen.
 - Wasser auf dem Boden sofort aufwischen. Die Teile danach leeren und trocknen.

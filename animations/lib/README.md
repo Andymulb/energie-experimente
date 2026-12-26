@@ -23,7 +23,7 @@ A scene script draws the picture, without any text. A strings file holds every w
 
 ## Add a language
 
-This example brings the film about the Tesla valve into French (`fr`). For another film use `steam-boat`, `screw-pump` or `water-wheel`, for another language its code of two or three letters, such as `it`, `pl` or `uk`.
+This example brings the film about the Tesla valve into French (`fr`). For another film use `steam-engine`, `steam-boat`, `screw-pump` or `water-wheel`, for another language its code of two or three letters, such as `it`, `pl` or `uk`.
 
 If you only want to translate, take a ready table from [`../translate/`](../translate), fill it in and send it to us, see [CONTRIBUTING.md](../../CONTRIBUTING.md). To make the film yourself, follow these steps.
 

@@ -1,0 +1,278 @@
+{
+  "id": "steam-engine",
+  "duration": 90.0,
+  "languages": [
+    "en",
+    "de"
+  ],
+  "title": {
+    "en": "How can breath run\na steam engine?",
+    "de": "Wie läuft eine\nDampfmaschine mit Puste?"
+  },
+  "subtitle": {
+    "en": "Piston, slider, wheel",
+    "de": "Kolben, Schieber, Rad"
+  },
+  "title_time": [
+    0.4,
+    7.2
+  ],
+  "captions": [
+    {
+      "id": "c02",
+      "start": 8.7,
+      "end": 15.1,
+      "en": "You always blow in the same direction.\nBut the piston goes up and down.",
+      "de": "Du pustest nur in eine Richtung.\nTrotzdem geht der Kolben auf und ab."
+    },
+    {
+      "id": "c03",
+      "start": 15.3,
+      "end": 17.9,
+      "en": "How does that work?",
+      "de": "Wie geht das?"
+    },
+    {
+      "id": "c04",
+      "start": 18.1,
+      "end": 24.0,
+      "en": "Your air flows in above the piston\nand pushes it down.",
+      "de": "Deine Luft strömt oben hinein.\nSie drückt den Kolben nach unten."
+    },
+    {
+      "id": "c05",
+      "start": 24.2,
+      "end": 30.3,
+      "en": "Then it flows in below the piston\nand pushes it up.",
+      "de": "Dann strömt sie unten hinein\nund drückt den Kolben nach oben."
+    },
+    {
+      "id": "c06",
+      "start": 30.5,
+      "end": 36.6,
+      "en": "The used air flows out\nthrough the chimney.",
+      "de": "Die alte Luft strömt hinaus,\noben durch den Kamin."
+    },
+    {
+      "id": "c07",
+      "start": 36.9,
+      "end": 43.0,
+      "en": "A slider directs the air:\nto the top or to the bottom.",
+      "de": "Ein Schieber lenkt die Luft um:\nmal nach oben, mal nach unten."
+    },
+    {
+      "id": "c08",
+      "start": 43.2,
+      "end": 49.9,
+      "en": "The engine moves it by itself.\nA second crank pushes it up and down.",
+      "de": "Die Maschine bewegt ihn selbst.\nEine zweite Kurbel schiebt ihn auf und ab."
+    },
+    {
+      "id": "c09",
+      "start": 50.1,
+      "end": 55.2,
+      "en": "The big crank turns up and down\ninto round and round.",
+      "de": "Die große Kurbel macht aus Auf und Ab\neine Drehung."
+    },
+    {
+      "id": "c10",
+      "start": 55.4,
+      "end": 61.1,
+      "en": "At the very top and bottom,\nthe air can't turn the wheel.",
+      "de": "Ganz oben und unten schiebt die Luft\ndas Rad nicht weiter."
+    },
+    {
+      "id": "c11",
+      "start": 61.3,
+      "end": 66.7,
+      "en": "Then the heavy wheel carries on.\nSix nuts give it weight.",
+      "de": "Dann hilft sein Schwung.\nSechs Muttern geben ihm Gewicht."
+    },
+    {
+      "id": "c12",
+      "start": 66.9,
+      "end": 74.3,
+      "en": "Real engines ran on steam. It needs\nabout 1,700 times as much room as water.",
+      "de": "Früher nahm man Dampf. Er braucht\nrund 1700-mal so viel Platz wie Wasser.",
+      "source": "steam 0.598 kg/m3 at 100 degrees C and 1013 hPa: 1 g of water, 1 cm3 when cool, becomes 1.67 litres"
+    },
+    {
+      "id": "c13",
+      "start": 74.5,
+      "end": 81.1,
+      "en": "Put a book on a bag.\nBlow up the bag. What happens?",
+      "de": "Leg ein Buch auf einen Beutel.\nPuste den Beutel auf. Was passiert?"
+    },
+    {
+      "id": "c14",
+      "start": 81.3,
+      "end": 86.2,
+      "en": "Use your own mouthpiece.\nOnly breath, never steam!",
+      "de": "Nimm dein eigenes Mundstück.\nNur pusten, nie Dampf!"
+    }
+  ],
+  "labels": [
+    {
+      "id": "l00",
+      "anchor": "hud_top_right",
+      "start": 10.6,
+      "end": 13.3,
+      "en": "slow motion",
+      "de": "Zeitlupe"
+    },
+    {
+      "id": "l01",
+      "anchor": "hud_top_right",
+      "start": 13.5,
+      "end": 49.9,
+      "en": "slow motion, air calculated",
+      "de": "Zeitlupe, Luft berechnet"
+    },
+    {
+      "id": "l02",
+      "anchor": "piston_side",
+      "start": 12.6,
+      "end": 17.7,
+      "en": "piston",
+      "de": "Kolben"
+    },
+    {
+      "id": "l03",
+      "anchor": "fresh",
+      "start": 18.4,
+      "end": 30.2,
+      "en": "your air",
+      "de": "deine Luft",
+      "chip": "#0B6FD6",
+      "pos": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "l04",
+      "anchor": "push_place",
+      "start": 19.6,
+      "end": 23.8,
+      "en": "push of the air",
+      "de": "Kraft der Luft",
+      "chip": "force"
+    },
+    {
+      "id": "l04b",
+      "anchor": "push_place",
+      "start": 24.5,
+      "end": 29.6,
+      "en": "push of the air",
+      "de": "Kraft der Luft",
+      "chip": "force"
+    },
+    {
+      "id": "l05",
+      "anchor": "used",
+      "start": 31.6,
+      "end": 36.5,
+      "en": "used air",
+      "de": "alte Luft",
+      "chip": "#8496A3"
+    },
+    {
+      "id": "l15",
+      "anchor": "hud_top_right_2",
+      "start": 31.6,
+      "end": 36.5,
+      "en": "the way to the chimney\nlies behind the cut",
+      "de": "Der Weg zum Kamin\nliegt hinter dem Schnitt"
+    },
+    {
+      "id": "l06",
+      "anchor": "slider_side",
+      "start": 38.3,
+      "end": 42.9,
+      "en": "slider",
+      "de": "Schieber",
+      "chip": "#8A7BD0"
+    },
+    {
+      "id": "l07",
+      "anchor": "crank2",
+      "start": 45.4,
+      "end": 49.8,
+      "en": "second crank",
+      "de": "zweite Kurbel",
+      "chip": "#8A7BD0"
+    },
+    {
+      "id": "l08",
+      "anchor": "crank1",
+      "start": 50.6,
+      "end": 55.1,
+      "en": "big crank",
+      "de": "große Kurbel",
+      "chip": "#F5B92E"
+    },
+    {
+      "id": "l12",
+      "anchor": "hud_top_right",
+      "start": 50.2,
+      "end": 56.8,
+      "en": "slow motion",
+      "de": "Zeitlupe"
+    },
+    {
+      "id": "l13",
+      "anchor": "hud_top_right",
+      "start": 57.0,
+      "end": 61.4,
+      "en": "film paused",
+      "de": "Film angehalten"
+    },
+    {
+      "id": "l14",
+      "anchor": "hud_top_right",
+      "start": 61.7,
+      "end": 66.6,
+      "en": "slow motion",
+      "de": "Zeitlupe"
+    },
+    {
+      "id": "l10",
+      "anchor": "water_cube",
+      "start": 67.3,
+      "end": 74.2,
+      "en": "1 cm³ of water",
+      "de": "1 cm³ Wasser",
+      "chip": "water",
+      "source": "1 g of water: 1 cm3 when cool, 1.67 litres as steam at 100 degrees C and 1013 hPa"
+    },
+    {
+      "id": "l11",
+      "anchor": "steam_cube",
+      "start": 70.4,
+      "end": 74.2,
+      "en": "1.7 litres of steam",
+      "de": "1,7 Liter Dampf",
+      "source": "1 g of water: 1 cm3 when cool, 1.67 litres as steam at 100 degrees C and 1013 hPa"
+    }
+  ],
+  "voice_note": {
+    "en": "Voice: AI-generated",
+    "de": "Stimme: KI-generiert"
+  },
+  "credits": {
+    "en": "Open teaching material",
+    "de": "Freies Lehrmaterial"
+  },
+  "credits_subtitle": {
+    "en": "Energiestammtisch Tacherting, CC BY 4.0\nenergie-tacherting.de",
+    "de": "Energiestammtisch Tacherting, CC BY 4.0\nenergie-tacherting.de"
+  },
+  "credits_time": [
+    86.3,
+    90.0
+  ],
+  "credits_hold": 5.0,
+  "poster": {
+    "t": 21.0
+  }
+}

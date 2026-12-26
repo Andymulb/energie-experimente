@@ -4,7 +4,7 @@
 
 ![The screw pump cut open: water lies in separate pockets inside the screw](animations/screw-pump/video/screw-pump.poster.en.png)
 
-Four 3D-printed kits and four short films let children find out how water climbs, how a water wheel makes electricity, how steam pushes a boat and why water can run easily one way and slowly the other.
+Five 3D-printed kits and five short films let children find out how breath can run a steam engine, how water climbs, how a water wheel makes electricity, how steam pushes a boat and why water can run easily one way and slowly the other.
 
 They are made by the Energiestammtisch Tacherting, a volunteer group in Bavaria, Germany. You can print, change and share everything.
 
@@ -12,6 +12,7 @@ They are made by the Energiestammtisch Tacherting, a volunteer group in Bavaria,
 
 | | Kit and question | Download |
 |---|---|---|
+| <img src="dampfmaschine/img/overview.png" width="240" alt="Steam engine with white cylinder, teal wheel and green mouthpiece"> | **[Steam engine](dampfmaschine/README.md)** that runs on breath<br>How can breath run a steam engine? | [Print files](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-engine-kit.zip)<br><!-- film link steam-engine -->[Watch the film, 95 s](https://www.energie-tacherting.de/en/experiments/steam-engine/)<br>[Download the film](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-engine.voice.en.mp4) |
 | <img src="archimedische-schraube/img/overview.png" width="240" alt="Screw pump with crank in its basin"> | **[Screw pump](archimedische-schraube/README.md)**<br>Water flows downhill, so how does it climb up here? | [Print files](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump-kit.zip)<br><!-- film link screw-pump -->[Watch the film, 95 s](https://www.energie-tacherting.de/en/experiments/archimedes-screw/)<br>[Download the film](https://github.com/Andymulb/energie-experimente/releases/latest/download/screw-pump.voice.en.mp4) |
 | <img src="wasserkraftwerk/pruefstand/img/overview.png" width="240" alt="Bench with tank, wheel and generator, from two sides"> | **[Hydropower bench](wasserkraftwerk/README.md)** for water wheels that children build from CDs<br>Can a water wheel run its own pump? | [Print files](https://github.com/Andymulb/energie-experimente/releases/latest/download/hydropower-kit.zip)<br><!-- film link water-wheel -->[Watch the film, 95 s](https://www.energie-tacherting.de/en/experiments/water-wheel/)<br>[Download the film](https://github.com/Andymulb/energie-experimente/releases/latest/download/water-wheel.voice.en.mp4) |
 | <img src="dampfboot/img/side.png" width="240" alt="Steam boat with tea light and brass coil"> | **[Steam boat](dampfboot/README.md)**<br>Why does the boat move forward if the same water flows back in?<br>**Open flame: read the [safety rules](SAFETY.md#steam-boat) first.** | [Print files](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat-kit.zip)<br><!-- film link steam-boat -->[Watch the film, 95 s](https://www.energie-tacherting.de/en/experiments/steam-boat/)<br>[Download the film](https://github.com/Andymulb/energie-experimente/releases/latest/download/steam-boat.voice.en.mp4) |
@@ -21,9 +22,9 @@ Each kit page has the parts, print settings, shopping list, assembly and limits.
 
 ## What you need
 
-- A 3D printer. The basin of the bench is 226 x 150 mm (its posts are 250 mm long, but you can use pipes instead), the boat 235 x 86 mm and the valve 240 x 46 mm. The screw pump needs 172 x 75 mm for its basin and 196 mm in height for its screw. The ready plates are laid out for a bed of 256 x 256 mm. For a smaller bed arrange the STL files yourself.
-- PLA for the pump, the bench and the boat. Clear PETG and a smooth PEI plate for the valve.
-- Some bought parts for the [bench](wasserkraftwerk/pruefstand/README.md#buy), for its [wheels](wasserkraftwerk/wasserrad/README.md) and for the [boat](dampfboot/README.md). The pump needs none.
+- A 3D printer. The basin of the bench is 226 x 150 mm (its posts are 250 mm long, but you can use pipes instead), the boat 235 x 86 mm and the valve 240 x 46 mm. The screw pump needs 172 x 75 mm for its basin and 196 mm in height for its screw. The parts of the steam engine are small, the biggest is 58 x 76 mm. The ready plates are laid out for a bed of 256 x 256 mm. For a smaller bed arrange the STL files yourself.
+- PLA for the steam engine, the pump, the bench and the boat. Clear PETG and a smooth PEI plate for the valve.
+- Some bought parts for the [steam engine](dampfmaschine/README.md#shopping-list), for the [bench](wasserkraftwerk/pruefstand/README.md#buy), for its [wheels](wasserkraftwerk/wasserrad/README.md) and for the [boat](dampfboot/README.md). The pump needs none.
 - An adult who has read the [safety rules](SAFETY.md).
 
 ## Print the first part
@@ -36,6 +37,7 @@ Each kit page has the parts, print settings, shopping list, assembly and limits.
 
 | Kit | Plate 1 | Time |
 |---|---|---|
+| Steam engine | One complete engine with a second piston | 2.25 h |
 | Hydropower bench | Fit gauge, small test cup and small gear. They show whether pipe and motor fit and whether your printer makes tight walls | 40 min |
 | Tesla valve | Test strip. It shows how clear and tight your prints get | 1.1 h, plus 8 h to dry the PETG |
 | Steam boat | One boat and the bending jig for the tube | 2.5 h |
@@ -75,7 +77,7 @@ Do not run the `build.py` files for this. They draw the designs from scratch wit
 
 | Folder | Content |
 |---|---|
-| `archimedische-schraube/`, `wasserkraftwerk/`, `dampfboot/`, `teslaventil/` | one folder per kit: design (`.sc`), `stl/`, `step/`, pictures, print plates and checks |
+| `dampfmaschine/`, `archimedische-schraube/`, `wasserkraftwerk/`, `dampfboot/`, `teslaventil/` | one folder per kit: design (`.sc`), `stl/`, `step/`, pictures, print plates and checks |
 | `animations/` | texts, scenes and tools of the films |
 | `docs/` | [word list](docs/glossary.md) and [research notes](docs/research/README.md) with sources |
 | `tools/` | scripts for print projects, releases and checks |

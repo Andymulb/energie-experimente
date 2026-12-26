@@ -66,7 +66,7 @@ Use `../lib/blender_common.py`: `studio`, `petg`, `cut_face("white")`, `water`, 
 | Cut face | white with a glow of its own: `plastic("#F7F9FA", rough=.9)` with emission white, strength 0.35 (tested, looks clean white). Not `cut_face("white")`: that is a mid grey. Plain `plastic("white")` also turns out grey from the front |
 | Stopwatches | graphite case, white dial, teal hand and teal sector |
 
-**No arrows.** In all four films an arrow means a force. This film shows only movement, so moving tracers do the work. No orange, no crimson anywhere.
+**No arrows.** In all films an arrow means a force. This film shows only movement, so moving tracers do the work. No orange, no crimson anywhere.
 
 Keep the lowest 200 px calm for captions and the corner at the top right free for the slow motion label. The title stands at the top left over the clear picture, as in the other films: x 120 to 1060, y 100 to 360 px stay empty until 4.2 s.
 

@@ -1,0 +1,15 @@
+{
+  "section": {
+    "mouthpiece": {"de": "Mundstück", "en": "mouthpiece"},
+    "chimney": {"de": "Kamin", "en": "chimney"},
+    "cylinder": {"de": "Zylinder", "en": "cylinder"},
+    "piston": {"de": "Kolben", "en": "piston"},
+    "slider": {"de": "Schieber", "en": "slider"},
+    "rod": {"de": "Ventilstange", "en": "valve rod"},
+    "crank": {"de": "Ventilkurbel", "en": "valve crank"},
+    "conrod": {"de": "Pleuel", "en": "connecting rod"},
+    "wheel": {"de": "Schwungrad", "en": "flywheel"},
+    "fresh": {"de": "frische Luft", "en": "fresh air"},
+    "used": {"de": "alte Luft", "en": "used air"}
+  }
+}

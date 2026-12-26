@@ -2,13 +2,14 @@
 # requires-python = ">=3.11"
 # dependencies = ["pillow==11.3.0", "segno==1.6.6"]
 # ///
-"""Makes the A4 instruction sheets (PDF) for the four kits.
+"""Makes the A4 instruction sheets (PDF) for the five kits.
 
 usage: uv run docs/sheets/make_sheets.py [--films <folder with the films without text>] [--pictures-only]
 
 Needs: typst (0.13 or newer) and pdfinfo (poppler), with --films also ffmpeg. The words are in the .typ files, the common design is in common.typ.
 Every sheet is written into the folder of its kit.
---films   folder with <film>.textless.mp4 from the release. Without it the pictures already in img/ are used again.
+The pictures of the kits are cropped again every time.
+--films   folder with <film>.textless.mp4 from the release. Without it the film pictures already in img/ are used again.
 """
 import argparse
 import pathlib
@@ -21,14 +22,16 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT, IMG = HERE.parents[1], HERE / "img"
 SITE = "https://www.energie-tacherting.de/"
 PAGES = {  # pages on the website, the last part is also the kit in the .typ files
-    "de": ("experimente/", ("teslaventil", "archimedische-schraube", "wasserrad", "dampfboot")),
-    "en": ("en/experiments/", ("tesla-valve", "archimedes-screw", "water-wheel", "steam-boat")),
+    "de": ("experimente/", ("dampfmaschine", "teslaventil", "archimedische-schraube", "wasserrad", "dampfboot")),
+    "en": ("en/experiments/", ("steam-engine", "tesla-valve", "archimedes-screw", "water-wheel", "steam-boat")),
 }
 SHEETS = [  # source, language, result, pages
+    ("dampfmaschine", "de", "dampfmaschine-anleitung.pdf", 2),
     ("teslaventil", "de", "teslaventil-anleitung.pdf", 1),
     ("archimedische-schraube", "de", "archimedische-schraube-anleitung.pdf", 1),
     ("wasserrad", "de", "wasserrad-anleitung.pdf", 1),
     ("dampfboot", "de", "dampfboot-anleitung.pdf", 2),
+    ("dampfmaschine", "en", "dampfmaschine-guide-en.pdf", 2),
     ("teslaventil", "en", "teslaventil-guide-en.pdf", 1),
     ("archimedische-schraube", "en", "archimedische-schraube-guide-en.pdf", 1),
     ("wasserrad", "en", "wasserrad-guide-en.pdf", 1),
@@ -47,7 +50,12 @@ FRAMES = {
 }
 # name: (file in the kits folder, box)
 STEPS = "dampfboot/img/Schritte.png"
+ENGINE = "dampfmaschine/img/schritte.png"  # six pictures of 800 x 700, 12 apart
+ENGINE_BOXES = ((72, 55, 758, 665), (60, 28, 780, 668), (98, 47, 784, 657), (79, 50, 765, 660), (102, 38, 788, 648), (55, 36, 800, 698))
 CROPS = {
+    "engine-hero": ("dampfmaschine/img/overview.png", (290, 70, 1330, 1160)),
+    **{f"engine-cut-{l}": (f"dampfmaschine/img/section{'' if l == 'de' else '.en'}.png", (50, 0, 1283, 697)) for l in ("de", "en")},
+    **{f"engine-{i+1}": (ENGINE, (812 * (i % 3) + a, 712 * (i // 3) + b, 812 * (i % 3) + c, 712 * (i // 3) + d)) for i, (a, b, c, d) in enumerate(ENGINE_BOXES)},
     **{f"screw-{i+1}": ("archimedische-schraube/img/assembly.png", (x, 55, x + 660, 825)) for i, x in enumerate((135, 1035, 1935))},
     **{f"tesla-{i+1}": ("teslaventil/img/Versuch - Schritte.png", (540 * i + 130, 5, 540 * i + 390, 995)) for i in range(4)},
     "wheel-gauge": ("wasserkraftwerk/pruefstand/img/Passprobe.png", (25, 110, 505, 430)),
@@ -68,16 +76,22 @@ def save(im, name, width=1100):
     im.save(IMG / f"{name}.jpg", quality=88, optimize=True)
 
 
-def pictures(films):
-    IMG.mkdir(parents=True, exist_ok=True)
+def film_pictures(films):
     for name, (film, second, box) in FRAMES.items():
         tmp = IMG / "frame.png"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(second), "-i", films / f"{film}.textless.mp4", "-frames:v", "1", tmp], check=True)
         with Image.open(tmp) as im:
             save(im.crop(box), name)
         tmp.unlink()
+
+
+def kit_pictures():
     for name, (file, box) in CROPS.items():
         with Image.open(ROOT / file) as im:
+            if file == ENGINE:  # the sheet sets its own numbers, so cover the ones in the picture with the background beside them
+                for x in range(0, im.width, 812):
+                    for y in range(0, im.height, 712):
+                        im.paste(im.crop((x + 110, y + 18, x + 200, y + 112)), (x + 20, y + 18))
             save(im.crop(box), name)
 
 
@@ -86,8 +100,10 @@ def main():
     p.add_argument("--films", type=pathlib.Path)
     p.add_argument("--pictures-only", action="store_true")
     a = p.parse_args()
+    IMG.mkdir(parents=True, exist_ok=True)
     if a.films:
-        pictures(a.films)
+        film_pictures(a.films)
+    kit_pictures()
     for folder, kits in PAGES.values():
         for kit in kits:
             segno.make(f"{SITE}{folder}{kit}/", error="m", micro=False).save(IMG / f"qr-{kit}.svg", border=2, dark="#003324", light="#ffffff")
